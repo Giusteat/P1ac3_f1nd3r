@@ -80,7 +80,7 @@ def test_full_run_offline(tmp_path, monkeypatch):
 
     monkeypatch.setattr(kleinanzeigen, "polite_get", fake_get)
     monkeypatch.setattr(main_mod.Geocoder, "_nominatim", lambda self, q: [52.53, 13.42])
-    monkeypatch.setattr(main_mod, "DATA_DIR", tmp_path)
+    monkeypatch.setattr("agent.config.DATA_DIR", tmp_path)
     monkeypatch.setattr("sys.argv", ["x", "--profile", "pole", "--no-web", "--no-notify"])
     for var in ("GROQ_API_KEY", "KIEZ_LLM_TOKEN", "TELEGRAM_BOT_TOKEN"):
         monkeypatch.delenv(var, raising=False)

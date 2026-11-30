@@ -10,6 +10,8 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 PROFILES_DIR = ROOT / "profiles"
 DATA_DIR = ROOT / "data"
+# Salva una pagina di esempio in data/debug (solo per capire cambi di layout dei siti)
+DEBUG_DUMP = os.getenv("KIEZ_DEBUG_DUMP") == "1"
 
 
 @dataclass

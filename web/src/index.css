@@ -224,6 +224,8 @@ select.profile { border-bottom: 1.5px solid var(--line); cursor: pointer; }
 }
 .legend__approx { color: var(--ink-2); }
 .leaflet-container { font-family: var(--font); }
+/* Mappa OpenStreetMap in toni spenti, così i pin colorati restano in primo piano */
+.leaflet-tile-pane { filter: grayscale(.9) contrast(.92) brightness(1.04); }
 
 /* ---------- Dettaglio ---------- */
 .detail-pane {

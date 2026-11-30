@@ -59,9 +59,8 @@ export function MapView({ listings, selected, onSelect, visibleKey }: Props) {
   return (
     <MapContainer center={BERLIN_CENTER} zoom={13} className="map" zoomControl={false} attributionControl>
       <TileLayer
-        attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
-        url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
-        subdomains="abcd"
+        attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+        url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
         maxZoom={19}
       />
       {placed.map((l) => (

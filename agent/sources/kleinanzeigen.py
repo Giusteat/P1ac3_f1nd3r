@@ -12,7 +12,8 @@ from urllib.parse import quote
 
 from selectolax.lexbor import LexborHTMLParser as HTMLParser, LexborNode as Node
 
-from ..config import DATA_DIR, Profile
+from .. import config
+from ..config import Profile
 from ..models import RawListing
 from ..net import note, polite_get
 from ..parsing import AREA_RE, EURO_RE, clean_ws, find_area, find_plz, find_rent, parse_german_number
@@ -149,7 +150,7 @@ def collect(profile: Profile, pages: int, known_ids: set[str], max_new: int) -> 
             results = parse_results(r.text)
             if not results:
                 if page == 1:
-                    dump = DATA_DIR / "debug" / "kleinanzeigen.html"
+                    dump = config.DATA_DIR / "debug" / "kleinanzeigen.html"
                     if not dump.exists():
                         dump.parent.mkdir(parents=True, exist_ok=True)
                         dump.write_text(r.text, encoding="utf-8")
@@ -162,14 +163,16 @@ def collect(profile: Profile, pages: int, known_ids: set[str], max_new: int) -> 
             log.info("Kleinanzeigen '%s' p.%d: %d annunci, %d nei CAP", q, page, len(results), len(kept))
 
     new = [x for x in found.values() if x.id not in known_ids][:max_new]
+    dumped = False
     for item in new:
         r = polite_get(item.url)
         if r is None:
             continue
-        dump = DATA_DIR / "debug" / "kleinanzeigen_annuncio.html"
-        if not dump.exists():
+        if not dumped and config.DEBUG_DUMP:
+            dump = config.DATA_DIR / "debug" / "kleinanzeigen_annuncio.html"
             dump.parent.mkdir(parents=True, exist_ok=True)
             dump.write_text(r.text, encoding="utf-8")
+            dumped = True
         d = parse_detail(r.text)
         extra = " | ".join(d["details"])
         item.text = " | ".join(x for x in [item.text, d["price"], extra, d["description"]] if x)

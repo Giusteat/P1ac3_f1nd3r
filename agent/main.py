@@ -11,7 +11,8 @@ import logging
 
 from . import notify
 from .analyze import AIAnalyzer, rule_score
-from .config import DATA_DIR, Profile, Settings, load_profiles
+from . import config
+from .config import Profile, Settings, load_profiles
 from .geocode import Geocoder
 from .models import Listing, RawListing
 from .net import DIAG
@@ -134,8 +135,8 @@ def main() -> None:
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     settings = Settings()
-    store = Store(DATA_DIR / "listings.json")
-    geo = Geocoder(DATA_DIR / "geocache.json")
+    store = Store(config.DATA_DIR / "listings.json")
+    geo = Geocoder(config.DATA_DIR / "geocache.json")
     ai = AIAnalyzer(settings)
     log.info("AI: %s", f"attiva ({settings.model})" if ai.enabled else "non configurata, uso le regole")
 
