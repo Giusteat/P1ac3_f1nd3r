@@ -1,14 +1,14 @@
 {
  "meta": {
-  "updated_at": "2026-11-30T16:05:13+00:00",
+  "updated_at": "2026-11-30T16:09:13+00:00",
   "last_run": {
-   "at": "2026-11-30T16:05:13+00:00",
+   "at": "2026-11-30T16:09:13+00:00",
    "profiles": [
     {
      "profile": "pole",
-     "found": 50,
+     "found": 49,
      "new": 15,
-     "seen_again": 0,
+     "seen_again": 15,
      "upgraded_by_ai": 0
     }
    ],
@@ -99,7 +99,53 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:05:10+00:00",
-   "last_seen": "2026-11-30T16:05:10+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3532232004",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/altbau-fuer-praxis-buero-yoga-coaching-musikschule-o-ae-inkl-glasfront-kueche-wc-dusche-im-winskiez/3532232004-277-3492",
+   "source": "Kleinanzeigen",
+   "title": "Altbau für Praxis/Büro/Yoga/Coaching/Musikschule o.ä. inkl. Glasfront, Küche, WC/Dusche im Winskiez",
+   "profile": "pole",
+   "postal_code": "10405",
+   "district": "Prenzlauer Berg",
+   "address": "Christburger Straße 00, 10405 Pankow - Prenzlauer Berg",
+   "area_m2": 71.0,
+   "rent_eur": 1800.0,
+   "rent_type": null,
+   "price_per_m2": 25.4,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/21/21acd31a-2499-4e2d-9b64-d119475328d4?rule=$_59.AUTO",
+   "description": "Altbau für Praxis/Büro/Yoga/Coaching/Musikschule o.ä. inkl. Glasfront, Küche, WC/Dusche im Winskiez | IHRE VORTEILE MIT DIESER GEWERBEEINHEIT + Provisionsfreies Angebot + Sofort verfügbar + Wundervoll helle und breite Altbau-Gewerberäume + Mit weiter und bodentiefer Glasfront, Teeküche, WC mit Dusche u.v.m. + Gewerbelizenz als Musikschule vorhande... |  IHRE VORTEILE MIT DIESER GEWERBEEINHEIT + Provisionsfreies Angebot + Sofort verfügbar + Wundervoll... 71 m² 1.800 € Immobiliengeflüster GmbH | 1.800 € | Um diese Seite nutzen zu können, müssen Sie in Ihren Browser-Einstellungen JavaScript aktivieren. Kleinanzeigen Berlin Immobilien Gewerbeimmobilien Bild in Vollbild öffnen 1 / 3 IG Immobiliengeflüster GmbH - Kirsten Koschig Gewerblicher Nutzer Aktiv seit 15.04.2016 0151 651 20 686 Altbau für Praxis/Büro/Yoga/Coaching/Musikschule o.ä. inkl. Glasfront, Küche, WC/Dusche im Winskiez 1.800 € Christburger Straße 00, 10405 Pankow - Prenzlauer Berg 04.11.2026 Art Mieten Fläche 71 m² Objektart Büros & Praxen Provision Provisionsfrei Küche Standort Christburger Straße 00, 10405 Pankow - Prenzlauer Berg Beschreibung IHRE VORTEILE MIT DIESER GEWERBEEINHEIT + Provisionsfreies Angebot + Sofort verfügbar + Wundervoll helle und breite Altbau-Gewerberäume + Mit weiter und bodentiefer Glasfront, Teeküche, WC mit Dusche u.v.m. + Gewerbelizenz als Musikschule vorhanden + Vielseitig nutzbar als Büro, Praxis, Musikschule oder Yogaraum + Langer, durchgehender Raum mit offenem vorderen Bereich (ca. 26,00 m²) + Große Fensterfront vorn und großes Fenster hinten + Außenwerbung am großen Schaufenster möglich + Zwei Zugänge: Haustür und eigene Glastür + Beliebter Winskiez mit sehr guter Anbindung an Tram und Ringbahn IHR ERSTER ÜBERBLICK Im beliebten Winskiez steht im Erdgeschoss der Christburger Straße 48 ein heller Altbau-Raum mit rund 71 m² zur Verfügung. Er ist lang und durchgehend geschnitten. Vorn öffnet er sich über eine große Glasfront zur Straße. Hinten sorgt ein großes Fenster für zusätzliches Licht. Der offene vordere Bereich misst ca. 26,00 m². Ein atmosphärischer Massivholz-Fußboden prägt den Raum, der durch eine Teeküche und ein WC mit Dusche ergänzt wird. Als Stauraum dient ein großes Regal hinter einem Vorhang. Die vorhandene Einrichtung mit 15 bequemen Stühlen, 14 Klappstühlen und einem Holztisch kann genutzt werden. Für den Raum besteht eine Gewerbelizenz als Musikschule. Er eignet sich ebenso für ein Büro, eine Praxis oder einen Yogaraum. Am großen Schaufenster ist A",
+   "lat": 52.53237109375,
+   "lng": 13.4262890625,
+   "location_precise": false,
+   "score": 92,
+   "verdict": "top",
+   "summary": null,
+   "pros": [
+    "Altbau: soffitti di solito alti",
+    "Già usato o pensato per sport/danza",
+    "Ex spazio musicale: probabile isolamento acustico",
+    "Piano terra o seminterrato"
+   ],
+   "cons": [
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T16:09:01+00:00",
+   "last_seen": "2026-11-30T16:09:01+00:00",
    "active": true
   },
   {
@@ -146,7 +192,53 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:05:06+00:00",
-   "last_seen": "2026-11-30T16:05:06+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3585336764",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/gewerbeflaeche-im-arnimkiez-prenzlauer-berg-179-m-zu-vermieten/3585336764-277-3490",
+   "source": "Kleinanzeigen",
+   "title": "Gewerbefläche im Arnimkiez / Prenzlauer Berg 179 m² zu vermieten",
+   "profile": "pole",
+   "postal_code": "10439",
+   "district": "Prenzlauer Berg",
+   "address": "10439 Pankow - Prenzlauer Berg",
+   "area_m2": 179.0,
+   "rent_eur": 2685,
+   "rent_type": null,
+   "price_per_m2": 15.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/df/df41f165-8610-45b4-8580-d9039dce9d43?rule=$_59.AUTO",
+   "description": "Gewerbefläche im Arnimkiez / Prenzlauer Berg 179 m² zu vermieten | Gewerbefläche im Arnimkiez / Prenzlauer Berg – 179 m² Charmantes Ladenlokal im Gründerzeit-Altbau in der Schönfließer Straße, Berlin Prenzlauer Berg Die Gewerbefläche besteht aus zwei durch das Treppenhaus getrennten Einheiten: • Straßenseitige... |  Gewerbefläche im Arnimkiez / Prenzlauer Berg – 179 m² Charmantes Ladenlokal im... 179 m² · 15 €/m² 3.700 € Von Privat | 3.700 € | Um diese Seite nutzen zu können, müssen Sie in Ihren Browser-Einstellungen JavaScript aktivieren. Kleinanzeigen Berlin Immobilien Gewerbeimmobilien Bild in Vollbild öffnen 1 / 3 P Paula Privater Nutzer Aktiv seit 15.07.2013 Gewerbefläche im Arnimkiez / Prenzlauer Berg 179 m² zu vermieten 3.700 € 10439 Pankow - Prenzlauer Berg 29.11.2026 Art Mieten Fläche 179 m² Objektart Weitere Gewerbeeinheiten Etage 0 Verfügbar ab Januar 2027 Baujahr 1910 Online-Besichtigung Nicht möglich Quadratmeterpreis 15 €/m² Monatsmiete für Gesamtfläche 3.700 € Kaution 9.000 € Provision Provisionsfrei Standort 10439 Pankow - Prenzlauer Berg Beschreibung Gewerbefläche im Arnimkiez / Prenzlauer Berg – 179 m² Charmantes Ladenlokal im Gründerzeit-Altbau in der Schönfließer Straße, Berlin Prenzlauer Berg Die Gewerbefläche besteht aus zwei durch das Treppenhaus getrennten Einheiten: • Straßenseitiges Ladenlokal: großzügige Verkaufsfläche, Schiebetüren und 2 große Schaufenster • Hofseitiger Bereich: Lagerfläche mit Küchenanschluss und WC Bisherige Nutzung: Getränke Hoffmann, anschließend Fahrradladen. Gewerbliche Nutzung genehmigt. Keine Vollgastronomie möglich. Café oder kalte Küche aber möglich Eckdaten: * Ca. 179 m² Gesamtfläche * 15 €/m² Nettokaltmiete * Ca. 3.700 € monatlich warm inkl. Nebenkosten * Mietvertragslaufzeit: 5 Jahre * Verfügbar ab Januar 2027 Hinweis: Kein Wasseranschluss in der straßenseitigen Ladeneinheit. Der Arnimkiez ist ein beliebter, gewachsener Kiez in Prenzlauer Berg mit schöner Altbausubstanz, Cafés und guter Nahversorgung. Gesucht wird ein geeigneter Nachmieter. Übernahme vorbehaltlich der Zustimmung des Vermieters. Bei Interesse gerne melden und Besichtigung vereinbaren. Nachricht schreiben Nachricht senden Nachricht schreiben Zur Merkliste hinzufügen Anzeige teilen P Paula TOP Zufriedenheit Sehr freundlich Sehr zuverlässig Privater Nutzer Aktiv seit 15.07.2013 16 Anzeigen online Folgen Anzeigen-ID 3585336764 Anzeige melden Exposé drucken Andere Anzeigen des Anbieters Alle Anzeigen dieses Anbieters Ergebnisse 6 10439 Pr",
+   "lat": 52.549140625,
+   "lng": 13.40583203125,
+   "location_precise": false,
+   "score": 85,
+   "verdict": "top",
+   "summary": null,
+   "pros": [
+    "Altbau: soffitti di solito alti",
+    "Già usato o pensato per sport/danza",
+    "Piano terra o seminterrato",
+    "Senza provvigione"
+   ],
+   "cons": [
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T16:09:05+00:00",
+   "last_seen": "2026-11-30T16:09:05+00:00",
    "active": true
   },
   {
@@ -193,7 +285,7 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:05:08+00:00",
-   "last_seen": "2026-11-30T16:05:08+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
    "active": true
   },
   {
@@ -289,6 +381,52 @@
    "active": true
   },
   {
+   "id": "ka-3580524767",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/repraesentative-altbau-gewerbeflaeche-in-begehrter-lage-von-prenzlauer-berg-fuer-praxis-oder-buero/3580524767-277-3491",
+   "source": "Kleinanzeigen",
+   "title": "Repräsentative Altbau-Gewerbefläche in begehrter Lage von Prenzlauer Berg für Praxis oder Büro",
+   "profile": "pole",
+   "postal_code": "10437",
+   "district": "Prenzlauer Berg",
+   "address": "Greifenhagener Straße 52, 10437 Pankow - Prenzlauer Berg",
+   "area_m2": 172.4,
+   "rent_eur": 3100.0,
+   "rent_type": null,
+   "price_per_m2": 18.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/db/db113236-dab4-4b52-8510-0b9c34a98436?rule=$_59.AUTO",
+   "description": "Repräsentative Altbau-Gewerbefläche in begehrter Lage von Prenzlauer Berg für Praxis oder Büro | In einem repräsentativen Berliner Altbau aus dem Jahr 1895 befindet sich diese attraktive Gewerbefläche mit einer Gesamtgröße von ca. 172,40 m². Die Immobilie liegt in der Greifenhagener Straße 52 im beliebten Berliner Ortsteil Prenzlauer Berg und... |  In einem repräsentativen Berliner Altbau aus dem Jahr 1895 befindet sich diese attraktive... 172,40 m² 3.100 € Vimerox Real Estate Management GmbH | 3.100 € | Um diese Seite nutzen zu können, müssen Sie in Ihren Browser-Einstellungen JavaScript aktivieren. Kleinanzeigen Berlin Immobilien Gewerbeimmobilien Bild in Vollbild öffnen 1 / 18 E ebre - Danijel Milosevic Gewerblicher Nutzer Aktiv seit 05.06.2019 Repräsentative Altbau-Gewerbefläche in begehrter Lage von Prenzlauer Berg für Praxis oder Büro 3.100 € Greifenhagener Straße 52, 10437 Pankow - Prenzlauer Berg 23.11.2026 Art Mieten Fläche 172,40 m² Objektart Büros & Praxen Etagen 0 Baujahr 1895 Nebenkosten 566 € Provision Provisionsfrei Denkmalobjekt Standort Greifenhagener Straße 52, 10437 Pankow - Prenzlauer Berg Beschreibung In einem repräsentativen Berliner Altbau aus dem Jahr 1895 befindet sich diese attraktive Gewerbefläche mit einer Gesamtgröße von ca. 172,40 m². Die Immobilie liegt in der Greifenhagener Straße 52 im beliebten Berliner Ortsteil Prenzlauer Berg und verbindet historischen Altbaucharme mit vielseitigen Nutzungsmöglichkeiten. Die großzügig geschnittenen Räumlichkeiten präsentieren sich hell und freundlich. Große Fensterflächen sorgen für einen angenehmen Tageslichteinfall und schaffen eine einladende Arbeitsatmosphäre. Die Böden in warmer Holzoptik sowie die teilweise sichtbaren Mauerwerksdetails verleihen den Räumen einen individuellen Charakter. Dank der großzügigen Fläche eignet sich das Objekt hervorragend für unterschiedliche gewerbliche Nutzungskonzepte, insbesondere als Praxis- oder Bürofläche. Ob für eine medizinische oder therapeutische Praxis, eine Kanzlei, eine Beratungsstelle oder ein modernes Büro – hier bietet sich Raum für individuelle Gestaltung und eine repräsentative Nutzung. Ein besonderes Merkmal ist die Lage in einem denkmalgeschützten Ensemble, die den historischen Charakter des Gebäudes zusätzlich unterstreicht. Die Kombination aus großzügiger Fläche, angenehmer Raumwirkung und gefragter Lage macht dieses Objekt zu einer interessanten Adresse für Unternehmen und Freiberufler, die einen besonderen Standort in Berlin such",
+   "lat": 52.5454765625,
+   "lng": 13.4198359375,
+   "location_precise": false,
+   "score": 70,
+   "verdict": "buono",
+   "summary": null,
+   "pros": [
+    "Altbau: soffitti di solito alti",
+    "Senza provvigione",
+    "Metratura giusta: 172 m²",
+    "Prezzo buono: 18,0 €/m²"
+   ],
+   "cons": [
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T16:09:05+00:00",
+   "last_seen": "2026-11-30T16:09:05+00:00",
+   "active": true
+  },
+  {
    "id": "ka-3582227486",
    "url": "https://www.kleinanzeigen.de/s-anzeige/tanzstudio-in-berlin-stunden-und-tageweise-mieten/3582227486-277-3353",
    "source": "Kleinanzeigen",
@@ -331,7 +469,7 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:05:06+00:00",
-   "last_seen": "2026-11-30T16:05:06+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
    "active": true
   },
   {
@@ -425,6 +563,51 @@
    "active": true
   },
   {
+   "id": "ka-3583179352",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kontorhaus-ladenflaeche-in-mitte-provisionsfrei/3583179352-277-3520",
+   "source": "Kleinanzeigen",
+   "title": "Kontorhaus | Ladenfläche in Mitte | provisionsfrei",
+   "profile": "pole",
+   "postal_code": "10117",
+   "district": "Mitte",
+   "address": null,
+   "area_m2": 132.0,
+   "rent_eur": 1320,
+   "rent_type": null,
+   "price_per_m2": 10.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0d359886-f4e3-43db-82ec-0c4cf6d851a8?rule=$_59.AUTO",
+   "description": "Kontorhaus | Ladenfläche in Mitte | provisionsfrei | Weitere Angaben: - Verfügbar ab: Kurzfristig - Lagerfläche: ca. 132 m² Lagebeschreibung: Entfernungen: Flughafen 24,6 km Fernbahnhof 1,1 km Bus 0,4 km |  Weitere Angaben: - Verfügbar ab: Kurzfristig - Lagerfläche: ca. 132... 132 m² · 10 €/m² VB J+J Struktur GmbH",
+   "lat": 52.51303125,
+   "lng": 13.38494921875,
+   "location_precise": false,
+   "score": 64,
+   "verdict": "buono",
+   "summary": null,
+   "pros": [
+    "Senza provvigione",
+    "Metratura giusta: 132 m²",
+    "Prezzo buono: 10,0 €/m²"
+   ],
+   "cons": [
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T16:09:13+00:00",
+   "last_seen": "2026-11-30T16:09:13+00:00",
+   "active": true
+  },
+  {
    "id": "web-kugler9",
    "url": "https://www.immonet.de/berlin/prenzlauer-berg-laden-einzelhandel.html",
    "source": "Immonet",
@@ -514,7 +697,7 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
    "active": true
   },
   {
@@ -560,7 +743,7 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:05:06+00:00",
-   "last_seen": "2026-11-30T16:05:06+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
    "active": true
   },
   {
@@ -608,6 +791,52 @@
    "active": true
   },
   {
+   "id": "ka-3521936101",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/84-m-in-berlin-mitte-provisionsfrei-spittelmarkt-raum-fuer-beauty-caf-retail/3521936101-277-3521",
+   "source": "Kleinanzeigen",
+   "title": "84 m² IN BERLIN MITTE- PROVISIONSFREI- SPITTELMARKT- RAUM FÜR BEAUTY, CAFÉ & RETAIL",
+   "profile": "pole",
+   "postal_code": "10179",
+   "district": "Mitte",
+   "address": "10179 Berlin - Mitte",
+   "area_m2": 84.5,
+   "rent_eur": 2113.0,
+   "rent_type": null,
+   "price_per_m2": 25.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": 2.75,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5b/5b130b30-b668-4dc3-8b5c-c50803fc66f3?rule=$_59.AUTO",
+   "description": "84 m² IN BERLIN MITTE- PROVISIONSFREI- SPITTELMARKT- RAUM FÜR BEAUTY, CAFÉ & RETAIL | Moderne Architektur im Herzen von Berlin-Mitte Das 1998 errichtete Büro- und Geschäftshaus befindet sich in zentraler Lage in Berlin-Mitte, unweit des Spittelmarkts. Die Gewerbefläche befindet sich im Erdgeschoss des gepflegten Büro- und Geschäfts... |  Moderne Architektur im Herzen von Berlin-Mitte Das 1998 errichtete Büro- und Geschäftshaus befindet... 84,50 m² 2.113 € Fauser Immobilien | 2.113 € | Um diese Seite nutzen zu können, müssen Sie in Ihren Browser-Einstellungen JavaScript aktivieren. Kleinanzeigen Berlin Immobilien Gewerbeimmobilien Bild in Vollbild öffnen 1 / 2 FI Fauser Immobilien - Nadine Fauser Gewerblicher Nutzer Aktiv seit 05.10.2020 0172-179-91-09 84 m² IN BERLIN MITTE- PROVISIONSFREI- SPITTELMARKT- RAUM FÜR BEAUTY, CAFÉ & RETAIL 2.113 € 10179 Berlin - Mitte 23.11.2026 Art Mieten Fläche 84,50 m² Objektart Einzelhandel & Kioske Baujahr 1998 Nebenkosten 5 € Provision Provisionsfrei Standort 10179 Berlin - Mitte Beschreibung Moderne Architektur im Herzen von Berlin-Mitte Das 1998 errichtete Büro- und Geschäftshaus befindet sich in zentraler Lage in Berlin-Mitte, unweit des Spittelmarkts. Die Gewerbefläche befindet sich im Erdgeschoss des gepflegten Büro- und Geschäftshauses. Die Außenansicht des Gebäudekomplexes in der Alten Jakobstraße besticht durch ein modernes und professionelles Erscheinungsbild. Die markante Fassade kombiniert zeitlose Steinelemente mit großzügigen, bodentiefen Glasfronten, die für eine optimale Lichtdurchflutung sorgen. Der repräsentative Eingangsbereich mit seiner klaren Linienführung und den strukturierten Säulenelementen verleiht dem Objekt einen hochwertigen Business-Charakter, der sich perfekt in das urbane und dynamische Umfeld der Berliner Mitte einfügt. Das moderne Geschäftshaus fügt sich in die zentrale innerstädtische Lage ein und bietet ein professionelles Umfeld für unterschiedliche gewerbliche Nutzungskonzepte. Die ca. 84 m² große Einheit ist direkt im Erdgeschoss gelegen und eignet sich ideal für Unternehmen, die einen gut erreichbaren Standort in Berlin-Mitte suchen. # Ausstattung Die vakante EHZ Fläche zeichnet sich durch eine gepflegte und funktionale Ausstattung aus. Bei den Bodenbelägen kommen je nach Mieterwunsch strapazierfähiger Gewerbeteppichboden oder ansprechende Laminatböden in Holzoptik zum Einsatz. Großzügige Fensterfronten sorgen für eine hervorragende natürliche Belichtung und sind mit einem außenliege",
+   "lat": 52.51306640625,
+   "lng": 13.416625,
+   "location_precise": false,
+   "score": 56,
+   "verdict": "forse",
+   "summary": null,
+   "pros": [
+    "Già usato o pensato per sport/danza",
+    "Piano terra o seminterrato",
+    "Studio/atelier: spazio aperto",
+    "Senza provvigione"
+   ],
+   "cons": [
+    "Soffitto basso: 2,75 m"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T16:09:05+00:00",
+   "last_seen": "2026-11-30T16:09:05+00:00",
+   "active": true
+  },
+  {
    "id": "ka-3582432305",
    "url": "https://www.kleinanzeigen.de/s-anzeige/beste-lage-berlin-mitte-u-rosa-lux-platz-buero-praxis-atelier/3582432305-277-3522",
    "source": "Kleinanzeigen",
@@ -651,7 +880,7 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:05:10+00:00",
-   "last_seen": "2026-11-30T16:05:10+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
    "active": true
   },
   {
@@ -873,6 +1102,100 @@
    "active": true
   },
   {
+   "id": "ka-3546546455",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/stilvolle-gewerbeflaeche-mit-industriecharme-und-hochwertiger-ausstattung/3546546455-277-9668",
+   "source": "Kleinanzeigen",
+   "title": "Stilvolle Gewerbefläche mit Industriecharme und hochwertiger Ausstattung",
+   "profile": "pole",
+   "postal_code": "10115",
+   "district": "Mitte",
+   "address": "Strelitzer Straße 59, 10115 Berlin - Mitte",
+   "area_m2": 53.42,
+   "rent_eur": 1267.0,
+   "rent_type": null,
+   "price_per_m2": 23.7,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9d/9dfa2192-f4e9-4e65-a6ae-315059207446?rule=$_59.AUTO",
+   "description": "Stilvolle Gewerbefläche mit Industriecharme und hochwertiger Ausstattung | Dieses Büro befindet sich in einem Gebäude in der Strelitzer Straße in Berlin (10115) und ist ab dem 1. November 2026 verfügbar. Im Untergeschoss erwarten Sie mehrere Arbeitsräume, die über einen Flur miteinander verbunden sind. Der Eingangsbereic... |  Dieses Büro befindet sich in einem Gebäude in der Strelitzer Straße in Berlin (10115) und ist ab... 53,42 m² 1.267 € Estavio GmbH | 1.267 € | Um diese Seite nutzen zu können, müssen Sie in Ihren Browser-Einstellungen JavaScript aktivieren. Kleinanzeigen Berlin Immobilien Gewerbeimmobilien Bild in Vollbild öffnen 1 / 5 EG Estavio GmbH - Karl Deutschmann Gewerblicher Nutzer Aktiv seit 07.05.2024 Stilvolle Gewerbefläche mit Industriecharme und hochwertiger Ausstattung 1.267 € Strelitzer Straße 59, 10115 Berlin - Mitte 19.11.2026 Art Mieten Fläche 53,42 m² Objektart Büros & Praxen Etage 0 Verfügbar ab November 2026 Nebenkosten 159 € Kaution 4.278 € Provision Provisionsfrei Küche Weitere Informationen 2023-Energieausweis-Strelitzerstr. 59.pdf Standort Strelitzer Straße 59, 10115 Berlin - Mitte Beschreibung Dieses Büro befindet sich in einem Gebäude in der Strelitzer Straße in Berlin (10115) und ist ab dem 1. November 2026 verfügbar. Im Untergeschoss erwarten Sie mehrere Arbeitsräume, die über einen Flur miteinander verbunden sind. Der Eingangsbereich schafft einen klaren Empfang, während die Büroräume 1 und 2 sowie der separate Büroraum 3 flexible Nutzungsmöglichkeiten für unterschiedliche Arbeitsabläufe bieten. Eine Küche ist ebenfalls vorhanden, ergänzt durch ein WC. Besonders praktisch ist die integrierte Küche, die den Arbeitsalltag erleichtert und kurze Wege im Büroalltag ermöglicht. # Ausstattung Für angenehme Wärme sorgt eine Gasheizung. Die Energieeffizienz ist mit der Klasse D ausgewiesen, was Ihnen eine solide Grundlage für planbare Betriebskosten bietet. Durch die vorhandene Küche im Büro sowie das WC ist der Arbeitsbereich funktional ausgestattet und auf den täglichen Bedarf ausgelegt. # Weitere Angaben - Verfügbar ab: 01.11.2026 - Objektzustand: vollständig renoviert - Qualität der Ausstattung: Gehoben - Bodenbelag: Parkett - Bürofläche: ca. 53,42 m² # Lagebeschreibung Die Lage in Berlin, Strelitzer Straße, bietet eine zentrale Anbindung innerhalb der Stadt. In der Umgebung finden sich typische Alltags- und Versorgungsmöglichkeiten, sodass kurze Wege für Einkäufe und Erledigungen möglich sind. Auch für Fahrten in andere Teile",
+   "lat": 52.53180859374999,
+   "lng": 13.38439921875,
+   "location_precise": false,
+   "score": 48,
+   "verdict": "forse",
+   "summary": null,
+   "pros": [
+    "Piano terra o seminterrato",
+    "Pavimento in legno",
+    "Senza provvigione"
+   ],
+   "cons": [
+    "Piccolo: 53 m²",
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T16:09:08+00:00",
+   "last_seen": "2026-11-30T16:09:08+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3561155922",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/rigaer-passage-kleine-gewerbeflaeche-mit-vielfaetiger-nutzungsmoeglichkeit/3561155922-277-3353",
+   "source": "Kleinanzeigen",
+   "title": "Rigaer Passage - kleine Gewerbefläche mit vielfätiger Nutzungsmöglichkeit",
+   "profile": "pole",
+   "postal_code": "10247",
+   "district": "Friedrichshain",
+   "address": "Rigaer Str. 29D, 10247 Friedrichshain-Kreuzberg - Friedrichshain",
+   "area_m2": 53.06,
+   "rent_eur": 690.0,
+   "rent_type": null,
+   "price_per_m2": 13.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/88/888ce38a-2704-443c-9743-1a4b26b616b9?rule=$_59.AUTO",
+   "description": "Rigaer Passage - kleine Gewerbefläche mit vielfätiger Nutzungsmöglichkeit | Vermietet wird eine kleine Gewerbefläche in ruhiger und grüner hofseitigen Lage. Die Fläche eignet sich zur Nutung als Büro oder z.B. einer Krativwerkstatt. Die darunterliegende Tiefgarage bietet PKW Stellplätze zur Anmietung für eine dauerhafte N... |  Vermietet wird eine kleine Gewerbefläche in ruhiger und grüner hofseitigen Lage. Die Fläche eignet... 53,06 m² 690 € | 690 € | Um diese Seite nutzen zu können, müssen Sie in Ihren Browser-Einstellungen JavaScript aktivieren. Kleinanzeigen Berlin Immobilien Gewerbeimmobilien Bild in Vollbild öffnen 1 / 4 VS Vonovia SE - Kundenservice - Vonovia SE Gewerblicher Nutzer Aktiv seit 16.05.2017 Rigaer Passage - kleine Gewerbefläche mit vielfätiger Nutzungsmöglichkeit 690 € Rigaer Str. 29D, 10247 Friedrichshain-Kreuzberg - Friedrichshain 18.11.2026 Art Mieten Fläche 53,06 m² Objektart Büros & Praxen Baujahr 1996 Nebenkosten 111 € Provision Provisionsfrei Stufenloser Zugang Standort Rigaer Str. 29D, 10247 Friedrichshain-Kreuzberg - Friedrichshain Beschreibung Vermietet wird eine kleine Gewerbefläche in ruhiger und grüner hofseitigen Lage. Die Fläche eignet sich zur Nutung als Büro oder z.B. einer Krativwerkstatt. Die darunterliegende Tiefgarage bietet PKW Stellplätze zur Anmietung für eine dauerhafte Nutzung an. Bei den ausgewiesenen Miet- und Nebenkostenbeträgen handelt es sich um Nettobeträge. Die Mietkaution beträgt 2.660,00 Euro. Die Einheit wird insbesondere nicht zur Nutzung als Spätkauf, Wettbüro oder zur gastronomischen Nutzung vermietet. # Ausstattung barrierefrei; Aufzug; Bad mit Fenster; große Wohnküche; Laminat; tapeziert; Zentralheizung; Fernwärme; Isolierverglasung; Fahrradabstellraum; Gegensprechanlage; vollständige Wärmedämmung; EG-Wohnung; Mehrfamilienhaus; # Weitere Angaben - Zimmer: 3 - Verfügbar ab: sofort - Warmmiete: 913,78 € - Heizkosten: 113,00 € - Bürofläche: ca. 53,06 m² # Lagebeschreibung Das Gebäude, erbaut 1996, ist zwischen der Frankfurter Allee, Silvio-Meier- und Rigaer Straße gelegen. Der nach zwei Seiten offene Block wirkt im Innenbereich durch seine intensive Begrünung und die ruhige, abgeschirmte Lage wie eine kleine Oase. Unmittelbar am Rathauscenter gelegen, befinden sich Geschäfte, Lokale und Ärzte. Die Verkehrsanbindung ist aufgrund der in der Nähe gelegenen U-Bahn Station Samariterstraße und die in Kürze erreichbare Frankfurter Allee hervorragend. # Sonstiges Hinweise darüber, wie die Deutsche Wohnen Ih",
+   "lat": 52.515453125,
+   "lng": 13.46387109375,
+   "location_precise": false,
+   "score": 47,
+   "verdict": "forse",
+   "summary": null,
+   "pros": [
+    "Piano terra o seminterrato",
+    "Nel cortile, più tranquillo",
+    "Senza provvigione",
+    "Prezzo buono: 13,0 €/m²"
+   ],
+   "cons": [
+    "Potrebbe essere un'abitazione",
+    "Piccolo: 53 m²",
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T16:09:10+00:00",
+   "last_seen": "2026-11-30T16:09:10+00:00",
+   "active": true
+  },
+  {
    "id": "ka-3534256804",
    "url": "https://www.kleinanzeigen.de/s-anzeige/buero-loft-mit-besonderem-flair/3534256804-277-3521",
    "source": "Kleinanzeigen",
@@ -917,7 +1240,7 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:05:08+00:00",
-   "last_seen": "2026-11-30T16:05:08+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
    "active": true
   },
   {
@@ -960,6 +1283,55 @@
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3584267805",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/provisionsfrei-attraktive-ladenflaeche-in-nachgefragter-schroederst/3584267805-277-9668",
+   "source": "Kleinanzeigen",
+   "title": "PROVISIONSFREI:Attraktive Ladenfläche in nachgefragter Schröderst",
+   "profile": "pole",
+   "postal_code": "10115",
+   "district": "Mitte",
+   "address": "Schröderstraße 11, 10115 Berlin - Mitte",
+   "area_m2": 55.0,
+   "rent_eur": 2190.0,
+   "rent_type": null,
+   "price_per_m2": 39.8,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e2/e2d5de95-8fd2-4d59-8e2f-34fe060eaf53?rule=$_59.AUTO",
+   "description": "PROVISIONSFREI:Attraktive Ladenfläche in nachgefragter Schröderst | AB APRIL 2027 Nutzfläche: ca. 55 m2 Objektart: Stilles Gewerbe, kann als Büro oder Laden benutzt werden. Keine Gastronomie Vorderhaus Erdgeschoss, sonnige Seite Miete pro Monat: 2190 EUR Netto plus 19% Umst Nebenkosten: Ca 250 EUR plus 19%... |  AB APRIL 2027 Nutzfläche: ca. 55 m2 Objektart: Stilles Gewerbe, kann als Büro oder Laden benutzt... 55 m² 2.190 € Von Privat | 2.190 € | Um diese Seite nutzen zu können, müssen Sie in Ihren Browser-Einstellungen JavaScript aktivieren. Kleinanzeigen Berlin Immobilien Gewerbeimmobilien Bild in Vollbild öffnen 1 / 14 B Bea Privater Nutzer Aktiv seit 02.10.2016 PROVISIONSFREI:Attraktive Ladenfläche in nachgefragter Schröderst 2.190 € Schröderstraße 11, 10115 Berlin - Mitte 28.11.2026 Art Mieten Fläche 55 m² Objektart Einzelhandel & Kioske Verfügbar ab April 2027 Provision Provisionsfrei Standort Schröderstraße 11, 10115 Berlin - Mitte Beschreibung AB APRIL 2027 Nutzfläche: ca. 55 m2 Objektart: Stilles Gewerbe, kann als Büro oder Laden benutzt werden. Keine Gastronomie Vorderhaus Erdgeschoss, sonnige Seite Miete pro Monat: 2190 EUR Netto plus 19% Umst Nebenkosten: Ca 250 EUR plus 19% Umst Kaution & Mieterhöhung: Jaehliche Mieterhöhung 3%, Kaution 5NKM 100 EUR einmalig beim Einzug und 100 EUR einmalig beim Auszug an WEG als Umzugspauschale Anzahl der Zimmer: 2 Zimmer, Toilette und Handwaschbecken Im hinteren Zimmer wurden vom Vormieter eine Trennwand eingebaut. Damit entstand ein extra Abstellraum. Türen: Baualtersübliche Holztüren. Die Einheit verfügt über einen Zugang vom Treppenhaus und einen straßenseitigen Eingang. Fenster: Holzfenster mit Isolierverglasung, bzw. aufgearbeitete Holzfenster. Rollläden an der Straßen- und Hofseite Hauseingang/ Treppenhaus: Attraktiver, sanierter Hauseingang. Fliesenboden. Aufgearbeitetes Treppenhaus, siehe Fotos. Die Einheit verfügt über einen Zugang vom Treppenhaus und einen straßenseitigen Eingang Keller: Grosser Kellerraum im gleichen Gebaede 100 EUR pro Monat Küche: Mini-Küche inkl Geschirrspuehler vorhanden und kann übernommen weden. Sanitär: Die Einheit verfügt über Toilette und Handwaschbecken Energieverbrauchskennwert: Verbrauchsausweis, Enegrieverbrauch 97,2 kWh/(m2 a) mit Warmwasser, Gas, Baujahr 1905 Decken: Kellerdecke massiv; Geschossdecke zum Obergeschoss als baualtersübliche Holzbalkendecke Lage: Die angebotene Erdgeschosseinheit befindet sich in der nachgefragter Schröderstraße in Berlin Mitte. Der Bez",
+   "lat": 52.5301953125,
+   "lng": 13.38422734375,
+   "location_precise": false,
+   "score": 37,
+   "verdict": "no",
+   "summary": null,
+   "pros": [
+    "Altbau: soffitti di solito alti",
+    "Piano terra o seminterrato",
+    "Nel cortile, più tranquillo",
+    "Senza provvigione"
+   ],
+   "cons": [
+    "Potrebbe essere un'abitazione",
+    "Piccolo: 55 m²",
+    "Caro: 39,8 €/m²",
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T16:09:11+00:00",
+   "last_seen": "2026-11-30T16:09:11+00:00",
    "active": true
   },
   {
@@ -1008,7 +1380,7 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:05:11+00:00",
-   "last_seen": "2026-11-30T16:05:11+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
    "active": true
   },
   {
@@ -1056,7 +1428,146 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:05:08+00:00",
-   "last_seen": "2026-11-30T16:05:08+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3569606795",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/titel-yoga-pilates-tanzraeume-zu-vermieten-kulturbrauerei/3569606795-277-3489",
+   "source": "Kleinanzeigen",
+   "title": "Titel: Yoga-, Pilates- & Tanzräume zu vermieten | Kulturbrauerei",
+   "profile": "pole",
+   "postal_code": "10435",
+   "district": "Prenzlauer Berg",
+   "address": "Schönhauser Allee 36, 10435 Pankow - Prenzlauer Berg",
+   "area_m2": 120.0,
+   "rent_eur": null,
+   "rent_type": null,
+   "price_per_m2": null,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/12/123e8db3-9b45-4330-8414-e8958572d930?rule=$_59.AUTO",
+   "description": "Titel: Yoga-, Pilates- & Tanzräume zu vermieten | Kulturbrauerei | Du suchst einen schönen und professionellen Raum für deine Kurse, Workshops oder Trainings? Wir vom Team Jangada vermieten unsere zwei großzügigen Studios in der beliebten Kulturbrauerei in Berlin-Prenzlauer Berg. Standort: Kulturbrauerei, Schön... |  Du suchst einen schönen und professionellen Raum für deine Kurse, Workshops oder Trainings? Wir... VB Von Privat | VB | Um diese Seite nutzen zu können, müssen Sie in Ihren Browser-Einstellungen JavaScript aktivieren. Kleinanzeigen Berlin Immobilien Gewerbeimmobilien Bild in Vollbild öffnen 1 / 3 S Santos Privater Nutzer Aktiv seit 25.04.2023 Titel: Yoga-, Pilates- & Tanzräume zu vermieten | Kulturbrauerei VB Schönhauser Allee 36, 10435 Pankow - Prenzlauer Berg 12.11.2026 Art Mieten Objektart Weitere Gewerbeeinheiten Verfügbar ab November 2026 Küche Standort Schönhauser Allee 36, 10435 Pankow - Prenzlauer Berg Beschreibung Du suchst einen schönen und professionellen Raum für deine Kurse, Workshops oder Trainings? Wir vom Team Jangada vermieten unsere zwei großzügigen Studios in der beliebten Kulturbrauerei in Berlin-Prenzlauer Berg. Standort: Kulturbrauerei, Schönhauser Allee 36, 10435 Berlin Unsere Räumlichkeiten: Studio 1: ca. 120 m² Studio 2: ca. 100 m² Spiegel und Schwingboden Musikanlage Umkleiden und sanitäre Einrichtungen Zentrale Lage mit guter Verkehrsanbindung Ideal geeignet für: Yoga, Pilates & Meditation Tanz- und Bewegungskurse Fitness, Stretching & Körperarbeit Workshops und Seminare Theaterproben und kreative Projekte Verfügbarkeit: Montag bis Freitag bis 16:00 Uhr. Sowohl einmalige Buchungen als auch regelmäßige wöchentliche Termine sind möglich. Mietpreise auf Anfrage. Bei regelmäßiger Nutzung bieten wir gerne individuelle Konditionen an. Du hast Interesse oder möchtest dir die Räume persönlich ansehen? Dann schreib uns gerne mit deinem gewünschten Wochentag, der Uhrzeit und einer kurzen Beschreibung deines Angebots. Wir freuen uns auf deine Nachricht! Gio – Team Jangada Kulturbrauerei Berlin Nachricht schreiben Nachricht senden Nachricht schreiben Zur Merkliste hinzufügen Anzeige teilen S Santos OK Zufriedenheit Privater Nutzer Aktiv seit 25.04.2023 1 Anzeigen online Folgen Anzeigen-ID 3569606795 Anzeige melden Exposé drucken Das könnte dich auch interessieren Ergebnisse 3 14943 Luckenwalde 29.10.2026 Gewerbefläche Luckenwalde AIR BNB, Büro, Lager oder Zimmer Gewerbefläche in Luckenwalde zu vermieten Du suchst eine Gewerbeflä",
+   "lat": 52.5402421875,
+   "lng": 13.40798046875,
+   "location_precise": false,
+   "score": 33,
+   "verdict": "no",
+   "summary": null,
+   "pros": [
+    "Già usato o pensato per sport/danza",
+    "Studio/atelier: spazio aperto",
+    "Metratura giusta: 120 m²"
+   ],
+   "cons": [
+    "Posto in coworking, non un locale",
+    "Affitto non indicato",
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T16:08:59+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3577298144",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/flexible-gewerbeflaeche-mit-ca-207m-in-innenstadtlage/3577298144-277-3522",
+   "source": "Kleinanzeigen",
+   "title": "Flexible Gewerbefläche mit ca. 207m² in Innenstadtlage",
+   "profile": "pole",
+   "postal_code": "10178",
+   "district": "Mitte",
+   "address": "Gertraudenstraße 18-20, 10178 Berlin - Mitte",
+   "area_m2": 207.0,
+   "rent_eur": 22800.0,
+   "rent_type": null,
+   "price_per_m2": 110.1,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/79/7907517b-ffff-467b-8ab5-03e147f220ba?rule=$_59.AUTO",
+   "description": "Flexible Gewerbefläche mit ca. 207m² in Innenstadtlage | Ein inspirierendes Arbeitsumfeld in zentraler Lage ~ das ist Ihr Standort auf der Fischerinsel! Zwischen Potsdamer Platz und Alexanderplatz gelegen, finden sich in dem eindrucksvollen Geschäftsgebäude großzügige und vielseitig nutzbare Flächen, di... |  Ein inspirierendes Arbeitsumfeld in zentraler Lage ~ das ist Ihr Standort auf der... 207 m² 22.800 € Covivio Immobilien GmbH | 22.800 € | Um diese Seite nutzen zu können, müssen Sie in Ihren Browser-Einstellungen JavaScript aktivieren. Kleinanzeigen Berlin Immobilien Gewerbeimmobilien Bild in Vollbild öffnen 1 / 6 CN Covivio Niederlassung Hauptverwaltung - Jean-Pierre Gix Gewerblicher Nutzer Aktiv seit 04.11.2016 +49 30 221821 129 Flexible Gewerbefläche mit ca. 207m² in Innenstadtlage 22.800 € Gertraudenstraße 18-20, 10178 Berlin - Mitte 20.11.2026 Art Mieten Fläche 207 m² Objektart Einzelhandel & Kioske Baujahr 2002 Nebenkosten 600 € Kaution 17.970 € Provision Provisionsfrei Parkplätze vorhanden Standort Gertraudenstraße 18-20, 10178 Berlin - Mitte Beschreibung Ein inspirierendes Arbeitsumfeld in zentraler Lage ~ das ist Ihr Standort auf der Fischerinsel! Zwischen Potsdamer Platz und Alexanderplatz gelegen, finden sich in dem eindrucksvollen Geschäftsgebäude großzügige und vielseitig nutzbare Flächen, die sich den verschiedensten Anforderungen anpassen lassen. Ob Thinktanks für's Startup oder etabliertes Unternehmen mit Bedarf nach vielen Einzelbüros: Lassen Sie uns über Ihre Wünsche sprechen! In der neuen Förderperiode ab 2022 gibt es in Berlin gemäß dieser Vorgabe C-Fördergebiete und D-Fördergebiete sowie Gebiete, in denen keine GRW-Förderung möglich ist. Das Objekt liegt im Fördergebieten-C. Hier dürfen Investitionshilfen mit Mitteln der Gemeinschaftsaufgabe 'Verbesserung der regionalen Wirtschaftsstruktur' und mit anderen öffentlichen gewährt werden. Wir freuen uns auf Ihre Anfrage und sind gerne für Sie da! # Ausstattung Auf einen Blick: - barrierefreier Zugang - Klimaanlage - rollenfester Bodenbelag - Bodentanks in allen Räumen - bodentiefe Schallschutzfenster - elektrische Außenjalousien vor allen Fenstern - voll ausgestattete Teeküche - hell geflieste Sanitärräume - belüfteter Serverraum - Highspeed-Internet - hervorragende Anbindung an den ÖPNV - separat anmietbare Stellplätze in der Tiefgarage # Weitere Angaben - Zimmer: 3 - Separate WCs: 1 - Verfügbar ab: sofort - Objektzustand: nach Vereinbarung - Qualität der Ausstattung: Standard - Bode",
+   "lat": 52.5127492,
+   "lng": 13.403771,
+   "location_precise": true,
+   "score": 33,
+   "verdict": "no",
+   "summary": null,
+   "pros": [
+    "Senza provvigione",
+    "Metratura giusta: 207 m²"
+   ],
+   "cons": [
+    "Sopra il budget: 22.800 €",
+    "Caro: 110,1 €/m²",
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T16:09:06+00:00",
+   "last_seen": "2026-11-30T16:09:06+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3318583504",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kursraum-fuer-yoga-pilates-personal-training/3318583504-277-9668",
+   "source": "Kleinanzeigen",
+   "title": "Kursraum für Yoga, Pilates, Personal Training",
+   "profile": "pole",
+   "postal_code": "10115",
+   "district": "Mitte",
+   "address": "Bergstraße 27, 10115 Berlin - Mitte",
+   "area_m2": 40.0,
+   "rent_eur": 1600,
+   "rent_type": null,
+   "price_per_m2": 40.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/eb/ebda3a50-2300-40e5-a57b-a7161b2835a8?rule=$_59.AUTO",
+   "description": "Kursraum für Yoga, Pilates, Personal Training | Hallo, Du suchst einen Raum für Personal Training oder einen Kursraum für einmalige oder auch wöchentliche Kurse im Bereich Yoga, Pilates, Meditation, Qi Gong oder auch Tanzkurse für Kinder oder Erwachsene? Dann bist du hier richtig! Ausstattung... |  Hallo, Du suchst einen Raum für Personal Training oder einen Kursraum für einmalige oder auch... 40 m² · Online-Besichtigung 40 € | 40 € | Um diese Seite nutzen zu können, müssen Sie in Ihren Browser-Einstellungen JavaScript aktivieren. Kleinanzeigen Berlin Immobilien Gewerbeimmobilien Bild in Vollbild öffnen 1 / 6 BR Bianca Röpke Gewerblicher Nutzer Aktiv seit 26.09.2025 Kursraum für Yoga, Pilates, Personal Training 40 € Bergstraße 27, 10115 Berlin - Mitte 05.02.2026 Art Mieten Fläche 40 m² Objektart Büros & Praxen Etage 2 Online-Besichtigung Möglich Standort Bergstraße 27, 10115 Berlin - Mitte Beschreibung Hallo, Du suchst einen Raum für Personal Training oder einen Kursraum für einmalige oder auch wöchentliche Kurse im Bereich Yoga, Pilates, Meditation, Qi Gong oder auch Tanzkurse für Kinder oder Erwachsene? Dann bist du hier richtig! Ausstattung: - Yogamatten, Trainingsmatten, Weichbodenmatte mit Kletterwand - Meditationskissen, Yogablöcke, Yogagurte, Pilatesbälle - Hanteln, Langhantelstange, Kettlebell, Pezzibälle - Balancekissen, Balancetrainer, diverse Kleingeräte - Flowin-Matte, Flexibar - Slingtrainer, Trampolin, Battle-Rope Zur gemeinsamen Nutzung steht die Küche zur Verfügung. Bei Fragen gerne fragen ;) Viele Grüße Bianca Röpke Rechtliche Angaben Rechtliche Angaben The Family Osteopath Heilpraktikerin Bianca Röpke Postanschrift: Bergstraße 27 10115 Berlin Kontakt: Telefon: 01794604375 E-Mail: praxis@thefamilyosteopath.de Vertreten durch: Inhaberin Bianca Röpke Nachricht schreiben Nachricht senden Nachricht schreiben Zur Merkliste hinzufügen Anzeige teilen BR Bianca Röpke Gewerblicher Nutzer Aktiv seit 26.09.2025 1 Anzeigen online Folgen Anzeigen-ID 3318583504 Anzeige melden Exposé drucken Das könnte dich auch interessieren Ergebnisse 14 12557 Köpenick 30.11.2026 vielseitig nutzbarer Praxisraum gegenüber Altstadt Köpenick heller Praxisraum für halbe/ganze Tage/ab 2 h wöchentlich/monatlich oder... 60 € 24 m² Online-Besichtigung 13 10625 Charlottenburg 09.11.2026 Tanzraum & Kursraum in Berlin-Charlottenburg zu vermieten Heller & komfortabler Raum in Charlottenburg zu vermieten Wir vermieten zwei schöne Räume für... 30 € 3 10997 Kreuzberg 06.10.2026 Rent ",
+   "lat": 52.5333671875,
+   "lng": 13.381090625,
+   "location_precise": false,
+   "score": 32,
+   "verdict": "no",
+   "summary": null,
+   "pros": [
+    "Già usato o pensato per sport/danza",
+    "C'è una doccia"
+   ],
+   "cons": [
+    "Piccolo: 40 m²",
+    "Caro: 40,0 €/m²",
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T16:09:03+00:00",
+   "last_seen": "2026-11-30T16:09:03+00:00",
    "active": true
   },
   {
@@ -1145,7 +1656,55 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:05:06+00:00",
-   "last_seen": "2026-11-30T16:05:06+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3567388955",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/praxisraum-studio-fuer-yoga-koerperarbeit-therapie/3567388955-277-3353",
+   "source": "Kleinanzeigen",
+   "title": "Praxisraum / Studio für Yoga, Körperarbeit, Therapie",
+   "profile": "pole",
+   "postal_code": "10247",
+   "district": "Friedrichshain",
+   "address": "Voigtstraße 13, 10247 Friedrichshain-Kreuzberg - Friedrichshain",
+   "area_m2": 55.0,
+   "rent_eur": 120.0,
+   "rent_type": null,
+   "price_per_m2": 2.2,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/47/4748780f-2d66-484e-9544-1781f0a3e318?rule=$_59.AUTO",
+   "description": "Praxisraum / Studio für Yoga, Körperarbeit, Therapie | Unser hübsches und ruhiges 55 m² großes Studio im Herzen des schönen Samariterkiezes steht ab sofort von Freitag bis Sonntag zur Untermiete bereit. Das Studio ist ideal geeignet für Körperarbeit, Psychotherapie, Coaching, Meditation, Yoga, kleine ... |  Unser hübsches und ruhiges 55 m² großes Studio im Herzen des schönen Samariterkiezes steht ab... 55 m² 120 € VB Von Privat | 120 € VB | Um diese Seite nutzen zu können, müssen Sie in Ihren Browser-Einstellungen JavaScript aktivieren. Kleinanzeigen Berlin Immobilien Gewerbeimmobilien Bild in Vollbild öffnen 1 / 9 M Mica Privater Nutzer Aktiv seit 26.11.2013 Praxisraum / Studio für Yoga, Körperarbeit, Therapie 120 € VB Voigtstraße 13, 10247 Friedrichshain-Kreuzberg - Friedrichshain 10.11.2026 Art Mieten Fläche 55 m² Objektart Büros & Praxen Etage 0 Verfügbar ab November 2026 Online-Besichtigung Nicht möglich Provision Provisionsfrei Standort Voigtstraße 13, 10247 Friedrichshain-Kreuzberg - Friedrichshain Beschreibung Unser hübsches und ruhiges 55 m² großes Studio im Herzen des schönen Samariterkiezes steht ab sofort von Freitag bis Sonntag zur Untermiete bereit. Das Studio ist ideal geeignet für Körperarbeit, Psychotherapie, Coaching, Meditation, Yoga, kleine Workshops und Gruppensitzungen. Verfügbare Zeitfenster: - Samstag ganztägig - Sonntag ganztägig Wichtig: wir suchen Menschen, die langfristig bei uns im Studio praktizieren möchten. Unsere Preise sind deshalb monatlich – d.h. der Preis ist z.B. 220€ für alle Samstage in einem Monat zusammen (d.h. für 4-5 ganze Tage): • 120 € für einen halben Tag (7:30–14:30 Uhr oder 15:00–22:00 Uhr) • 220 € für einen ganzen Tag (7:30–22:00 Uhr) • 200 € pro Tag bei Buchung von zwei oder mehr ganzen Tagen Bei Interesse schreib uns bitte kurz, wer du bist und wofür du das Studio nutzen möchtest. Wir freuen uns schon dich kennenzulernen! :) Viele Grüße, Mica & Max ENGLISH______________________________________________ Our lovely and peaceful 55m2 studio located in the heart of beautiful Samariterkiez is available to rent Friday to Sunday, starting immediately. It is perfect for bodywork, psychotherapy, coaching, meditation, yoga, small workshops and group sessions. Available time slots: - Saturday all day - Sunday all day Important: we are looking for people who would like to practice at our studio on a long-term basis. Our prices are therefore charged on a monthly basis – i.e. the price is, for example, €220 for all Satu",
+   "lat": 52.51269140625,
+   "lng": 13.467996093750001,
+   "location_precise": false,
+   "score": 27,
+   "verdict": "no",
+   "summary": null,
+   "pros": [
+    "Già usato o pensato per sport/danza",
+    "Nel cortile, più tranquillo",
+    "Studio/atelier: spazio aperto",
+    "Senza provvigione"
+   ],
+   "cons": [
+    "Sembra una vendita, non un affitto",
+    "Piccolo: 55 m²",
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T16:09:00+00:00",
+   "last_seen": "2026-11-30T16:09:00+00:00",
    "active": true
   },
   {
@@ -1192,7 +1751,7 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:05:08+00:00",
-   "last_seen": "2026-11-30T16:05:08+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
    "active": true
   },
   {
@@ -1240,7 +1799,100 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:05:08+00:00",
-   "last_seen": "2026-11-30T16:05:08+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3577298125",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/geraeumige-gewerbeflaeche-mit-ca-753-m-in-innenstadtlage/3577298125-277-3522",
+   "source": "Kleinanzeigen",
+   "title": "Geräumige Gewerbefläche mit ca. 753 m² in Innenstadtlage",
+   "profile": "pole",
+   "postal_code": "10178",
+   "district": "Mitte",
+   "address": "Gertraudenstraße 18-20, 10178 Berlin - Mitte",
+   "area_m2": 753.74,
+   "rent_eur": 22800.0,
+   "rent_type": null,
+   "price_per_m2": 30.2,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ad/ad716b07-2e91-4239-86fe-b3eae8da94bc?rule=$_59.AUTO",
+   "description": "Geräumige Gewerbefläche mit ca. 753 m² in Innenstadtlage | Ein inspirierendes Arbeitsumfeld in zentraler Lage ~ das ist Ihr Standort auf der Fischerinsel! Zwischen Potsdamer Platz und Alexanderplatz gelegen, finden sich in dem eindrucksvollen Geschäftsgebäude großzügige und vielseitig nutzbare Flächen, di... |  Ein inspirierendes Arbeitsumfeld in zentraler Lage ~ das ist Ihr Standort auf der... 753,74 m² 22.800 € Covivio Immobilien GmbH | 22.800 € | Um diese Seite nutzen zu können, müssen Sie in Ihren Browser-Einstellungen JavaScript aktivieren. Kleinanzeigen Berlin Immobilien Gewerbeimmobilien Bild in Vollbild öffnen 1 / 6 CN Covivio Niederlassung Hauptverwaltung - Jean-Pierre Gix Gewerblicher Nutzer Aktiv seit 04.11.2016 +49 30 221821 129 Geräumige Gewerbefläche mit ca. 753 m² in Innenstadtlage 22.800 € Gertraudenstraße 18-20, 10178 Berlin - Mitte 20.11.2026 Art Mieten Fläche 753,74 m² Objektart Einzelhandel & Kioske Baujahr 2002 Nebenkosten 2.500 € Kaution 40.470 € Provision Provisionsfrei Parkplätze vorhanden Standort Gertraudenstraße 18-20, 10178 Berlin - Mitte Beschreibung Ein inspirierendes Arbeitsumfeld in zentraler Lage ~ das ist Ihr Standort auf der Fischerinsel! Zwischen Potsdamer Platz und Alexanderplatz gelegen, finden sich in dem eindrucksvollen Geschäftsgebäude großzügige und vielseitig nutzbare Flächen, die sich den verschiedensten Anforderungen anpassen lassen. Ob Thinktanks für's Startup oder etabliertes Unternehmen mit Bedarf nach vielen Einzelbüros: Lassen Sie uns über Ihre Wünsche sprechen! In der neuen Förderperiode ab 2022 gibt es in Berlin gemäß dieser Vorgabe C-Fördergebiete und D-Fördergebiete sowie Gebiete, in denen keine GRW-Förderung möglich ist. Das Objekt liegt im Fördergebieten-C. Hier dürfen Investitionshilfen mit Mitteln der Gemeinschaftsaufgabe 'Verbesserung der regionalen Wirtschaftsstruktur' und mit anderen öffentlichen gewährt werden. Wir freuen uns auf Ihre Anfrage und sind gerne für Sie da! # Ausstattung Auf einen Blick: - barrierefreier Zugang - Klimaanlage - rollenfester Bodenbelag - Bodentanks in allen Räumen - bodentiefe Schallschutzfenster - elektrische Außenjalousien vor allen Fenstern - voll ausgestattete Teeküche - hell geflieste Sanitärräume - belüfteter Serverraum - Highspeed-Internet - hervorragende Anbindung an den ÖPNV - separat anmietbare Stellplätze in der Tiefgarage # Weitere Angaben - Zimmer: 3 - Separate WCs: 1 - Verfügbar ab: sofort - Objektzustand: nach Vereinbarung - Qualität der Ausstattung: Sta",
+   "lat": 52.5127492,
+   "lng": 13.403771,
+   "location_precise": true,
+   "score": 15,
+   "verdict": "no",
+   "summary": null,
+   "pros": [
+    "Senza provvigione"
+   ],
+   "cons": [
+    "Molto grande: 754 m²",
+    "Sopra il budget: 22.800 €",
+    "Caro: 30,2 €/m²",
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T16:09:08+00:00",
+   "last_seen": "2026-11-30T16:09:08+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3580575989",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/lounge-yogaraum-teambueros-berlin-prenzlauer-berg-flexible-groessen-provisionsfrei/3580575989-277-3492",
+   "source": "Kleinanzeigen",
+   "title": "Lounge, Yogaraum & Teambüros | Berlin-Prenzlauer Berg | flexible Größen | PROVISIONSFREI",
+   "profile": "pole",
+   "postal_code": "10405",
+   "district": "Prenzlauer Berg",
+   "address": "10405 Pankow - Prenzlauer Berg",
+   "area_m2": 770.0,
+   "rent_eur": null,
+   "rent_type": null,
+   "price_per_m2": null,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ce/ce90d89c-bfe4-4267-ad44-7bd58cf57104?rule=$_59.AUTO",
+   "description": "Lounge, Yogaraum & Teambüros | Berlin-Prenzlauer Berg | flexible Größen | PROVISIONSFREI | Flexspace in Berlin-Prenzlauer Berg: rund 1.770 m² im Erstbezug, mit Aufzug. Lounge-Bereiche mit Holzfußboden, viel Grün und Sitznischen sowie ein Meetingraum mit Screen ergänzen die Teambüros mit Schreibtischen und ergonomischen Drehstühlen. Bode... |  Flexspace in Berlin-Prenzlauer Berg: rund 1.770 m² im Erstbezug, mit Aufzug. Lounge-Bereiche mit... 1.770 m² VB My Office - Mein Büro | VB | Um diese Seite nutzen zu können, müssen Sie in Ihren Browser-Einstellungen JavaScript aktivieren. Kleinanzeigen Berlin Immobilien Gewerbeimmobilien Bild in Vollbild öffnen 1 / 10 MO My Office - Mein Büro e.K. - Diana Heumüller Gewerblicher Nutzer Aktiv seit 05.10.2022 004930220120111 Lounge, Yogaraum & Teambüros | Berlin-Prenzlauer Berg | flexible Größen | PROVISIONSFREI VB 10405 Pankow - Prenzlauer Berg 23.11.2026 Art Mieten Fläche 1.770 m² Fläche teilbar ab 10 m² Objektart Büros & Praxen Etage 0 Verfügbar ab November 2026 Provision Provisionsfrei DV-Verkabelung Standort 10405 Pankow - Prenzlauer Berg Beschreibung Flexspace in Berlin-Prenzlauer Berg: rund 1.770 m² im Erstbezug, mit Aufzug. Lounge-Bereiche mit Holzfußboden, viel Grün und Sitznischen sowie ein Meetingraum mit Screen ergänzen die Teambüros mit Schreibtischen und ergonomischen Drehstühlen. Bodentiefe Fenster mit Sichtschutz sorgen für helles Arbeiten, ein eigener Yogaraum für kurze Auszeiten. Ideal für Teams, die flexibel bleiben wollen – provisionsfrei. # Ausstattung Schreibtischstuhl, Schreibtisch, Rollcontainer # Weitere Angaben - Verfügbar ab: sofort - Objektzustand: Erstbezug - Bodenbelag: Fliesen, Teppich - Hinweis zur Kaution: 3 Monatsmieten - Bürofläche: ca. 1770 m² # Lagebeschreibung Dieser Standort befindet sich in einer hervorragenden Lage. Der Stadtteil ist für kreative Köpfe, Start-ups und Künstler berühmt. Neben den benachbarten Bars und Restaurants finden Sie zahlreiche kulturelle Sehenswürdigkeiten und Grünanlagen in unmittelbarer Umgebung. Dank öffentlicher Verkehrsmittel direkt vor der Tür und der privaten Parkgarage des Gebäudes ist die Anfahrt zur Arbeit ausgesprochen angenehm.Entfernungen: Einkaufsmoeglichkeiten 0,5 km Flughafen 23 km Fernbahnhof 1,4 km Autobahn 5,8 km U/S Bahn 0,9 km Bus 0,2 km Gaststaetten 0 km Zentrum 2,9 km Anbieter-Objekt-ID: B-RU-0152 Rechtliche Angaben Rechtliche Angaben My Office - Mein Büro e. K. Kronenstr.,3 10117 Berlin E-mail: diana@myoffice.berlin Tel.: +49 30 22012",
+   "lat": 52.53248046875,
+   "lng": 13.426589843750001,
+   "location_precise": false,
+   "score": 13,
+   "verdict": "no",
+   "summary": null,
+   "pros": [
+    "Già usato o pensato per sport/danza",
+    "Senza provvigione"
+   ],
+   "cons": [
+    "Posto in coworking, non un locale",
+    "Molto grande: 770 m²",
+    "Affitto non indicato",
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T16:08:59+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
    "active": true
   },
   {
@@ -1289,7 +1941,54 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:05:08+00:00",
-   "last_seen": "2026-11-30T16:05:08+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3420207993",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/nur-noch-eine-praxisflaeche-verfuegbar-teilbar-ab-ca-180m2/3420207993-277-9662",
+   "source": "Kleinanzeigen",
+   "title": "Nur noch eine Praxisfläche verfügbar! Teilbar ab ca. 180m2",
+   "profile": "pole",
+   "postal_code": "10249",
+   "district": "Friedrichshain",
+   "address": "10249 Pankow - Prenzlauer Berg",
+   "area_m2": 420.0,
+   "rent_eur": 15750,
+   "rent_type": null,
+   "price_per_m2": 37.5,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/79/79a7e201-a591-42e5-abc2-f4d6a70554c7?rule=$_59.AUTO",
+   "description": "Nur noch eine Praxisfläche verfügbar! Teilbar ab ca. 180m2 | Nach dem Entwurf von Brenner Krohm und Partner Architekten entsteht im belebten Berliner Stadtbezirk Friedrichshain auf dem Eckgrundstück Mühsamstraße/ Ebertystraße ein Wohn- und Geschäftshaus mit prägnant ausgearbeiteter Ecke. Verteilt auf 8 Etag... |  Nach dem Entwurf von Brenner Krohm und Partner Architekten entsteht im belebten Berliner... 420 m² · 37,50 €/m² VB IMMOADDICT Immobilienservice GmbH | VB | Um diese Seite nutzen zu können, müssen Sie in Ihren Browser-Einstellungen JavaScript aktivieren. Kleinanzeigen Berlin Immobilien Gewerbeimmobilien Bild in Vollbild öffnen II IMMOADDICT Immobilienservice GmbH - Nadine Capoen Gewerblicher Nutzer Aktiv seit 12.06.2021 +49 173 8679748 Nur noch eine Praxisfläche verfügbar! Teilbar ab ca. 180m2 VB 10249 Pankow - Prenzlauer Berg 26.11.2026 Art Mieten Fläche 420 m² Fläche teilbar ab 137 m² Objektart Büros & Praxen Etage 1 Baujahr 2026 Quadratmeterpreis 37,50 €/m² Provision Provisionsfrei Starkstrom DV-Verkabelung Stufenloser Zugang Standort 10249 Pankow - Prenzlauer Berg Beschreibung Nach dem Entwurf von Brenner Krohm und Partner Architekten entsteht im belebten Berliner Stadtbezirk Friedrichshain auf dem Eckgrundstück Mühsamstraße/ Ebertystraße ein Wohn- und Geschäftshaus mit prägnant ausgearbeiteter Ecke. Verteilt auf 8 Etagen entstehen insgesamt ca. 3000 m² Wohn-/Nutzfläche. Das Objekt umfasst 45 Wohnungen und 3 Gewerbeeinheiten, welche im Erdgeschoss und im Obergeschoss verortet sind. Das Eckhaus beeindruckt nicht nur durch seine ausdrucksstarke Ecklösung, sondern vor allem durch die pointierte Fassadengestaltung. So grenzt sich der gewerblich genutzte Teil klar gegenüber den darüber liegenden Wohnbereichen ab. Detaillierte horizontale und vertikale Gestaltungselemente verleihen dem Gebäude sein charakteristisches Erscheinungsbild. Für das Objekt wird eine DGNB-Zertifizierung in Gold angestrebt. # Ausstattung 45 WE 3 Gewerbeeinheiten 4.234m² BGF # Weitere Angaben - Objektzustand: Erstbezug - Qualität der Ausstattung: Gehoben - Bürofläche: ca. 805 m² # Sonstiges HAFTUNG Wir weisen darauf hin, dass die von uns weitergegebenen Objektinformationen, Unterlagen, Grundrisse, Vermarktungspläne oder Ähnliches vom Eigentümer, bzw. Vermieter zur Verfügung gestellt wurden. Eine Haftung für die Richtigkeit oder Vollständigkeit der Angaben übernehmen wir daher nicht. Es obliegt daher unseren Kunden, die darin enthaltenen Objektinformationen und Angaben auf ihre",
+   "lat": 52.522511718749996,
+   "lng": 13.44544140625,
+   "location_precise": false,
+   "score": 10,
+   "verdict": "no",
+   "summary": null,
+   "pros": [
+    "Piano terra o seminterrato",
+    "Senza provvigione"
+   ],
+   "cons": [
+    "Potrebbe essere un'abitazione",
+    "Molto grande: 420 m²",
+    "Sopra il budget: 15.750 €",
+    "Caro: 37,5 €/m²"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T16:09:05+00:00",
+   "last_seen": "2026-11-30T16:09:05+00:00",
    "active": true
   },
   {
@@ -1338,7 +2037,7 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:05:08+00:00",
-   "last_seen": "2026-11-30T16:05:08+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
    "active": true
   },
   {
@@ -1385,7 +2084,7 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:05:08+00:00",
-   "last_seen": "2026-11-30T16:05:08+00:00",
+   "last_seen": "2026-11-30T16:08:59+00:00",
    "active": true
   }
  ]
