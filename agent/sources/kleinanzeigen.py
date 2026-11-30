@@ -115,12 +115,14 @@ def parse_detail(html: str) -> dict:
     if not description:
         og = tree.css_first('meta[property="og:description"], meta[name="description"]')
         description = clean_ws(og.attributes.get("content")) if og else ""
-    if not details:
-        main = tree.css_first("main") or tree.body
-        if main is not None:
-            for sc in main.css("script, style, nav, footer"):
-                sc.decompose()
-            details = [_text(main)[:3000]]
+    if not description:
+        for sc in tree.css('script[type="application/ld+json"]'):
+            try:
+                data = json.loads(sc.text())
+            except ValueError:
+                continue
+            if isinstance(data, dict) and len(str(data.get("description") or "")) > len(description):
+                description = clean_ws(str(data["description"]))
     price = _text(tree.css_first("#viewad-price"))
     street = _text(tree.css_first("#street-address"))
     locality = _text(tree.css_first("#viewad-locality"))

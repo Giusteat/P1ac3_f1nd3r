@@ -50,7 +50,6 @@ jobs:
           KIEZ_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
           KIEZ_MODEL: ${{ vars.KIEZ_MODEL }}
           KIEZ_MAX_NEW: ${{ vars.KIEZ_MAX_NEW }}
-          KIEZ_DEBUG_DUMP: "1"
         run: python -m agent.main
 
       - name: Salva i dati
@@ -94,5 +93,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: web/dist
+      - name: Attesa breve (GitHub a volte non vede subito il pacchetto appena caricato)
+        run: sleep 20
       - id: pages
         uses: actions/deploy-pages@v5
