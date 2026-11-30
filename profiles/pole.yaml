@@ -1,6 +1,7 @@
 # Profilo di ricerca: studio di pole dance
 # Modifica questo file per cambiare cosa cerca l'agente.
 # Per il café basterà copiarlo in profiles/cafe.yaml e adattarlo.
+# La valutazione AI usa Groq (secret GROQ_API_KEY nel repository).
 
 id: pole
 name: Studio di pole dance
