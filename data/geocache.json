@@ -15,5 +15,13 @@
  ],
  "Strelitzer Straße 59, 10115 Berlin - Mitte, 10115 Berlin": null,
  "Rigaer Str. 29D, 10247 Friedrichshain-Kreuzberg - Friedrichshain, 10247 Berlin": null,
- "Schröderstraße 11, 10115 Berlin - Mitte, 10115 Berlin": null
+ "Schröderstraße 11, 10115 Berlin - Mitte, 10115 Berlin": null,
+ "Christburger Straße 48, 10405 Berlin": [
+  52.5369048,
+  13.4240801
+ ],
+ "Greifenhagener Straße 52, 10437 Berlin": [
+  52.5480446,
+  13.4155312
+ ]
 }
