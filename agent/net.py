@@ -1,0 +1,48 @@
+"""Client HTTP gentile: un browser normale, pause tra le richieste, nessun retry aggressivo."""
+from __future__ import annotations
+
+import logging
+import random
+import time
+
+import httpx
+
+log = logging.getLogger(__name__)
+
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+    ),
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "de-DE,de;q=0.9,en;q=0.6",
+}
+
+_client: httpx.Client | None = None
+_last_request = 0.0
+
+
+def client() -> httpx.Client:
+    global _client
+    if _client is None:
+        _client = httpx.Client(headers=HEADERS, timeout=25, follow_redirects=True)
+    return _client
+
+
+def polite_get(url: str, min_delay: float = 2.0, **kwargs) -> httpx.Response | None:
+    """GET con pausa tra le richieste. Restituisce None se la pagina non è raggiungibile."""
+    global _last_request
+    wait = min_delay + random.uniform(0, 1.2) - (time.monotonic() - _last_request)
+    if wait > 0:
+        time.sleep(wait)
+    try:
+        r = client().get(url, **kwargs)
+        _last_request = time.monotonic()
+        if r.status_code != 200:
+            log.warning("HTTP %s per %s", r.status_code, url)
+            return None
+        return r
+    except httpx.HTTPError as e:
+        _last_request = time.monotonic()
+        log.warning("Errore di rete per %s: %s", url, e)
+        return None

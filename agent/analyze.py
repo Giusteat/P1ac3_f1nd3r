@@ -1,0 +1,223 @@
+"""Valutazione di un annuncio: con l'AI gratuita di GitHub Models, oppure a regole."""
+from __future__ import annotations
+
+import json
+import logging
+import re
+import time
+
+import httpx
+
+from .config import Profile, Settings
+from .models import RawListing
+from .parsing import find_ceiling
+
+log = logging.getLogger(__name__)
+
+SYSTEM = """Sei un agente immobiliare esperto di Berlino che aiuta una persona a trovare un locale commerciale in affitto.
+Ricevi il testo di un annuncio (di solito in tedesco) e i requisiti del progetto.
+Rispondi SOLO con un oggetto JSON valido, senza testo prima o dopo, con queste chiavi:
+{
+  "is_rental_offer": bool,      // true solo se è un'offerta di affitto di un locale (non vendita, non "cerco", non coworking)
+  "title_it": str,              // titolo breve e chiaro in italiano, max 70 caratteri
+  "address": str|null,          // via e numero se presenti
+  "postal_code": str|null,
+  "area_m2": number|null,       // superficie totale
+  "rent_eur": number|null,      // affitto mensile in euro
+  "rent_type": "kalt"|"warm"|null,
+  "available_from": str|null,
+  "floor": str|null,            // es. "piano terra", "1° piano", "cortile"
+  "ceiling_height_m": number|null,
+  "commission": bool|null,      // true se c'è provvigione per l'inquilino
+  "score": int,                 // 0-100: quanto è adatto al progetto
+  "verdict": "top"|"buono"|"forse"|"no",
+  "summary": str,               // 1-2 frasi in italiano, concrete
+  "pros": [str],                // max 4, in italiano, brevi
+  "cons": [str],                // max 4, in italiano, brevi (includi le incognite importanti)
+  "questions_de": [str],        // max 4 domande in tedesco da fare al proprietario
+  "contact_message_de": str     // messaggio breve e cordiale in tedesco per chiedere una visita, firmato "[Name]"
+}
+Regole per il punteggio: sii severo e onesto. Se un dato critico manca (es. altezza del soffitto) non inventarlo: abbassa un po' il punteggio e mettilo tra i contro e tra le domande.
+top >= 80, buono 60-79, forse 40-59, no < 40. Un annuncio che non è un'offerta di affitto ha score 0 e verdict "no"."""
+
+
+def _user_prompt(raw: RawListing, profile: Profile) -> str:
+    return f"""PROGETTO: {profile.name}
+Zone e CAP ammessi: {json.dumps(profile.postal_codes, ensure_ascii=False)}
+Superficie: minimo {profile.area_min} m², ideale {profile.area_ideal} m², massimo {profile.area_max} m²
+Affitto massimo: {profile.max_rent_eur} €/mese
+Requisiti:
+{profile.requirements}
+
+ANNUNCIO ({raw.source}) {raw.url}
+Titolo: {raw.title}
+Dati già estratti: CAP={raw.postal_code}, m²={raw.area_m2}, affitto={raw.rent_eur}
+Testo:
+{raw.text[:5000]}"""
+
+
+def _extract_json(content: str) -> dict:
+    content = content.strip()
+    content = re.sub(r"^```(?:json)?|```$", "", content, flags=re.M).strip()
+    start, end = content.find("{"), content.rfind("}")
+    return json.loads(content[start : end + 1])
+
+
+class AIAnalyzer:
+    """Chiama GitHub Models (API compatibile OpenAI). Si spegne da sola se le quote finiscono."""
+
+    def __init__(self, settings: Settings):
+        self.s = settings
+        self.enabled = bool(settings.llm_token)
+        self.model = settings.model
+        self.calls = 0
+
+    def analyze(self, raw: RawListing, profile: Profile) -> dict | None:
+        if not self.enabled:
+            return None
+        for model in (self.model, self.s.fallback_model):
+            try:
+                r = httpx.post(
+                    self.s.llm_url,
+                    headers={"Authorization": f"Bearer {self.s.llm_token}", "Content-Type": "application/json"},
+                    json={
+                        "model": model,
+                        "temperature": 0.2,
+                        "response_format": {"type": "json_object"},
+                        "messages": [
+                            {"role": "system", "content": SYSTEM},
+                            {"role": "user", "content": _user_prompt(raw, profile)},
+                        ],
+                    },
+                    timeout=60,
+                )
+            except httpx.HTTPError as e:
+                log.warning("AI non raggiungibile (%s): %s", model, e)
+                continue
+            if r.status_code == 429:
+                log.warning("Quota gratuita esaurita per %s", model)
+                continue
+            if r.status_code != 200:
+                log.warning("AI %s ha risposto %s: %s", model, r.status_code, r.text[:200])
+                continue
+            try:
+                data = _extract_json(r.json()["choices"][0]["message"]["content"])
+            except (KeyError, ValueError, json.JSONDecodeError) as e:
+                log.warning("Risposta AI non leggibile: %s", e)
+                continue
+            self.calls += 1
+            self.model = model
+            data["_model"] = model
+            time.sleep(4)  # resta sotto il limite di richieste al minuto
+            return data
+        log.warning("AI disattivata per questo giro: uso il punteggio a regole")
+        self.enabled = False
+        return None
+
+
+# ---------------------------------------------------------------------------
+# Punteggio a regole: gratis, sempre disponibile, meno raffinato
+# ---------------------------------------------------------------------------
+
+GOOD = {
+    r"loft": ("Loft: spazi aperti e soffitti alti", 8),
+    r"altbau": ("Altbau: soffitti di solito alti", 6),
+    r"hohe?n? decken|deckenh(ö|oe)he": ("Soffitti alti citati", 8),
+    r"gewerbehof|fabrik|remise|halle": ("Gewerbehof / ex fabbrica: meno vicini disturbati", 8),
+    r"tanz|yoga|pilates|sport|fitness|bewegung": ("Già usato o pensato per sport/danza", 10),
+    r"musikschule|proberaum": ("Ex spazio musicale: probabile isolamento acustico", 6),
+    r"erdgeschoss|\beg\b|ebenerdig|souterrain": ("Piano terra o seminterrato", 5),
+    r"hinterhof|innenhof|ruhig": ("Nel cortile, più tranquillo", 4),
+    r"atelier|studio": ("Studio/atelier: spazio aperto", 5),
+    r"parkett|dielen": ("Pavimento in legno", 3),
+    r"dusche": ("C'è una doccia", 5),
+    r"provisionsfrei|ohne makler": ("Senza provvigione", 3),
+}
+BAD = {
+    r"zu verkaufen|kaufpreis|verkaufe|rendite|kapitalanlage": ("Sembra una vendita, non un affitto", 40),
+    r"\bsuchen? (eine?n? |nach )?(gewerbe|laden|r(ä|a)um|fläche|büro|immobilie|location|objekt)|(fläche|laden|raum|räume|location|immobilie|objekt) gesucht": ("Sembra un annuncio 'cerco'", 40),
+    r"coworking|schreibtisch|arbeitsplatz": ("Posto in coworking, non un locale", 35),
+    r"döner|imbiss|späti|shisha": ("Cessione di attività gastronomica", 20),
+    r"ablöse|abstand": ("C'è una buonuscita da pagare", 8),
+    r"wohnung|wohnfläche": ("Potrebbe essere un'abitazione", 10),
+}
+
+
+def rule_score(raw: RawListing, profile: Profile) -> dict:
+    text = f"{raw.title} {raw.text}".lower()
+    score, pros, cons = 45, [], []
+    for pattern, (label, pts) in GOOD.items():
+        if re.search(pattern, text):
+            score += pts
+            pros.append(label)
+    if re.search(r"kein\w*\s+(sport|lärm|musik|fitness|tanz)", text):
+        score -= 30
+        cons.append("Il proprietario esclude sport o rumore")
+    # "keine Gastro, kein Späti" non deve contare come cessione di attività
+    text_no_neg = re.sub(r"kein\w*\s+[\w-]+", " ", text)
+    for pattern, (label, pts) in BAD.items():
+        if re.search(pattern, text_no_neg):
+            score -= pts
+            cons.append(label)
+
+    area, rent = raw.area_m2, raw.rent_eur
+    if area:
+        if profile.area_min and area < profile.area_min:
+            score -= 20 if area < profile.area_min * 0.75 else 8
+            cons.append(f"Piccolo: {area:.0f} m²")
+        elif profile.area_max and area > profile.area_max:
+            score -= 10
+            cons.append(f"Molto grande: {area:.0f} m²")
+        else:
+            score += 8
+            pros.append(f"Metratura giusta: {area:.0f} m²")
+    else:
+        cons.append("Metratura non indicata")
+    if rent:
+        if profile.max_rent_eur and rent > profile.max_rent_eur:
+            score -= 15
+            cons.append(f"Sopra il budget: {rent:,.0f} €".replace(",", "."))
+        if area:
+            ppm = rent / area
+            if ppm <= 18:
+                score += 8
+                pros.append(f"Prezzo buono: {ppm:.1f} €/m²".replace(".", ","))
+            elif ppm > 30:
+                score -= 8
+                cons.append(f"Caro: {ppm:.1f} €/m²".replace(".", ","))
+    else:
+        cons.append("Affitto non indicato")
+
+    ceiling = find_ceiling(raw.text)
+    if ceiling:
+        if ceiling >= 3.2:
+            score += 10
+            pros.append(f"Soffitto {ceiling:.2f} m".replace(".", ","))
+        elif ceiling < 2.8:
+            score -= 20
+            cons.append(f"Soffitto basso: {ceiling:.2f} m".replace(".", ","))
+    else:
+        cons.append("Altezza del soffitto da verificare")
+
+    score = max(0, min(100, score))
+    verdict = "top" if score >= 80 else "buono" if score >= 60 else "forse" if score >= 40 else "no"
+    return {
+        "score": score,
+        "verdict": verdict,
+        "summary": None,
+        "pros": pros[:4],
+        "cons": cons[:4],
+        "ceiling_height_m": ceiling,
+        "questions_de": [
+            "Wie hoch ist die Decke (lichte Raumhöhe)?",
+            "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+            "Wie hoch sind die Nebenkosten?",
+            "Ab wann ist die Fläche verfügbar?",
+        ],
+        "contact_message_de": (
+            "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines "
+            "Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). "
+            "Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe "
+            "und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]"
+        ),
+    }

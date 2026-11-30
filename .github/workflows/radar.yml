@@ -1,0 +1,98 @@
+name: Kiez Radar
+
+# Ogni 6 ore l'agente cerca annunci nuovi, salva i dati nel repository
+# e ripubblica l'app su GitHub Pages. Tutto gratis.
+on:
+  schedule:
+    - cron: "17 5,11,17,23 * * *"   # 4 volte al giorno (orari UTC)
+  workflow_dispatch:                 # pulsante "Run workflow" per lanciarlo a mano
+    inputs:
+      skip_agent:
+        description: "Pubblica solo l'app, senza far girare l'agente"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["web/**", "profiles/**", ".github/workflows/radar.yml"]
+
+permissions:
+  contents: write    # per salvare data/listings.json
+  models: read       # GitHub Models: l'AI gratuita usata dall'agente
+  pages: write
+  id-token: write
+
+concurrency:
+  group: kiez-radar
+  cancel-in-progress: false
+
+jobs:
+  agent:
+    if: github.event_name != 'push' && !inputs.skip_agent
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Test veloci
+        run: python -m pytest -q
+
+      - name: Giro dell'agente
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          KIEZ_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          KIEZ_MODEL: ${{ vars.KIEZ_MODEL }}
+          KIEZ_MAX_NEW: ${{ vars.KIEZ_MAX_NEW }}
+        run: python -m agent.main
+
+      - name: Salva i dati
+        run: |
+          git config user.name "kiez-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Nessun cambiamento"
+          else
+            git commit -m "Annunci aggiornati $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git pull --rebase
+            git push
+          fi
+
+  deploy:
+    needs: agent
+    if: always() && needs.agent.result != 'failure'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # prende anche il commit dei dati appena fatto
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Build dell'app
+        working-directory: web
+        run: |
+          npm ci
+          npm run build
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+      - id: pages
+        uses: actions/deploy-pages@v4

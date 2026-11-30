@@ -1,0 +1,674 @@
+{
+ "meta": {
+  "updated_at": "2026-11-30T15:37:26+00:00",
+  "last_run": {
+   "at": "seed",
+   "profiles": [
+    {
+     "profile": "pole",
+     "found": 14,
+     "new": 14
+    }
+   ],
+   "note": "dati iniziali raccolti a mano il 30/11/2026"
+  }
+ },
+ "profiles": {
+  "pole": {
+   "name": "Studio di pole dance",
+   "postal_codes": {
+    "Mitte": [
+     "10115",
+     "10117",
+     "10119",
+     "10178",
+     "10179"
+    ],
+    "Prenzlauer Berg": [
+     "10405",
+     "10407",
+     "10409",
+     "10435",
+     "10437",
+     "10439"
+    ],
+    "Friedrichshain": [
+     "10243",
+     "10245",
+     "10247",
+     "10249"
+    ]
+   },
+   "area_m2": {
+    "min": 70,
+    "ideal": 120,
+    "max": 250
+   },
+   "max_rent_eur": 3800
+  }
+ },
+ "listings": [
+  {
+   "id": "web-pariser8",
+   "url": "https://www.immobilienscout24.de/gewerbe-flaechen/de/berlin/berlin/friedrichshain-kreuzberg/loft-mieten/",
+   "source": "ImmoScout24",
+   "title": "Loft-Büro mit Deckenhöhe bis 6,9 m",
+   "profile": "pole",
+   "postal_code": "10243",
+   "district": "Friedrichshain",
+   "address": "Straße der Pariser Kommune 8",
+   "area_m2": null,
+   "rent_eur": null,
+   "rent_type": null,
+   "price_per_m2": null,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": 6.9,
+   "commission": null,
+   "image": null,
+   "description": "Loft-Büro mit Deckenhöhe bis 6,9 m | Loft-Büro mit Deckenhöhe bis 6,9 m, Straße der Pariser Kommune 8, Friedrichshain. Preis und Fläche auf Anfrage. Link führt zur Ergebnisliste.",
+   "lat": 52.51439453125,
+   "lng": 13.43575390625,
+   "location_precise": false,
+   "score": 71,
+   "verdict": "buono",
+   "summary": null,
+   "pros": [
+    "Loft: spazi aperti e soffitti alti",
+    "Soffitti alti citati",
+    "Soffitto 6,90 m"
+   ],
+   "cons": [
+    "Metratura non indicata",
+    "Affitto non indicato"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3500520643",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/arbeiten-im-denkmalschutz-gewerbeflaeche-auf-der-karl-marx-allee-provisionsfrei/3500520643-277-3354",
+   "source": "Kleinanzeigen",
+   "title": "Gewerbefläche im Denkmalschutz, Karl-Marx-Allee",
+   "profile": "pole",
+   "postal_code": "10243",
+   "district": "Friedrichshain",
+   "address": "Karl-Marx-Allee",
+   "area_m2": 190,
+   "rent_eur": 3230,
+   "rent_type": null,
+   "price_per_m2": 17.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": null,
+   "description": "Gewerbefläche im Denkmalschutz, Karl-Marx-Allee | Provisionsfrei. Arbeiten im Denkmalschutz: Gewerbefläche 190 m² in den historischen Bauten der Karl-Marx-Allee, Altbau. 3.230 €.",
+   "lat": 52.50958203125,
+   "lng": 13.43755859375,
+   "location_precise": false,
+   "score": 70,
+   "verdict": "buono",
+   "summary": null,
+   "pros": [
+    "Altbau: soffitti di solito alti",
+    "Senza provvigione",
+    "Metratura giusta: 190 m²",
+    "Prezzo buono: 17,0 €/m²"
+   ],
+   "cons": [
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3500521792",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/provisionsfrei-attraktive-gewerbeflaeche-in-prenzlauer-berg-pankow-/3500521792-277-3492",
+   "source": "Kleinanzeigen",
+   "title": "Provisionsfrei: Attraktive Gewerbefläche in Prenzlauer Berg",
+   "profile": "pole",
+   "postal_code": "10405",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": 169.99,
+   "rent_eur": 1615,
+   "rent_type": null,
+   "price_per_m2": 9.5,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": null,
+   "description": "Provisionsfrei: Attraktive Gewerbefläche in Prenzlauer Berg | Provisionsfrei. Gewerbefläche ca. 170 m² in Prenzlauer Berg/Pankow, Miete 1.615 €. Nutzung und Etage im Inserat prüfen.",
+   "lat": 52.53351953125,
+   "lng": 13.426203125,
+   "location_precise": false,
+   "score": 64,
+   "verdict": "buono",
+   "summary": null,
+   "pros": [
+    "Senza provvigione",
+    "Metratura giusta: 170 m²",
+    "Prezzo buono: 9,5 €/m²"
+   ],
+   "cons": [
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3482074937",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/helles-geraeumiges-ladengeschaeft-in-perfekter-lage-provisionsfrei-/3482074937-277-3493",
+   "source": "Kleinanzeigen",
+   "title": "Helles, geräumiges Ladengeschäft",
+   "profile": "pole",
+   "postal_code": "10407",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": 228.42,
+   "rent_eur": 3655,
+   "rent_type": null,
+   "price_per_m2": 16.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": null,
+   "description": "Helles, geräumiges Ladengeschäft | Provisionsfrei. Helles Ladengeschäft 228 m², 3.655 €.",
+   "lat": 52.5379296875,
+   "lng": 13.44183984375,
+   "location_precise": false,
+   "score": 64,
+   "verdict": "buono",
+   "summary": null,
+   "pros": [
+    "Senza provvigione",
+    "Metratura giusta: 228 m²",
+    "Prezzo buono: 16,0 €/m²"
+   ],
+   "cons": [
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  },
+  {
+   "id": "web-kugler9",
+   "url": "https://www.immonet.de/berlin/prenzlauer-berg-laden-einzelhandel.html",
+   "source": "Immonet",
+   "title": "Ex-Musikschule, Kuglerstraße 9",
+   "profile": "pole",
+   "postal_code": "10439",
+   "district": "Prenzlauer Berg",
+   "address": "Kuglerstraße 9",
+   "area_m2": 112.7,
+   "rent_eur": 2029,
+   "rent_type": null,
+   "price_per_m2": 18.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": null,
+   "description": "Ex-Musikschule, Kuglerstraße 9 | Laden zur Miete, provisionsfrei, 3 Zimmer, 112,7 m², 18 €/m². Derzeit an eine Musikschule vermietet, die den Betrieb einstellt; Anmietung voraussichtlich ab 01.07.2026. Link führt zur Ergebnisliste.",
+   "lat": 52.552722656250005,
+   "lng": 13.4142109375,
+   "location_precise": false,
+   "score": 62,
+   "verdict": "buono",
+   "summary": null,
+   "pros": [
+    "Ex spazio musicale: probabile isolamento acustico",
+    "Senza provvigione",
+    "Metratura giusta: 113 m²"
+   ],
+   "cons": [
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3508511209",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/tanz-yoga-bewegung-sport-tanzstudio-in-prenzlauer-berg/3508511209-277-3492",
+   "source": "Kleinanzeigen",
+   "title": "Tanzstudio in der Immanuelkirchstraße (stundenweise)",
+   "profile": "pole",
+   "postal_code": "10405",
+   "district": "Prenzlauer Berg",
+   "address": "Immanuelkirchstraße 6",
+   "area_m2": 130,
+   "rent_eur": null,
+   "rent_type": null,
+   "price_per_m2": null,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": null,
+   "description": "Tanzstudio in der Immanuelkirchstraße (stundenweise) | Tanz Yoga Sport Bewegung Tanzstudio 130 m², stundenweise zu vermieten, langfristige Mieter für regelmäßige Kurse gesucht. Parkett, 7,5 m Spiegelwand, Soundanlage, zwei WCs. Kein eigener Mietvertrag für die ganze Fläche.",
+   "lat": 52.531058593750004,
+   "lng": 13.423710937500001,
+   "location_precise": false,
+   "score": 58,
+   "verdict": "forse",
+   "summary": null,
+   "pros": [
+    "Già studio di danza: puoi iniziare i corsi subito",
+    "Già usato o pensato per sport/danza",
+    "Studio/atelier: spazio aperto",
+    "Pavimento in legno"
+   ],
+   "cons": [
+    "Solo affitto a ore, non tutto tuo",
+    "Affitto non indicato",
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3500523203",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/provisionsfrei-vielseitige-gewerbeflaeche-in-top-lage-prenzlauer-berg-perfekt-fuer-ihr-business-/3500523203-277-3492",
+   "source": "Kleinanzeigen",
+   "title": "Provisionsfrei: Vielseitige Gewerbefläche in Top-Lage",
+   "profile": "pole",
+   "postal_code": "10405",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": 139.14,
+   "rent_eur": 2505,
+   "rent_type": null,
+   "price_per_m2": 18.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": null,
+   "description": "Provisionsfrei: Vielseitige Gewerbefläche in Top-Lage | Provisionsfrei. Vielseitige Gewerbefläche 139 m², 2.505 €.",
+   "lat": 52.5352421875,
+   "lng": 13.428308593750002,
+   "location_precise": false,
+   "score": 56,
+   "verdict": "forse",
+   "summary": null,
+   "pros": [
+    "Senza provvigione",
+    "Metratura giusta: 139 m²"
+   ],
+   "cons": [
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  },
+  {
+   "id": "web-strelitzer2",
+   "url": "https://wohnglueck.de/property/1504525",
+   "source": "wohnglueck",
+   "title": "Loft im Erdgeschoss, Strelitzer Straße 2",
+   "profile": "pole",
+   "postal_code": "10115",
+   "district": "Mitte",
+   "address": "Strelitzer Straße 2",
+   "area_m2": 63,
+   "rent_eur": 1323,
+   "rent_type": null,
+   "price_per_m2": 21.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": null,
+   "description": "Loft im Erdgeschoss, Strelitzer Straße 2 | Büro/Praxis, Loft im kreativen Zentrum von Mitte. Erdgeschoss, ruhige Innenhoflage, vollständig modernisiert, große Fensterfronten, Baujahr 1880, bezugsfrei ab 01.08.2026. 63 m², Kaltmiete 1.323 €.",
+   "lat": 52.5303046875,
+   "lng": 13.3873640625,
+   "location_precise": false,
+   "score": 54,
+   "verdict": "forse",
+   "summary": null,
+   "pros": [
+    "Loft: spazi aperti e soffitti alti",
+    "Piano terra o seminterrato",
+    "Nel cortile, più tranquillo"
+   ],
+   "cons": [
+    "Piccolo: 63 m²",
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3498651176",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ladengeschaeft-sucht-nachmieter-in-berlin-prenzlauer-berg/3498651176-277-3489",
+   "source": "Kleinanzeigen",
+   "title": "Ladengeschäft sucht Nachmieter",
+   "profile": "pole",
+   "postal_code": "10435",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": 107,
+   "rent_eur": 2000,
+   "rent_type": null,
+   "price_per_m2": 18.7,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": null,
+   "description": "Ladengeschäft sucht Nachmieter | Ladengeschäft 107 m² sucht Nachmieter, 2.000 €.",
+   "lat": 52.53578515625,
+   "lng": 13.411546875,
+   "location_precise": false,
+   "score": 53,
+   "verdict": "forse",
+   "summary": null,
+   "pros": [
+    "Metratura giusta: 107 m²"
+   ],
+   "cons": [
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3519991360",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ca-115-m-charmante-laden-buero-praxisflaeche-in-traumlage-ausbau-n-mieterwunsch-/3519991360-277-3352",
+   "source": "Kleinanzeigen",
+   "title": "Ca. 115 m² charmante Laden-/Büro-/Praxisfläche",
+   "profile": "pole",
+   "postal_code": "10245",
+   "district": "Friedrichshain",
+   "address": null,
+   "area_m2": 115,
+   "rent_eur": 2990,
+   "rent_type": null,
+   "price_per_m2": 26.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": null,
+   "description": "Ca. 115 m² charmante Laden-/Büro-/Praxisfläche | Laden-, Büro- oder Praxisfläche ca. 115 m² in Traumlage, Ausbau nach Mieterwunsch. 2.990 €.",
+   "lat": 52.501015625,
+   "lng": 13.462214843749999,
+   "location_precise": false,
+   "score": 53,
+   "verdict": "forse",
+   "summary": null,
+   "pros": [
+    "Metratura giusta: 115 m²"
+   ],
+   "cons": [
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3510590223",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/seltene-gewerbeflaeche-auf-der-halbinsel-stralau-113-m-/3510590223-277-3352",
+   "source": "Kleinanzeigen",
+   "title": "Seltene Gewerbefläche auf der Halbinsel Stralau",
+   "profile": "pole",
+   "postal_code": "10245",
+   "district": "Friedrichshain",
+   "address": null,
+   "area_m2": 113,
+   "rent_eur": 2250,
+   "rent_type": null,
+   "price_per_m2": 19.9,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": null,
+   "description": "Seltene Gewerbefläche auf der Halbinsel Stralau | Seltene Gewerbefläche auf der Halbinsel Stralau, 113 m², 2.250 € VB.",
+   "lat": 52.500824218750004,
+   "lng": 13.461699218749999,
+   "location_precise": false,
+   "score": 53,
+   "verdict": "forse",
+   "summary": null,
+   "pros": [
+    "Metratura giusta: 113 m²"
+   ],
+   "cons": [
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  },
+  {
+   "id": "web-vonpoll",
+   "url": "https://www.von-poll.com/de/expose/3100065793",
+   "source": "von Poll",
+   "title": "Ladenlokal 152 m² in Mitte (ex Gastronomie)",
+   "profile": "pole",
+   "postal_code": "10119",
+   "district": "Mitte",
+   "address": null,
+   "area_m2": 152,
+   "rent_eur": 3192,
+   "rent_type": null,
+   "price_per_m2": 21.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": null,
+   "description": "Ladenlokal 152 m² in Mitte (ex Gastronomie) | Vielseitig nutzbares Ladenlokal ca. 152 m² in gefragter Lage von Berlin-Mitte, derzeit gastronomisch genutzt. Mietpreis 3.192 €. Provision 3 Nettokaltmieten zzgl. USt.",
+   "lat": 52.5334453125,
+   "lng": 13.40428125,
+   "location_precise": false,
+   "score": 53,
+   "verdict": "forse",
+   "summary": null,
+   "pros": [
+    "Metratura giusta: 152 m²"
+   ],
+   "cons": [
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3477047033",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/60m-in-zentraler-lage-in-berlin-prenzlauer-berg-zu-vermieten-keine-gastro-kein-spaetie-moeglich-/3477047033-277-3492",
+   "source": "Kleinanzeigen",
+   "title": "60 m² Gewerbe in der Greifswalder Straße",
+   "profile": "pole",
+   "postal_code": "10405",
+   "district": "Prenzlauer Berg",
+   "address": "Greifswalder Straße",
+   "area_m2": 59.2,
+   "rent_eur": 1480,
+   "rent_type": null,
+   "price_per_m2": 25.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": null,
+   "description": "60 m² Gewerbe in der Greifswalder Straße | 60 m² in zentraler Lage zu vermieten. Keine Gastro, kein Späti möglich. 1.480 €.",
+   "lat": 52.533082031250004,
+   "lng": 13.427277343750001,
+   "location_precise": false,
+   "score": 37,
+   "verdict": "no",
+   "summary": null,
+   "pros": [],
+   "cons": [
+    "Piccolo: 59 m²",
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3471991042",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ladenlokal-in-gefragter-kiezlage/3471991042-277-3491",
+   "source": "Kleinanzeigen",
+   "title": "Ladenlokal in gefragter Kiezlage",
+   "profile": "pole",
+   "postal_code": "10437",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": 60,
+   "rent_eur": 2970,
+   "rent_type": null,
+   "price_per_m2": 49.5,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": null,
+   "description": "Ladenlokal in gefragter Kiezlage | Ladenlokal 60 m² in gefragter Kiezlage, 2.970 €.",
+   "lat": 52.545914062499996,
+   "lng": 13.4145078125,
+   "location_precise": false,
+   "score": 29,
+   "verdict": "no",
+   "summary": null,
+   "pros": [],
+   "cons": [
+    "Piccolo: 60 m²",
+    "Caro: 49,5 €/m²",
+    "Altezza del soffitto da verificare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Decke (lichte Raumhöhe)?",
+    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
+    "Wie hoch sind die Nebenkosten?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
+   "analyzed_by": "regole",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+# Profilo di ricerca: studio di pole dance
+# Modifica questo file per cambiare cosa cerca l'agente.
+# Per il café basterà copiarlo in profiles/cafe.yaml e adattarlo.
+
+id: pole
+name: Studio di pole dance
+active: true
+
+# Solo annunci con questi CAP vengono tenuti
+postal_codes:
+  Mitte: ["10115", "10117", "10119", "10178", "10179"]
+  Prenzlauer Berg: ["10405", "10407", "10409", "10435", "10437", "10439"]
+  Friedrichshain: ["10243", "10245", "10247", "10249"]
+
+area_m2:
+  min: 70        # sotto: troppo piccolo per una classe (ogni palo ~ 3x3 m)
+  ideal: 120
+  max: 250
+
+# Affitto mensile (caldo se disponibile, altrimenti freddo). null = nessun limite
+max_rent_eur: 3800
+
+# Ricerche su Kleinanzeigen (categoria Gewerbeimmobilien, tutta Berlino, poi filtrate per CAP)
+kleinanzeigen_queries:
+  - studio
+  - loft
+  - atelier
+  - tanzstudio
+  - yoga
+  - gewerbefläche
+  - ladenfläche
+  - gewerbehof
+  - hohe decken
+  - praxisfläche
+  - büro erdgeschoss
+  - halle
+
+# Ricerche sul web fatte dall'agente (Claude + web search)
+web_search_queries:
+  - Gewerbefläche mieten Prenzlauer Berg Loft Studio hohe Decken
+  - Gewerbefläche mieten Friedrichshain Studio Atelier Erdgeschoss
+  - Gewerbefläche mieten Berlin Mitte Gewerbehof Studio
+  - Tanzstudio Yogastudio Fläche mieten Berlin Prenzlauer Berg Friedrichshain Mitte
+  - Sportfläche Fitnessfläche mieten Berlin Friedrichshain Prenzlauer Berg
+
+# Cosa conta per questo progetto: Claude lo usa per dare il punteggio
+requirements: |
+  Uno studio di pole dance (e pole fitness / aerial) con 6-10 pali per lezioni di gruppo.
+  Requisiti forti:
+  - Altezza soffitto: minimo 2,80 m, ideale 3,20 m o più (Altbau, loft, ex fabbrica, Gewerbehof sono ottimi segnali).
+  - Soffitto portante o possibilità di pali autoportanti (stage pole). Cemento/travi meglio di controsoffitti.
+  - Spazio aperto senza colonne in mezzo, almeno 70 m² di sala.
+  - Rumore: musica e salti. Ideale piano terra, cortile interno (Hinterhof), Gewerbehof, seminterrato o edificio solo commerciale. Male: sopra o sotto appartamenti senza isolamento.
+  - Servizi: WC, possibilità di spogliatoio, idealmente doccia.
+  - Destinazione d'uso: serve uso "Sport/Freizeit" o un cambio d'uso (Nutzungsänderung) fattibile. Ex palestre, studi di danza/yoga, scuole di musica, gastronomia e negozi sono spesso più facili di uffici ai piani alti.
+  Plus: accesso con mezzi pubblici, vetrine oscurabili (privacy), riscaldamento buono, pavimento in legno/parquet, accessibilità.
+  Esclusioni: vendite (non affitti), annunci "cerco locale", posti in coworking, stanze sotto i 40 m², cessioni di attività (Döner, Späti) con buonuscita alta.

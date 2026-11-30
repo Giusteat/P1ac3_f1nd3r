@@ -1,0 +1,145 @@
+import json
+from pathlib import Path
+
+import pytest
+
+from agent import main as main_mod
+from agent.analyze import rule_score
+from agent.config import ROOT, load_profile
+from agent.geocode import Geocoder
+from agent.models import RawListing
+from agent.parsing import find_area, find_ceiling, find_plz, parse_german_number
+from agent.sources import kleinanzeigen
+from agent.store import Store
+
+FIX = Path(__file__).parent / "fixtures"
+PROFILE = load_profile(ROOT / "profiles" / "pole.yaml")
+
+
+def test_german_numbers():
+    assert parse_german_number("2.505 €") == 2505
+    assert parse_german_number("139,14 m²") == 139.14
+    assert parse_german_number("1.200,50") == 1200.5
+    assert parse_german_number("VB") is None
+
+
+def test_find_helpers():
+    assert find_plz("Lage: 10405 Berlin") == "10405"
+    assert find_plz("13597 Spandau", PROFILE.all_postal_codes) is None
+    assert find_area("ca. 115 m² Fläche") == 115
+    assert find_ceiling("Deckenhöhe ca. 3,40 m") == 3.4
+    assert find_ceiling("4,20 m hohe Decken") == 4.2
+
+
+def test_search_url():
+    url = kleinanzeigen.search_url("hohe decken", 2)
+    assert url.startswith("https://www.kleinanzeigen.de/s-gewerbeimmobilien/mieten/berlin/seite:2/hohe%20decken/")
+
+
+def test_parse_results():
+    items = kleinanzeigen.parse_results((FIX / "ka_results.html").read_text())
+    assert [i.id for i in items] == ["ka-3500521792", "ka-3519991360", "ka-3333333333"]
+    first = items[0]
+    assert first.postal_code == "10405"
+    assert first.area_m2 == 169.99
+    assert first.rent_eur == 1615
+    assert first.image and first.image.startswith("https://img.kleinanzeigen.de")
+    assert first.url.startswith("https://www.kleinanzeigen.de/s-anzeige/")
+
+
+def test_parse_detail():
+    d = kleinanzeigen.parse_detail((FIX / "ka_detail.html").read_text())
+    assert "Deckenhöhe" in d["description"]
+    assert d["address"].startswith("Greifswalder Straße 80")
+    assert any("Erdgeschoss" in x for x in d["details"])
+
+
+def test_rule_score_prefers_good_space():
+    good = RawListing(id="a", url="u", source="t", title="Loft im Gewerbehof, Erdgeschoss",
+                      text="Deckenhöhe 3,60 m, ideal für Yoga und Tanz, Dusche vorhanden", area_m2=130, rent_eur=2200)
+    bad = RawListing(id="b", url="u", source="t", title="Büroplatz im Coworking",
+                     text="Schreibtisch zu vermieten", area_m2=8, rent_eur=250)
+    g, b = rule_score(good, PROFILE), rule_score(bad, PROFILE)
+    assert g["score"] >= 80 and g["verdict"] == "top"
+    assert b["score"] < 40 and b["verdict"] == "no"
+
+
+def test_full_run_offline(tmp_path, monkeypatch):
+    """Un giro completo con la rete finta: trova, filtra per CAP, valuta, salva."""
+    results = (FIX / "ka_results.html").read_text()
+    detail = (FIX / "ka_detail.html").read_text()
+
+    class Resp:
+        def __init__(self, text):
+            self.text = text
+
+    def fake_get(url, **kw):
+        if "/s-anzeige/" in url:
+            return Resp(detail)
+        return Resp(results) if "seite:" not in url else None
+
+    monkeypatch.setattr(kleinanzeigen, "polite_get", fake_get)
+    monkeypatch.setattr(main_mod.Geocoder, "_nominatim", lambda self, q: [52.53, 13.42])
+    monkeypatch.setattr(main_mod, "DATA_DIR", tmp_path)
+    monkeypatch.setattr("sys.argv", ["x", "--profile", "pole", "--no-web", "--no-notify"])
+    for var in ("GITHUB_TOKEN", "KIEZ_LLM_TOKEN", "TELEGRAM_BOT_TOKEN"):
+        monkeypatch.delenv(var, raising=False)
+    monkeypatch.setenv("KIEZ_KA_PAGES", "1")
+
+    main_mod.main()
+    data = json.loads((tmp_path / "listings.json").read_text())
+    ids = {x["id"] for x in data["listings"]}
+    assert ids == {"ka-3500521792", "ka-3519991360"}  # Spandau scartato
+    best = data["listings"][0]
+    assert best["id"] == "ka-3500521792"
+    assert best["ceiling_height_m"] == 3.4
+    assert best["location_precise"] is True
+    assert best["district"] == "Prenzlauer Berg"
+    assert data["profiles"]["pole"]["name"].startswith("Studio")
+
+    # Secondo giro: niente doppioni, solo "visto di nuovo"
+    main_mod.main()
+    data2 = json.loads((tmp_path / "listings.json").read_text())
+    assert len(data2["listings"]) == 2
+    assert data2["meta"]["last_run"]["profiles"][0]["seen_again"] == 2
+
+
+def test_duplicate_detection(tmp_path):
+    store = Store(tmp_path / "l.json")
+    from agent.models import Listing
+    store.add(Listing(id="ka-1", url="u", source="Kleinanzeigen", title="t", profile="pole",
+                      postal_code="10245", area_m2=113, rent_eur=2250))
+    assert store.find_duplicate("pole", "10245", 113.5, 2260).id == "ka-1"
+    assert store.find_duplicate("pole", "10245", 150, 2260) is None
+
+
+def test_ai_analyzer_parses_and_falls_back(monkeypatch):
+    from agent import analyze
+    from agent.config import Settings
+
+    calls = []
+
+    class R:
+        def __init__(self, code, payload):
+            self.status_code, self._p, self.text = code, payload, str(payload)
+
+        def json(self):
+            return self._p
+
+    def fake_post(url, headers, json, timeout):
+        calls.append(json["model"])
+        if json["model"] == "first":
+            return R(429, {})
+        content = '```json\n{"is_rental_offer": true, "score": 83, "verdict": "top", "summary": "ok"}\n```'
+        return R(200, {"choices": [{"message": {"content": content}}]})
+
+    monkeypatch.setattr(analyze.httpx, "post", fake_post)
+    monkeypatch.setattr(analyze.time, "sleep", lambda s: None)
+    monkeypatch.setenv("KIEZ_LLM_TOKEN", "x")
+    monkeypatch.setenv("KIEZ_MODEL", "first")
+    monkeypatch.setenv("KIEZ_FALLBACK_MODEL", "second")
+    ai = analyze.AIAnalyzer(Settings())
+    raw = RawListing(id="a", url="u", source="t", title="t", text="t")
+    out = ai.analyze(raw, PROFILE)
+    assert out["score"] == 83 and out["_model"] == "second"
+    assert calls == ["first", "second"]

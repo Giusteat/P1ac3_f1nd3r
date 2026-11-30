@@ -1,0 +1,16 @@
+{
+  "name": "Kiez Radar",
+  "short_name": "Kiez Radar",
+  "description": "Spazi commerciali in affitto a Berlino, trovati e valutati da un agente.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ECEAF0",
+  "theme_color": "#ECEAF0",
+  "lang": "it",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

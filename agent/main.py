@@ -1,0 +1,163 @@
+"""Kiez Radar: un giro completo dell'agente.
+
+    python -m agent.main                # tutti i profili attivi
+    python -m agent.main --profile pole
+    python -m agent.main --no-web       # solo Kleinanzeigen
+"""
+from __future__ import annotations
+
+import argparse
+import logging
+
+from . import notify
+from .analyze import AIAnalyzer, rule_score
+from .config import DATA_DIR, Profile, Settings, load_profiles
+from .geocode import Geocoder
+from .models import Listing, RawListing
+from .sources import kleinanzeigen, web
+from .store import Store, now_iso
+
+log = logging.getLogger("kiez-radar")
+
+
+def build_listing(raw: RawListing, profile: Profile, analysis: dict, by: str) -> Listing:
+    a = analysis
+    plz = a.get("postal_code") if a.get("postal_code") in profile.all_postal_codes else raw.postal_code
+    area = a.get("area_m2") or raw.area_m2
+    rent = a.get("rent_eur") or raw.rent_eur
+    return Listing(
+        id=raw.id,
+        url=raw.url,
+        source=raw.source,
+        title=(a.get("title_it") or raw.title or "Annuncio senza titolo")[:120],
+        profile=profile.id,
+        postal_code=plz,
+        district=profile.district_for(plz),
+        address=a.get("address") or raw.address,
+        area_m2=area,
+        rent_eur=rent,
+        rent_type=a.get("rent_type"),
+        price_per_m2=round(rent / area, 1) if rent and area else None,
+        available_from=a.get("available_from"),
+        floor=a.get("floor"),
+        ceiling_height_m=a.get("ceiling_height_m"),
+        commission=a.get("commission"),
+        image=raw.image,
+        description=raw.text[:2500],
+        score=int(a.get("score") or 0),
+        verdict=a.get("verdict") or "forse",
+        summary=a.get("summary"),
+        pros=list(a.get("pros") or [])[:4],
+        cons=list(a.get("cons") or [])[:4],
+        questions_de=list(a.get("questions_de") or [])[:4],
+        contact_message_de=a.get("contact_message_de"),
+        analyzed_by=by,
+        first_seen=now_iso(),
+        last_seen=now_iso(),
+    )
+
+
+def evaluate(raw: RawListing, profile: Profile, ai: AIAnalyzer) -> tuple[dict, str]:
+    result = ai.analyze(raw, profile)
+    if result is not None:
+        if result.get("is_rental_offer") is False:
+            result["score"], result["verdict"] = 0, "no"
+        return result, f"ai:{result.get('_model')}"
+    return rule_score(raw, profile), "regole"
+
+
+def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyzer, geo: Geocoder, use_web: bool) -> dict:
+    store.set_profile(profile)
+    known = store.ids()
+    raws: list[RawListing] = []
+    raws += kleinanzeigen.collect(profile, settings.kleinanzeigen_pages, known, settings.max_new_per_run)
+    if use_web and settings.web_discovery:
+        raws += web.collect(profile, known, max_new=10)
+
+    new: list[Listing] = []
+    seen = 0
+    for raw in raws:
+        if raw.id in store.listings:
+            store.touch(raw.id)
+            seen += 1
+            continue
+        if raw.postal_code not in profile.all_postal_codes:
+            continue
+        if len(new) >= settings.max_new_per_run:
+            break
+        dup = store.find_duplicate(profile.id, raw.postal_code, raw.area_m2, raw.rent_eur)
+        if dup:
+            log.info("Doppione di %s: %s", dup.id, raw.url)
+            store.touch(dup.id)
+            continue
+        analysis, by = evaluate(raw, profile, ai)
+        listing = build_listing(raw, profile, analysis, by)
+        listing.lat, listing.lng, listing.location_precise = geo.locate(listing.id, listing.address, listing.postal_code)
+        store.add(listing)
+        new.append(listing)
+        log.info("Nuovo: [%s] %s (%s)", listing.score, listing.title, by)
+
+    # Se l'AI è disponibile, migliora gli annunci valutati solo a regole
+    upgraded = 0
+    budget = settings.max_new_per_run - len(new)
+    for listing in [x for x in store.listings.values() if x.profile == profile.id and x.analyzed_by == "regole" and x.active]:
+        if budget <= 0 or not ai.enabled:
+            break
+        raw = RawListing(
+            id=listing.id, url=listing.url, source=listing.source, title=listing.title,
+            text=listing.description, postal_code=listing.postal_code,
+            area_m2=listing.area_m2, rent_eur=listing.rent_eur, address=listing.address, image=listing.image,
+        )
+        result = ai.analyze(raw, profile)
+        budget -= 1
+        if result is None:
+            break
+        better = build_listing(raw, profile, result, f"ai:{result.get('_model')}")
+        better.first_seen, better.last_seen, better.active = listing.first_seen, listing.last_seen, listing.active
+        better.lat, better.lng, better.location_precise = geo.locate(better.id, better.address, better.postal_code)
+        if not better.location_precise and listing.lat:
+            better.lat, better.lng = listing.lat, listing.lng
+        store.add(better)
+        upgraded += 1
+
+    return {"profile": profile.id, "found": len(raws), "new": len(new), "seen_again": seen,
+            "upgraded_by_ai": upgraded, "_new": new}
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Kiez Radar: cerca locali commerciali a Berlino")
+    parser.add_argument("--profile", help="esegui solo questo profilo (es. pole)")
+    parser.add_argument("--no-web", action="store_true", help="salta la ricerca sul web")
+    parser.add_argument("--no-notify", action="store_true")
+    args = parser.parse_args()
+
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    settings = Settings()
+    store = Store(DATA_DIR / "listings.json")
+    geo = Geocoder(DATA_DIR / "geocache.json")
+    ai = AIAnalyzer(settings)
+    log.info("AI: %s", f"attiva ({settings.model})" if ai.enabled else "non configurata, uso le regole")
+
+    stats, fresh = [], []
+    for profile in load_profiles(args.profile):
+        log.info("== Profilo %s ==", profile.name)
+        s = run_profile(profile, settings, store, ai, geo, use_web=not args.no_web)
+        fresh += s.pop("_new")
+        stats.append(s)
+
+    expired = store.expire_old()
+    run = {"at": now_iso(), "profiles": stats, "expired": expired, "ai_calls": ai.calls,
+           "ai_model": ai.model if ai.calls else None}
+    store.save(run)
+    geo.save()
+    log.info("Fatto: %s", run)
+
+    if not args.no_notify:
+        worth = sorted([x for x in fresh if (x.score or 0) >= settings.notify_min_score], key=lambda x: -(x.score or 0))
+        n = notify.send(settings.telegram_token, settings.telegram_chat_id, worth, settings.site_url)
+        if n:
+            log.info("Inviate %d notifiche Telegram", n)
+
+
+if __name__ == "__main__":
+    main()
