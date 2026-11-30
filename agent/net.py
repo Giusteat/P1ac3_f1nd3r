@@ -5,9 +5,24 @@ import logging
 import random
 import time
 
+from collections import Counter
+from urllib.parse import urlparse
+
 import httpx
 
 log = logging.getLogger(__name__)
+
+# Diagnostica del giro: finisce in data/listings.json, così si vede cosa è successo
+DIAG: dict = {"http": Counter(), "notes": []}
+
+
+def record(url: str, status: int | str) -> None:
+    DIAG["http"][f"{urlparse(url).netloc} {status}"] += 1
+
+
+def note(msg: str) -> None:
+    if len(DIAG["notes"]) < 30:
+        DIAG["notes"].append(msg[:300])
 
 HEADERS = {
     "User-Agent": (
@@ -38,11 +53,13 @@ def polite_get(url: str, min_delay: float = 2.0, **kwargs) -> httpx.Response | N
     try:
         r = client().get(url, **kwargs)
         _last_request = time.monotonic()
+        record(url, r.status_code)
         if r.status_code != 200:
             log.warning("HTTP %s per %s", r.status_code, url)
             return None
         return r
     except httpx.HTTPError as e:
         _last_request = time.monotonic()
+        record(url, type(e).__name__)
         log.warning("Errore di rete per %s: %s", url, e)
         return None

@@ -12,7 +12,7 @@ from selectolax.lexbor import LexborHTMLParser as HTMLParser, LexborNode as Node
 
 from ..config import Profile
 from ..models import RawListing
-from ..net import polite_get
+from ..net import note, polite_get
 from ..parsing import clean_ws, find_area, find_plz, find_rent, parse_german_number
 
 log = logging.getLogger(__name__)
@@ -98,6 +98,9 @@ def collect(profile: Profile, pages: int, known_ids: set[str], max_new: int) -> 
                 break
             results = parse_results(r.text)
             if not results:
+                if page == 1:
+                    title = HTMLParser(r.text).css_first("title")
+                    note(f"Kleinanzeigen '{q}': 0 schede lette, titolo pagina: {_text(title)[:80]!r}, {len(r.text)} byte")
                 break
             kept = [x for x in results if x.postal_code in allowed]
             for item in kept:

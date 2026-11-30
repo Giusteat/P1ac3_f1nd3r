@@ -15,7 +15,7 @@ from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
 from ..config import Profile
 from ..models import RawListing
-from ..net import client, polite_get
+from ..net import client, note, polite_get, record
 from ..parsing import clean_ws, find_area, find_plz, find_rent
 
 log = logging.getLogger(__name__)
@@ -48,7 +48,9 @@ def ddg_search(query: str) -> list[tuple[str, str, str]]:
         r = client().post("https://html.duckduckgo.com/html/", data={"q": query, "kl": "de-de"})
     except Exception as e:  # noqa: BLE001
         log.warning("Ricerca web non riuscita: %s", e)
+        note(f"Ricerca web: {type(e).__name__}")
         return []
+    record("https://html.duckduckgo.com/html/", r.status_code)
     if r.status_code != 200:
         log.warning("Ricerca web: HTTP %s", r.status_code)
         return []

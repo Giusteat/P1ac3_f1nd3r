@@ -9,6 +9,7 @@ import time
 import httpx
 
 from .config import Profile, Settings
+from .net import note
 from .models import RawListing
 from .parsing import find_ceiling
 
@@ -93,12 +94,11 @@ class AIAnalyzer:
                 )
             except httpx.HTTPError as e:
                 log.warning("AI non raggiungibile (%s): %s", model, e)
-                continue
-            if r.status_code == 429:
-                log.warning("Quota gratuita esaurita per %s", model)
+                note(f"AI {model}: {type(e).__name__}")
                 continue
             if r.status_code != 200:
                 log.warning("AI %s ha risposto %s: %s", model, r.status_code, r.text[:200])
+                note(f"AI {model}: HTTP {r.status_code} {r.text[:160]}")
                 continue
             try:
                 data = _extract_json(r.json()["choices"][0]["message"]["content"])
@@ -111,6 +111,7 @@ class AIAnalyzer:
             time.sleep(4)  # resta sotto il limite di richieste al minuto
             return data
         log.warning("AI disattivata per questo giro: uso il punteggio a regole")
+        note("AI disattivata per questo giro")
         self.enabled = False
         return None
 

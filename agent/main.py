@@ -14,6 +14,7 @@ from .analyze import AIAnalyzer, rule_score
 from .config import DATA_DIR, Profile, Settings, load_profiles
 from .geocode import Geocoder
 from .models import Listing, RawListing
+from .net import DIAG
 from .sources import kleinanzeigen, web
 from .store import Store, now_iso
 
@@ -147,7 +148,8 @@ def main() -> None:
 
     expired = store.expire_old()
     run = {"at": now_iso(), "profiles": stats, "expired": expired, "ai_calls": ai.calls,
-           "ai_model": ai.model if ai.calls else None}
+           "ai_model": ai.model if ai.calls else None, "ai_configured": bool(settings.llm_token),
+           "http": dict(DIAG["http"]), "notes": DIAG["notes"]}
     store.save(run)
     geo.save()
     log.info("Fatto: %s", run)
