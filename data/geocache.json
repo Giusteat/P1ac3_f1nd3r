@@ -23,5 +23,32 @@
  "Greifenhagener Straße 52, 10437 Berlin": [
   52.5480446,
   13.4155312
+ ],
+ "Winsstraße 42, 10405 Berlin": [
+  52.5368531,
+  13.4278498
+ ],
+ "Winsstraße 48, 10405 Pankow - Prenzlauer Berg, 10405 Berlin": null,
+ "Schivelbeiner Straße 48, 10439 Pankow - Prenzlauer Berg, 10439 Berlin": null,
+ "Karl-Liebknecht-Straße 32, 10178 Berlin - Mitte, 10178 Berlin": null,
+ "Liselotte-Herrmann-Straße 6, 10407 Berlin": [
+  52.5320817,
+  13.4336821
+ ],
+ "Greifswalder Straße 33a, 10405 Berlin": [
+  52.5332818,
+  13.4301837
+ ],
+ "Petersburger Str. 67, 10249 Berlin": [
+  52.5200423,
+  13.4524524
+ ],
+ "Erich-Nehlhans-Str. 19, 10247 Berlin": [
+  52.5244842,
+  13.4584901
+ ],
+ "Straße der Pariser Kommune 8, 10243 Berlin": [
+  52.5086309,
+  13.4363946
  ]
 }
