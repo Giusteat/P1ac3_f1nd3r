@@ -82,7 +82,7 @@ def test_full_run_offline(tmp_path, monkeypatch):
     monkeypatch.setattr(main_mod.Geocoder, "_nominatim", lambda self, q: [52.53, 13.42])
     monkeypatch.setattr(main_mod, "DATA_DIR", tmp_path)
     monkeypatch.setattr("sys.argv", ["x", "--profile", "pole", "--no-web", "--no-notify"])
-    for var in ("GITHUB_TOKEN", "KIEZ_LLM_TOKEN", "TELEGRAM_BOT_TOKEN"):
+    for var in ("GROQ_API_KEY", "KIEZ_LLM_TOKEN", "TELEGRAM_BOT_TOKEN"):
         monkeypatch.delenv(var, raising=False)
     monkeypatch.setenv("KIEZ_KA_PAGES", "1")
 
@@ -138,8 +138,22 @@ def test_ai_analyzer_parses_and_falls_back(monkeypatch):
     monkeypatch.setenv("KIEZ_LLM_TOKEN", "x")
     monkeypatch.setenv("KIEZ_MODEL", "first")
     monkeypatch.setenv("KIEZ_FALLBACK_MODEL", "second")
+    monkeypatch.setenv("KIEZ_LLM_DELAY", "0")
     ai = analyze.AIAnalyzer(Settings())
     raw = RawListing(id="a", url="u", source="t", title="t", text="t")
     out = ai.analyze(raw, PROFILE)
     assert out["score"] == 83 and out["_model"] == "second"
     assert calls == ["first", "second"]
+
+
+def test_parse_results_new_layout():
+    """Layout reale di Kleinanzeigen (novembre 2026)."""
+    items = {i.id: i for i in kleinanzeigen.parse_results((FIX / "ka_results_2026.html").read_text())}
+    assert set(items) == {"ka-3355551399", "ka-3555339137", "ka-3583181931"}
+    a = items["ka-3555339137"]
+    assert (a.postal_code, a.area_m2, a.rent_eur) == ("10435", 140.0, 2296.0)
+    assert a.title.startswith("Attraktives Friseur")
+    assert a.image and a.image.startswith("https://img.kleinanzeigen.de")
+    # prezzo indicato al m²: diventa affitto mensile
+    b = items["ka-3583181931"]
+    assert b.postal_code == "10243" and b.area_m2 == 330.0 and b.rent_eur == round(23.5 * 330)

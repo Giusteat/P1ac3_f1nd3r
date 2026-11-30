@@ -2,7 +2,7 @@
 
 Un agente che cerca locali commerciali in affitto a Berlino, li valuta per il tuo progetto e te li mostra in un'app con mappa. Il primo progetto è uno **studio di pole dance** a Mitte, Prenzlauer Berg e Friedrichshain. Il café arriverà dopo, con un secondo profilo.
 
-È tutto gratis: gira su GitHub Actions, l'app è su GitHub Pages, l'AI è GitHub Models e le notifiche passano da Telegram.
+È tutto gratis: gira su GitHub Actions, l'app è su GitHub Pages, l'AI è il piano gratuito di Groq (senza carta di credito) e le notifiche passano da Telegram.
 
 ## Cosa fa
 
@@ -15,7 +15,7 @@ Ogni 6 ore l'agente:
 5. **Ti avvisa** su Telegram quando trova qualcosa con punteggio 60 o più.
 6. **Aggiorna l'app**.
 
-Se l'AI gratuita non risponde (quota finita o servizio giù), l'agente usa un punteggio a regole e rivaluta quegli annunci con l'AI al giro successivo.
+Se l'AI gratuita non risponde (quota finita, servizio giù o chiave mancante), l'agente usa un punteggio a regole e rivaluta quegli annunci con l'AI al giro successivo.
 
 ## L'app
 
@@ -31,7 +31,13 @@ Se l'AI gratuita non risponde (quota finita o servizio giù), l'agente usa un pu
 3. **Attiva le Actions**: nella scheda *Actions*, se te lo chiede, conferma.
 4. **Primo giro**: *Actions → Place Finder → Run workflow*. Dopo 3–5 minuti l'app è su `https://giusteat.github.io/P1ac3_f1nd3r/`.
 
-Per l'AI non serve nessuna chiave: il workflow ha già il permesso `models: read` e usa il token automatico di GitHub.
+### L'AI gratuita (Groq)
+
+1. Registrati su [console.groq.com](https://console.groq.com): il piano Free non chiede la carta di credito.
+2. In *API Keys* premi *Create API Key* e copia la chiave (inizia con `gsk_`).
+3. Nel repository: *Settings → Secrets and variables → Actions → New repository secret*, nome `GROQ_API_KEY`, valore la chiave.
+
+Senza chiave l'agente funziona lo stesso, ma usa solo il punteggio a regole.
 
 ### Notifiche Telegram (facoltative)
 
@@ -51,17 +57,17 @@ In *Settings → Secrets and variables → Actions → Variables*:
 
 | Variabile | A cosa serve | Predefinito |
 | --- | --- | --- |
-| `KIEZ_MODEL` | Modello di GitHub Models | `openai/gpt-4.1-mini` |
-| `KIEZ_MAX_NEW` | Massimo di annunci nuovi valutati per giro | `25` |
+| `KIEZ_MODEL` | Modello Groq | `openai/gpt-oss-120b` |
+| `KIEZ_MAX_NEW` | Massimo di annunci nuovi valutati per giro | `15` |
 
-Le quote gratuite di GitHub Models sono di circa 150 richieste al giorno per i modelli piccoli. Con 4 giri al giorno da 25 annunci al massimo resti dentro.
+Il piano gratuito di Groq limita soprattutto i token al minuto: l'agente fa una pausa di 20 secondi tra un annuncio e l'altro e, se arriva al limite, aspetta e riprova. Con 4 giri al giorno da 15 annunci resti dentro le quote. Se finiscono, l'agente usa le regole e recupera al giro dopo.
 
 ## Lanciarlo sul tuo computer
 
 ```bash
 pip install -r requirements.txt
 python -m pytest -q                       # test
-export GITHUB_TOKEN=<un tuo token con permesso models:read>   # facoltativo
+export GROQ_API_KEY=gsk_...               # facoltativo
 python -m agent.main --profile pole       # un giro dell'agente
 
 cd web && npm install && npm run dev      # l'app su http://localhost:5173
@@ -72,7 +78,7 @@ cd web && npm install && npm run dev      # l'app su http://localhost:5173
 ```
 agent/            l'agente (Python)
   sources/        Kleinanzeigen e ricerca web
-  analyze.py      valutazione con AI (GitHub Models) o a regole
+  analyze.py      valutazione con AI (Groq) o a regole
   geocode.py      coordinate da OpenStreetMap
   main.py         un giro completo
 profiles/         cosa cercare, un file per progetto
@@ -83,7 +89,8 @@ web/              l'app (React + Leaflet)
 
 ## Limiti onesti
 
-- **I portali possono bloccare.** Kleinanzeigen a volte blocca i server di GitHub. In quel caso il giro lo segnala nel log e va avanti con le altre fonti. ImmoScout24 blocca quasi sempre la lettura diretta, quindi i suoi annunci vengono valutati solo da titolo e anteprima della ricerca.
+- **I portali possono bloccare.** Kleinanzeigen per ora risponde ai server di GitHub. La ricerca DuckDuckGo invece li blocca spesso, quindi la parte "resto del web" trova poco. ImmoScout24 blocca quasi sempre la lettura diretta.
+- **Diagnostica**: in `data/listings.json`, alla voce `meta.last_run`, trovi cosa ha risposto ogni sito e gli eventuali errori dell'ultimo giro.
 - **L'agente legge solo annunci pubblici**, con pause tra le richieste, per uso privato. Se un portale te lo chiede, rispetta le sue condizioni d'uso.
 - **La posizione sulla mappa** è precisa solo quando l'annuncio ha l'indirizzo. Altrimenti il segnaposto (tratteggiato) è al centro del CAP.
 - **Il punteggio è un aiuto, non una verità.** Altezza del soffitto, vicini e cambio d'uso vanno sempre verificati alla visita.

@@ -1,4 +1,4 @@
-"""Valutazione di un annuncio: con l'AI gratuita di GitHub Models, oppure a regole."""
+"""Valutazione di un annuncio: con l'AI gratuita di Groq, oppure a regole."""
 from __future__ import annotations
 
 import json
@@ -54,7 +54,7 @@ ANNUNCIO ({raw.source}) {raw.url}
 Titolo: {raw.title}
 Dati già estratti: CAP={raw.postal_code}, m²={raw.area_m2}, affitto={raw.rent_eur}
 Testo:
-{raw.text[:5000]}"""
+{raw.text[:3500]}"""
 
 
 def _extract_json(content: str) -> dict:
@@ -65,7 +65,7 @@ def _extract_json(content: str) -> dict:
 
 
 class AIAnalyzer:
-    """Chiama GitHub Models (API compatibile OpenAI). Si spegne da sola se le quote finiscono."""
+    """Chiama un'API compatibile OpenAI (di default Groq, gratis). Si spegne da sola se le quote finiscono."""
 
     def __init__(self, settings: Settings):
         self.s = settings
@@ -73,28 +73,49 @@ class AIAnalyzer:
         self.model = settings.model
         self.calls = 0
 
-    def analyze(self, raw: RawListing, profile: Profile) -> dict | None:
-        if not self.enabled:
-            return None
-        for model in (self.model, self.s.fallback_model):
+    def _call(self, model: str, raw: RawListing, profile: Profile) -> httpx.Response | None:
+        body = {
+            "model": model,
+            "temperature": 0.2,
+            "response_format": {"type": "json_object"},
+            "messages": [
+                {"role": "system", "content": SYSTEM},
+                {"role": "user", "content": _user_prompt(raw, profile)},
+            ],
+        }
+        if "gpt-oss" in model:
+            body["reasoning_effort"] = "low"  # meno token "di ragionamento", più quota per gli annunci
+        for attempt in range(2):
             try:
                 r = httpx.post(
                     self.s.llm_url,
                     headers={"Authorization": f"Bearer {self.s.llm_token}", "Content-Type": "application/json"},
-                    json={
-                        "model": model,
-                        "temperature": 0.2,
-                        "response_format": {"type": "json_object"},
-                        "messages": [
-                            {"role": "system", "content": SYSTEM},
-                            {"role": "user", "content": _user_prompt(raw, profile)},
-                        ],
-                    },
-                    timeout=60,
+                    json=body,
+                    timeout=90,
                 )
             except httpx.HTTPError as e:
                 log.warning("AI non raggiungibile (%s): %s", model, e)
                 note(f"AI {model}: {type(e).__name__}")
+                return None
+            if r.status_code == 429 and attempt == 0:
+                headers = getattr(r, "headers", {}) or {}
+                try:
+                    wait = float(headers.get("retry-after", "0"))
+                except ValueError:
+                    wait = 0
+                if 0 < wait <= 70:
+                    log.info("Limite al minuto raggiunto, aspetto %.0fs", wait)
+                    time.sleep(wait + 1)
+                    continue
+            return r
+        return r
+
+    def analyze(self, raw: RawListing, profile: Profile) -> dict | None:
+        if not self.enabled:
+            return None
+        for model in dict.fromkeys((self.model, self.s.fallback_model)):
+            r = self._call(model, raw, profile)
+            if r is None:
                 continue
             if r.status_code != 200:
                 log.warning("AI %s ha risposto %s: %s", model, r.status_code, r.text[:200])
@@ -109,7 +130,7 @@ class AIAnalyzer:
             self.calls += 1
             self.model = model
             data["_model"] = model
-            time.sleep(4)  # resta sotto il limite di richieste al minuto
+            time.sleep(self.s.llm_delay_s)  # resta sotto il limite di token al minuto
             return data
         log.warning("AI disattivata per questo giro: uso il punteggio a regole")
         note("AI disattivata per questo giro")

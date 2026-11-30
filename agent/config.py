@@ -76,13 +76,16 @@ def _env_int(name: str, default: int):
 @dataclass
 class Settings:
     """Tutto si configura con variabili d'ambiente (nelle Actions: secrets e variables)."""
-    # GitHub Models: gratis, nelle Actions basta il GITHUB_TOKEN con "models: read"
-    llm_token: str | None = field(default_factory=lambda: os.getenv("KIEZ_LLM_TOKEN") or os.getenv("GITHUB_TOKEN"))
-    llm_url: str = _env("KIEZ_LLM_URL", "https://models.github.ai/inference/chat/completions")
-    model: str = _env("KIEZ_MODEL", "openai/gpt-4.1-mini")
-    fallback_model: str = _env("KIEZ_FALLBACK_MODEL", "openai/gpt-4o-mini")
-    # Limiti per restare dentro le quote gratuite (circa 150 richieste AI al giorno)
-    max_new_per_run: int = _env_int("KIEZ_MAX_NEW", 25)
+    # Groq: piano gratuito senza carta di credito (chiave da console.groq.com).
+    # Qualsiasi API compatibile OpenAI funziona cambiando KIEZ_LLM_URL e KIEZ_MODEL.
+    llm_token: str | None = field(default_factory=lambda: os.getenv("KIEZ_LLM_TOKEN") or os.getenv("GROQ_API_KEY"))
+    llm_url: str = _env("KIEZ_LLM_URL", "https://api.groq.com/openai/v1/chat/completions")
+    model: str = _env("KIEZ_MODEL", "openai/gpt-oss-120b")
+    fallback_model: str = _env("KIEZ_FALLBACK_MODEL", "openai/gpt-oss-20b")
+    # Pausa tra le chiamate AI: il piano gratuito ha pochi token al minuto
+    llm_delay_s: int = _env_int("KIEZ_LLM_DELAY", 20)
+    # Annunci nuovi valutati per giro (4 giri al giorno restano nelle quote gratuite)
+    max_new_per_run: int = _env_int("KIEZ_MAX_NEW", 15)
     kleinanzeigen_pages: int = _env_int("KIEZ_KA_PAGES", 2)
     web_discovery: bool = field(default_factory=lambda: os.getenv("KIEZ_WEB_DISCOVERY", "1") == "1")
     telegram_token: str | None = _env("TELEGRAM_BOT_TOKEN")

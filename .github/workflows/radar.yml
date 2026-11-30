@@ -17,7 +17,6 @@ on:
 
 permissions:
   contents: write    # per salvare data/listings.json
-  models: read       # GitHub Models: l'AI gratuita usata dall'agente
   pages: write
   id-token: write
 
@@ -29,7 +28,7 @@ jobs:
   agent:
     if: ${{ !inputs.skip_agent }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7
 
@@ -45,7 +44,7 @@ jobs:
 
       - name: Giro dell'agente
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           KIEZ_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
