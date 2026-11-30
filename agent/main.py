@@ -1,4 +1,4 @@
-"""Kiez Radar: un giro completo dell'agente.
+"""Place Finder: un giro completo dell'agente.
 
     python -m agent.main                # tutti i profili attivi
     python -m agent.main --profile pole
@@ -17,7 +17,7 @@ from .models import Listing, RawListing
 from .sources import kleinanzeigen, web
 from .store import Store, now_iso
 
-log = logging.getLogger("kiez-radar")
+log = logging.getLogger("place-finder")
 
 
 def build_listing(raw: RawListing, profile: Profile, analysis: dict, by: str) -> Listing:
@@ -125,7 +125,7 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Kiez Radar: cerca locali commerciali a Berlino")
+    parser = argparse.ArgumentParser(description="Place Finder: cerca locali commerciali a Berlino")
     parser.add_argument("--profile", help="esegui solo questo profilo (es. pole)")
     parser.add_argument("--no-web", action="store_true", help="salta la ricerca sul web")
     parser.add_argument("--no-notify", action="store_true")

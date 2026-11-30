@@ -43,7 +43,7 @@ class Geocoder:
             r = httpx.get(
                 "https://nominatim.openstreetmap.org/search",
                 params={"q": query, "format": "json", "limit": 1, "countrycodes": "de"},
-                headers={"User-Agent": "kiez-radar/1.0 (progetto privato, github)"},
+                headers={"User-Agent": "place-finder/1.0 (progetto privato, github)"},
                 timeout=20,
             )
             self._last = time.monotonic()

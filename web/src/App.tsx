@@ -97,7 +97,7 @@ export default function App() {
     <div className={`app view-${view}${selected ? ' has-detail' : ''}`}>
       <header className="top">
         <div className="brand">
-          <h1>Kiez Radar</h1>
+          <h1>Place Finder</h1>
           {Object.keys(data!.profiles).length > 1 ? (
             <select className="profile" value={profileId} onChange={(e) => setProfileId(e.target.value)} aria-label="Progetto">
               {Object.entries(data!.profiles).map(([id, p]) => <option key={id} value={id}>{p.name}</option>)}

@@ -1,4 +1,4 @@
-name: Kiez Radar
+name: Place Finder
 
 # Ogni 6 ore l'agente cerca annunci nuovi, salva i dati nel repository
 # e ripubblica l'app su GitHub Pages. Tutto gratis.
@@ -22,7 +22,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: kiez-radar
+  group: place-finder
   cancel-in-progress: false
 
 jobs:
@@ -55,7 +55,7 @@ jobs:
 
       - name: Salva i dati
         run: |
-          git config user.name "kiez-radar-bot"
+          git config user.name "place-finder-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
           if git diff --cached --quiet; then

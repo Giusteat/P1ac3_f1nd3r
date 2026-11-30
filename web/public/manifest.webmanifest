@@ -1,6 +1,6 @@
 {
-  "name": "Kiez Radar",
-  "short_name": "Kiez Radar",
+  "name": "Place Finder",
+  "short_name": "Place Finder",
   "description": "Spazi commerciali in affitto a Berlino, trovati e valutati da un agente.",
   "start_url": "./",
   "scope": "./",

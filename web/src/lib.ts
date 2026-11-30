@@ -41,7 +41,7 @@ export function isNew(l: Listing, personal: Personal): boolean {
 }
 
 /** Stato personale salvato nel browser (preferiti, note, già visti). */
-const KEY = 'kiez-radar:personal:v1'
+const KEY = 'place-finder:personal:v1'
 const empty: Personal = { marks: {}, notes: {}, seen: {} }
 
 function load(): Personal {

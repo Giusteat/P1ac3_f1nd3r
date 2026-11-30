@@ -1,4 +1,4 @@
-# Kiez Radar
+# Place Finder
 
 Un agente che cerca locali commerciali in affitto a Berlino, li valuta per il tuo progetto e te li mostra in un'app con mappa. Il primo progetto è uno **studio di pole dance** a Mitte, Prenzlauer Berg e Friedrichshain. Il café arriverà dopo, con un secondo profilo.
 
@@ -26,10 +26,10 @@ Se l'AI gratuita non risponde (quota finita o servizio giù), l'agente usa un pu
 
 ## Mettere online (circa 10 minuti, una volta sola)
 
-1. **Crea il repository** su GitHub, per esempio `kiez-radar`, e caricaci questi file. Deve essere **pubblico**: con l'account gratuito GitHub Pages funziona solo con i repository pubblici. Gli annunci sono già pubblici sui portali, e le tue note restano nel browser.
+1. **Crea il repository** su GitHub, già fatto: `P1ac3_f1nd3r`. Caricaci questi file. Deve essere **pubblico**: con l'account gratuito GitHub Pages funziona solo con i repository pubblici. Gli annunci sono già pubblici sui portali, e le tue note restano nel browser.
 2. **Attiva Pages**: *Settings → Pages → Build and deployment → Source: GitHub Actions*.
 3. **Attiva le Actions**: nella scheda *Actions*, se te lo chiede, conferma.
-4. **Primo giro**: *Actions → Kiez Radar → Run workflow*. Dopo 3–5 minuti l'app è su `https://<tuo-utente>.github.io/kiez-radar/`.
+4. **Primo giro**: *Actions → Place Finder → Run workflow*. Dopo 3–5 minuti l'app è su `https://giusteat.github.io/P1ac3_f1nd3r/`.
 
 Per l'AI non serve nessuna chiave: il workflow ha già il permesso `models: read` e usa il token automatico di GitHub.
 

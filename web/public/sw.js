@@ -1,5 +1,5 @@
 // Service worker minimo: l'app si apre anche offline con gli ultimi annunci scaricati.
-const CACHE = 'kiez-radar-v1'
+const CACHE = 'place-finder-v1'
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './manifest.webmanifest', './icon.svg'])))
