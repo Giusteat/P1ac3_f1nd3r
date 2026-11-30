@@ -102,8 +102,9 @@ class AIAnalyzer:
                 continue
             try:
                 data = _extract_json(r.json()["choices"][0]["message"]["content"])
-            except (KeyError, ValueError, json.JSONDecodeError) as e:
+            except (KeyError, IndexError, TypeError, ValueError) as e:
                 log.warning("Risposta AI non leggibile: %s", e)
+                note(f"AI {model}: risposta non leggibile ({type(e).__name__}): {r.text[:250]}")
                 continue
             self.calls += 1
             self.model = model

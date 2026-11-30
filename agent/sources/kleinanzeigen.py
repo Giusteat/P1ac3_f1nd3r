@@ -10,7 +10,7 @@ from urllib.parse import quote
 
 from selectolax.lexbor import LexborHTMLParser as HTMLParser, LexborNode as Node
 
-from ..config import Profile
+from ..config import DATA_DIR, Profile
 from ..models import RawListing
 from ..net import note, polite_get
 from ..parsing import clean_ws, find_area, find_plz, find_rent, parse_german_number
@@ -99,6 +99,10 @@ def collect(profile: Profile, pages: int, known_ids: set[str], max_new: int) -> 
             results = parse_results(r.text)
             if not results:
                 if page == 1:
+                    dump = DATA_DIR / "debug" / "kleinanzeigen.html"
+                    if not dump.exists():
+                        dump.parent.mkdir(parents=True, exist_ok=True)
+                        dump.write_text(r.text, encoding="utf-8")
                     title = HTMLParser(r.text).css_first("title")
                     note(f"Kleinanzeigen '{q}': 0 schede lette, titolo pagina: {_text(title)[:80]!r}, {len(r.text)} byte")
                 break
