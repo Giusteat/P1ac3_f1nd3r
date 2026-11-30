@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated_at": "2026-11-30T15:54:26+00:00",
+  "updated_at": "2026-11-30T15:57:57+00:00",
   "last_run": {
-   "at": "2026-11-30T15:54:26+00:00",
+   "at": "2026-11-30T15:57:57+00:00",
    "profiles": [
     {
      "profile": "pole",
@@ -14,7 +14,27 @@
    ],
    "expired": 0,
    "ai_calls": 0,
-   "ai_model": null
+   "ai_model": null,
+   "ai_configured": true,
+   "http": {
+    "www.kleinanzeigen.de 200": 12,
+    "html.duckduckgo.com 202": 5
+   },
+   "notes": [
+    "Kleinanzeigen 'studio': 0 schede lette, titolo pagina: 'Mieten | Gewerbeimmobilien in Berlin', 872495 byte",
+    "Kleinanzeigen 'loft': 0 schede lette, titolo pagina: 'Mieten | Gewerbeimmobilien in Berlin', 887931 byte",
+    "Kleinanzeigen 'atelier': 0 schede lette, titolo pagina: 'Mieten | Gewerbeimmobilien in Berlin', 855344 byte",
+    "Kleinanzeigen 'tanzstudio': 0 schede lette, titolo pagina: 'Mieten | Gewerbeimmobilien in Berlin', 477809 byte",
+    "Kleinanzeigen 'yoga': 0 schede lette, titolo pagina: 'Mieten | Gewerbeimmobilien in Berlin', 706570 byte",
+    "Kleinanzeigen 'gewerbefläche': 0 schede lette, titolo pagina: 'Mieten | Gewerbeimmobilien in Berlin', 925202 byte",
+    "Kleinanzeigen 'ladenfläche': 0 schede lette, titolo pagina: 'Mieten | Gewerbeimmobilien in Berlin', 927588 byte",
+    "Kleinanzeigen 'gewerbehof': 0 schede lette, titolo pagina: 'Mieten | Gewerbeimmobilien in Berlin', 578622 byte",
+    "Kleinanzeigen 'hohe decken': 0 schede lette, titolo pagina: 'Mieten | Gewerbeimmobilien in Berlin', 608579 byte",
+    "Kleinanzeigen 'praxisfläche': 0 schede lette, titolo pagina: 'Mieten | Gewerbeimmobilien in Berlin', 857180 byte",
+    "Kleinanzeigen 'büro erdgeschoss': 0 schede lette, titolo pagina: 'Mieten | Gewerbeimmobilien in Berlin', 642263 byte",
+    "Kleinanzeigen 'halle': 0 schede lette, titolo pagina: 'Mieten | Gewerbeimmobilien in Berlin', 859943 byte",
+    "AI disattivata per questo giro"
+   ]
   }
  },
  "profiles": {
