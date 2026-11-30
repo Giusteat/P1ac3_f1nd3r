@@ -101,7 +101,8 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
 
     # Se l'AI è disponibile, migliora gli annunci valutati solo a regole
     upgraded = 0
-    budget = settings.max_new_per_run - len(new)
+    # Almeno 5 rivalutazioni a giro, così gli annunci vecchi passano all'AI anche nei giorni pieni
+    budget = max(5, settings.max_new_per_run - len(new))
     for listing in [x for x in store.listings.values() if x.profile == profile.id and x.analyzed_by == "regole" and x.active]:
         if budget <= 0 or not ai.enabled:
             break
