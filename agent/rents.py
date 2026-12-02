@@ -7,8 +7,9 @@ from dataclasses import dataclass
 from .parsing import parse_german_number
 
 _NUM = r"(\d{1,3}(?:\.\d{3})+(?:,\d{1,2})?|\d+(?:,\d{1,2})?)"
-_COLD2 = re.compile(r"(?:nettokaltmiete|kaltmiete|nettomiete)[^0-9€]{0,20}" + _NUM + r"\s*(?:€|eur)", re.I)
-_WARM = re.compile(r"(?:warmmiete|bruttowarmmiete|gesamtmiete|miete\s*\(warm\)|inkl\.?\s*nebenkosten)[^0-9€]{0,20}" + _NUM + r"\s*(?:€|eur)", re.I)
+_PER_SQM = r"(\s*/\s*(?:m²|m2|qm))?"
+_COLD2 = re.compile(r"(?:nettokaltmiete|kaltmiete|nettomiete)[^0-9€]{0,20}" + _NUM + r"\s*(?:€|eur)" + _PER_SQM, re.I)
+_WARM = re.compile(r"(?:warmmiete|bruttowarmmiete|gesamtmiete|miete\s*\(warm\)|inkl\.?\s*nebenkosten)[^0-9€]{0,20}" + _NUM + r"\s*(?:€|eur)" + _PER_SQM, re.I)
 _CHARGES = re.compile(r"(?:nebenkosten|betriebskosten|nk-?vorauszahlung)[^0-9€]{0,20}" + _NUM + r"\s*(?:€|eur)(\s*/\s*(?:m²|m2|qm))?", re.I)
 _VAT = re.compile(r"zzgl\.?\s*(?:der\s*)?(?:gesetzl\w*\s*)?(?:mwst|ust|umsatzsteuer|19\s*%)|\+\s*(?:mwst|ust)|plus\s*19\s*%|netto\s*zzgl", re.I)
 
@@ -21,15 +22,23 @@ class Rents:
     vat_extra: bool | None = None
 
 
+def _monthly(m: re.Match | None, area: float | None) -> float | None:
+    """Importo mensile: se è scritto al m² lo moltiplica per la superficie; cifre troppo piccole non sono affitti."""
+    if not m:
+        return None
+    v = parse_german_number(m.group(1))
+    if v is None:
+        return None
+    if m.group(2):
+        return round(v * area) if area else None
+    return v if v >= 150 else None
+
+
 def from_text(text: str, area: float | None) -> Rents:
     t = text or ""
     r = Rents()
-    m = _COLD2.search(t)
-    if m:
-        r.cold = parse_german_number(m.group(1))
-    m = _WARM.search(t)
-    if m:
-        r.warm = parse_german_number(m.group(1))
+    r.cold = _monthly(_COLD2.search(t), area)
+    r.warm = _monthly(_WARM.search(t), area)
     m = _CHARGES.search(t)
     if m:
         v = parse_german_number(m.group(1))

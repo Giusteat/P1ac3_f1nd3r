@@ -178,6 +178,8 @@ def test_rents():
     r = from_text("Kaltmiete: 2.000 EUR, Nebenkosten 5,00 €/m²", 100)
     assert (r.cold, r.charges) == (2000, 500)
     assert from_text("Warmmiete 1.200 €", 50).warm == 1200
+    assert from_text("Kaltmiete 32,00 €/m²", 40).cold == 1280
+    assert from_text("Kaltmiete 32 €", 40).cold is None
     x = resolve({}, "Kaltmiete 1.000 € Nebenkosten 300 €", 80, None, None)
     assert (x.cold, x.charges, x.warm) == (1000, 300, 1300)
     # vecchio campo unico senza indicazioni: trattato come freddo
