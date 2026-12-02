@@ -8,7 +8,8 @@ from pathlib import Path
 from .config import Profile
 from .models import Listing
 
-EXPIRE_AFTER_DAYS = 21
+# Riserva: un annuncio che non si riesce né a rivedere né a controllare da 60 giorni viene segnato chiuso
+EXPIRE_AFTER_DAYS = 60
 
 
 def now_iso() -> str:

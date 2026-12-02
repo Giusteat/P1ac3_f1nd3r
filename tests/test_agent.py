@@ -187,3 +187,24 @@ def test_rents():
     assert (y.cold, y.warm) == (1500, None)
     z = resolve({"rent_cold_eur": 2544, "rent_warm_eur": 2944, "vat_extra": False}, "", 167, None, None)
     assert (z.cold, z.warm, z.vat_extra) == (2544, 2944, False)
+
+
+def test_liveness(monkeypatch):
+    from agent import liveness
+    from agent.models import Listing
+    mk = lambda i, url: Listing(id=i, url=url, source="Kleinanzeigen", title=i, profile="pole", last_seen="2026-11-01T00:00:00+00:00")
+    gone404 = mk("ka-1", "https://www.kleinanzeigen.de/s-anzeige/x/1-277-1")
+    redirected = mk("ka-2", "https://www.kleinanzeigen.de/s-anzeige/x/2-277-1")
+    alive = mk("ka-3", "https://www.kleinanzeigen.de/s-anzeige/x/3-277-1")
+    blocked = mk("web-4", "https://www.immobilienscout24.de/expose/4")
+    seen = mk("ka-5", "https://www.kleinanzeigen.de/s-anzeige/x/5-277-1")
+    answers = {
+        gone404.url: (404, gone404.url, ""),
+        redirected.url: (200, "https://www.kleinanzeigen.de/s-gewerbeimmobilien/berlin/c277l3331", "<html>"),
+        alive.url: (200, alive.url, "<html>Kaltmiete 1.200 €</html>"),
+        blocked.url: (403, blocked.url, ""),
+    }
+    monkeypatch.setattr(liveness, "probe", lambda url: answers[url])
+    out = liveness.check([gone404, redirected, alive, blocked, seen], seen_ids={"ka-5"}, limit=10)
+    assert out == {"checked": 4, "closed": 2, "unknown": 1}
+    assert (gone404.active, redirected.active, alive.active, blocked.active, seen.active) == (False, False, True, True, True)

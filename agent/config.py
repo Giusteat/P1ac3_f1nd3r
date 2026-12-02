@@ -89,6 +89,8 @@ class Settings:
     # Annunci nuovi valutati per giro (4 giri al giorno restano nelle quote gratuite)
     max_new_per_run: int = _env_int("KIEZ_MAX_NEW", 15)
     kleinanzeigen_pages: int = _env_int("KIEZ_KA_PAGES", 2)
+    # Pagine di annunci da ricontrollare a ogni giro per sapere se sono stati chiusi
+    liveness_checks: int = _env_int("KIEZ_LIVENESS_CHECKS", 40)
     web_discovery: bool = field(default_factory=lambda: os.getenv("KIEZ_WEB_DISCOVERY", "1") == "1")
     telegram_token: str | None = _env("TELEGRAM_BOT_TOKEN")
     telegram_chat_id: str | None = _env("TELEGRAM_CHAT_ID")

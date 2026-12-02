@@ -10,19 +10,25 @@ Ogni 6 ore l'agente:
 
 1. **Cerca** su Kleinanzeigen (categoria Gewerbeimmobilien, solo affitti) con le parole chiave del profilo, e sul resto del web con una ricerca DuckDuckGo che pesca le pagine di Immowelt, ImmoScout24, wohnglueck, Engel & Völkers e altri.
 2. **Filtra** per CAP: tiene solo le zone che ti interessano.
-3. **Legge** ogni annuncio nuovo e lo **valuta** da 0 a 100 per il tuo progetto: altezza del soffitto, rumore, metratura, prezzo, cambio di destinazione d'uso. Scrive pro, contro, le domande da fare al proprietario e un messaggio in tedesco per chiedere la visita.
-4. **Scarta i doppioni**: lo stesso locale pubblicato su più portali compare una volta sola.
-5. **Ti avvisa** su Telegram quando trova qualcosa con punteggio 60 o più.
-6. **Aggiorna l'app**.
+3. **Legge** ogni annuncio nuovo: estrae affitto freddo, spese, caldo, IVA, piano, soffitto e disponibilità, scrive un riassunto con pro e contro, le domande da fare al proprietario e un messaggio in tedesco per chiedere la visita.
+4. **Ricontrolla** gli annunci salvati: se un annuncio è stato tolto dal sito lo sposta nell'Archivio.
+5. **Scarta i doppioni**: lo stesso locale pubblicato su più portali compare una volta sola.
+6. **Ti avvisa** su Telegram quando trova qualcosa con punteggio 60 o più.
+7. **Aggiorna l'app**.
 
 Se l'AI gratuita non risponde (quota finita, servizio giù o chiave mancante), l'agente usa un punteggio a regole e rivaluta quegli annunci con l'AI al giro successivo.
 
 ## L'app
 
-- Lista e mappa, con filtri per zona, punteggio, affitto e metratura.
-- Il punteggio è un palo che si riempie. Nel dettaglio l'altezza del soffitto è confrontata con il minimo per i pali (2,80 m) e con l'ideale (3,20 m).
-- Per ogni annuncio puoi segnare Salvato, Contattato, Visita fissata o Scartato, e aggiungere note. Questi dati restano **nel tuo browser**: non sono pubblici e non si sincronizzano tra dispositivi.
+- **Tutti, Nuovi, Preferiti, Archivio.** "Nuovo" vuol dire non ancora aperto da te. Il cuore salva un annuncio nei Preferiti.
+- **Archivio**: gli annunci chiusi o tolti dal sito non si cancellano mai. Restano con il loro prezzo, come storico di quanto costano i locali.
+- **Lista e mappa**, con filtri per zona, affitto freddo massimo e metratura. I più recenti stanno in cima.
+- **Dettaglio**: affitto freddo e caldo separati (con "+ IVA" quando l'annuncio la nomina), superficie, €/m², soffitto, piano, disponibilità, provvigione. "/" vuol dire che l'annuncio non lo dice. Le frecce ‹ › (o i tasti ← →) passano all'annuncio successivo.
+- **Limite affitto**: gli affitti freddi oltre `max_rent_eur` del profilo (oggi 3.500 €) non si mostrano, ma restano nei dati.
+- Preferiti e note restano **nel browser** dove li metti: non si sincronizzano tra dispositivi.
 - Si installa sul telefono come un'app: da Safari scegli "Aggiungi a Home", da Chrome "Installa app".
+
+Per provare modifiche all'app senza toccare quella vera: lavora sul branch `anteprima`, che viene pubblicato su `/anteprima/`.
 
 ## Mettere online (circa 10 minuti, una volta sola)
 

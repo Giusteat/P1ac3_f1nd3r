@@ -63,3 +63,20 @@ def polite_get(url: str, min_delay: float = 2.0, **kwargs) -> httpx.Response | N
         record(url, type(e).__name__)
         log.warning("Errore di rete per %s: %s", url, e)
         return None
+
+
+def probe(url: str, min_delay: float = 2.0) -> tuple[int | str, str, str]:
+    """Come polite_get ma restituisce sempre (stato, url finale, testo), anche per 404/410."""
+    global _last_request
+    wait = min_delay + random.uniform(0, 1.2) - (time.monotonic() - _last_request)
+    if wait > 0:
+        time.sleep(wait)
+    try:
+        r = client().get(url)
+        _last_request = time.monotonic()
+        record(url, r.status_code)
+        return r.status_code, str(r.url), r.text
+    except httpx.HTTPError as e:
+        _last_request = time.monotonic()
+        record(url, type(e).__name__)
+        return type(e).__name__, url, ""

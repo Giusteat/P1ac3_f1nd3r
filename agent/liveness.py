@@ -1,0 +1,47 @@
+"""Controlla se gli annunci salvati sono ancora online. Non cancella mai niente: segna solo "chiuso"."""
+from __future__ import annotations
+
+import logging
+import re
+
+from .models import Listing
+from .net import probe
+
+log = logging.getLogger(__name__)
+
+GONE_TEXT = re.compile(
+    r"nicht mehr verfügbar|wurde gelöscht|wurde deaktiviert|anzeige ist abgelaufen|"
+    r"nicht mehr online|existiert nicht mehr|bereits vermietet|leider nicht mehr",
+    re.I,
+)
+
+
+def is_gone(status: int | str, final_url: str, text: str, listing: Listing) -> bool | None:
+    """True = chiuso, False = ancora online, None = non si può sapere (sito bloccato, errore di rete)."""
+    if status in (404, 410):
+        return True
+    if not isinstance(status, int) or status != 200:
+        return None
+    if listing.id.startswith("ka-"):
+        ad_id = listing.id[3:]
+        if not re.search(rf"/{re.escape(ad_id)}(?:-|$|\?)", final_url):  # rimandato alla ricerca: annuncio tolto
+            return True
+    return bool(GONE_TEXT.search(text[:200_000]))
+
+
+def check(listings: list[Listing], seen_ids: set[str], limit: int) -> dict:
+    """Apre la pagina degli annunci attivi non rivisti in questo giro (i più vecchi prima)."""
+    todo = [l for l in listings if l.active and l.id not in seen_ids]
+    todo.sort(key=lambda l: l.last_seen or "")
+    closed = checked = unknown = 0
+    for listing in todo[:limit]:
+        status, final_url, text = probe(listing.url)
+        verdict = is_gone(status, final_url, text, listing)
+        checked += 1
+        if verdict is True:
+            listing.active = False
+            closed += 1
+            log.info("Chiuso: %s (%s)", listing.title, listing.url)
+        elif verdict is None:
+            unknown += 1
+    return {"checked": checked, "closed": closed, "unknown": unknown}

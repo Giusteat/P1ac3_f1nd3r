@@ -14,6 +14,7 @@ from .analyze import AIAnalyzer, rule_score
 from . import config
 from .config import Profile, Settings, load_profiles
 from .geocode import Geocoder
+from . import liveness
 from .kind import kind_of
 from .rents import resolve as resolve_rents
 from .models import Listing, RawListing
@@ -89,9 +90,11 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
 
     new: list[Listing] = []
     seen = 0
+    seen_ids: set[str] = set()
     for raw in raws:
         if raw.id in store.listings:
             store.touch(raw.id)
+            seen_ids.add(raw.id)
             seen += 1
             continue
         if raw.postal_code not in profile.all_postal_codes:
@@ -136,8 +139,15 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
         store.add(better)
         upgraded += 1
 
+    # Annunci non ricomparsi nelle ricerche: si apre la loro pagina per sapere se sono chiusi
+    alive = liveness.check(
+        [x for x in store.listings.values() if x.profile == profile.id],
+        seen_ids | {x.id for x in new},
+        limit=settings.liveness_checks,
+    )
+
     return {"profile": profile.id, "found": len(raws), "new": len(new), "seen_again": seen,
-            "upgraded_by_ai": upgraded, "_new": new}
+            "upgraded_by_ai": upgraded, "liveness": alive, "_new": new}
 
 
 def main() -> None:
