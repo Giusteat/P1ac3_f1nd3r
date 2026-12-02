@@ -89,6 +89,18 @@ jobs:
           npm ci
           npm run build
 
+      - name: Anteprima delle modifiche (dal branch "anteprima", se esiste)
+        run: |
+          if git ls-remote --exit-code --heads origin anteprima > /dev/null; then
+            git fetch --depth 1 origin anteprima
+            git worktree add /tmp/anteprima FETCH_HEAD
+            cd /tmp/anteprima/web
+            npm ci
+            npx tsc -b
+            npx vite build --outDir "$GITHUB_WORKSPACE/web/dist/anteprima" --emptyOutDir
+            cp "$GITHUB_WORKSPACE/web/public/listings.json" "$GITHUB_WORKSPACE/web/dist/anteprima/listings.json"
+          fi
+
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
