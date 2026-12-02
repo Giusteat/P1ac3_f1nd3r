@@ -1,14 +1,17 @@
 import { useCallback, useEffect, useState } from 'react'
-import type { Listing, Mark, Personal, Verdict } from './types'
+import type { Listing, Personal } from './types'
 
 const nf = new Intl.NumberFormat('it-IT', { maximumFractionDigits: 0 })
 const nf1 = new Intl.NumberFormat('it-IT', { maximumFractionDigits: 1 })
 const nf2 = new Intl.NumberFormat('it-IT', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+const df = new Intl.DateTimeFormat('it-IT', { day: 'numeric', month: 'short', year: 'numeric' })
 
-export const euro = (n: number | null) => (n == null ? '–' : `${nf.format(n)} €`)
-export const sqm = (n: number | null) => (n == null ? '–' : `${nf.format(n)} m²`)
-export const ppm = (n: number | null) => (n == null ? '–' : `${nf1.format(n)} €/m²`)
-export const meters = (n: number | null) => (n == null ? '–' : `${nf2.format(n)} m`)
+export const MISSING = '/'
+export const euro = (n: number | null) => (n == null ? null : `${nf.format(n)} €`)
+export const sqm = (n: number | null) => (n == null ? null : `${nf.format(n)} m²`)
+export const ppm = (n: number | null) => (n == null ? null : `${nf1.format(n)} €/m²`)
+export const meters = (n: number | null) => (n == null ? null : `${nf2.format(n)} m`)
+export const date = (iso: string | null) => (iso ? df.format(new Date(iso)) : null)
 
 export function ago(iso: string | null | undefined): string {
   if (!iso) return ''
@@ -20,29 +23,23 @@ export function ago(iso: string | null | undefined): string {
   return d === 1 ? 'ieri' : `${d} giorni fa`
 }
 
-export const VERDICT_LABEL: Record<Verdict, string> = {
-  top: 'Da vedere subito',
-  buono: 'Promettente',
-  forse: 'Forse',
-  no: 'Non adatto',
+/** Annunci che non sono un locale da affittare tutto per sé: vendite, "cerco", coworking, affitto a ore. */
+export const isRelevant = (l: Listing) => l.score !== 0
+
+/** Affitto freddo, con il vecchio campo unico come riserva. */
+export const coldRent = (l: Listing) => l.rent_cold_eur ?? (l.rent_type === 'warm' ? null : l.rent_eur)
+
+/** Limite del profilo: gli affitti freddi più alti non si mostrano (restano nei dati per l'archivio prezzi). */
+export const withinBudget = (l: Listing, max: number | null | undefined) => {
+  const c = coldRent(l)
+  return max == null || c == null || c <= max
 }
 
-export const MARK_LABEL: Record<Mark, string> = {
-  saved: 'Salvato',
-  contacted: 'Contattato',
-  visit: 'Visita fissata',
-  discarded: 'Scartato',
-}
+/** "Nuovo" = non ancora aperto da te. */
+export const isNew = (l: Listing, p: Personal) => !p.seen[l.id]
 
-export function isNew(l: Listing, personal: Personal): boolean {
-  if (personal.seen[l.id]) return false
-  if (!l.first_seen) return false
-  return Date.now() - new Date(l.first_seen).getTime() < 3 * 86400 * 1000
-}
-
-/** Stato personale salvato nel browser (preferiti, note, già visti). */
-const KEY = 'place-finder:personal:v1'
-const empty: Personal = { marks: {}, notes: {}, seen: {} }
+const KEY = 'place-finder:personal:v2'
+const empty: Personal = { favorites: {}, notes: {}, seen: {} }
 
 function load(): Personal {
   try {
@@ -63,12 +60,12 @@ export function usePersonal() {
     }
   }, [personal])
 
-  const setMark = useCallback((id: string, mark: Mark | null) => {
+  const toggleFavorite = useCallback((id: string) => {
     setPersonal((p) => {
-      const marks = { ...p.marks }
-      if (mark) marks[id] = mark
-      else delete marks[id]
-      return { ...p, marks }
+      const favorites = { ...p.favorites }
+      if (favorites[id]) delete favorites[id]
+      else favorites[id] = true
+      return { ...p, favorites }
     })
   }, [])
   const setNote = useCallback((id: string, note: string) => {
@@ -77,8 +74,7 @@ export function usePersonal() {
   const markSeen = useCallback((id: string) => {
     setPersonal((p) => (p.seen[id] ? p : { ...p, seen: { ...p.seen, [id]: true } }))
   }, [])
-  const replaceAll = useCallback((next: Personal) => setPersonal({ ...empty, ...next }), [])
-  return { personal, setMark, setNote, markSeen, replaceAll }
+  return { personal, toggleFavorite, setNote, markSeen }
 }
 
 /** Rotta minima: #/l/<id> apre un annuncio (link dalle notifiche Telegram). */

@@ -6,15 +6,17 @@ import type { Listing } from '../types'
 
 const BERLIN_CENTER: [number, number] = [52.527, 13.42]
 
-function pinIcon(l: Listing, selected: boolean) {
-  const cls = ['pin', `v-${l.verdict ?? 'no'}`, selected ? 'is-selected' : '', l.location_precise ? '' : 'is-approx']
+const HEART = '<svg viewBox="0 0 24 24" width="14" height="14"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.9 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.9 1.4-1.8 3-2.9 5-2.9 3.4 0 5.5 3.4 4.3 6.6-1.8 4.8-9.3 9.4-9.3 9.4z" fill="currentColor"/></svg>'
+
+function pinIcon(l: Listing, selected: boolean, isNew: boolean, favorite: boolean) {
+  const cls = ['pin', favorite ? 'is-fav' : isNew ? 'is-new' : '', !l.active ? 'is-closed' : '', selected ? 'is-selected' : '']
     .filter(Boolean)
     .join(' ')
   return L.divIcon({
     className: 'pin-wrap',
-    html: `<span class="${cls}">${l.score ?? '–'}</span>`,
-    iconSize: [34, 34],
-    iconAnchor: [17, 17],
+    html: `<span class="${cls}">${favorite ? HEART : ''}</span>`,
+    iconSize: [26, 26],
+    iconAnchor: [13, 13],
   })
 }
 
@@ -52,9 +54,11 @@ interface Props {
   selected: Listing | null
   onSelect: (id: string) => void
   visibleKey: unknown
+  isNew: (l: Listing) => boolean
+  isFavorite: (l: Listing) => boolean
 }
 
-export function MapView({ listings, selected, onSelect, visibleKey }: Props) {
+export function MapView({ listings, selected, onSelect, visibleKey, isNew, isFavorite }: Props) {
   const placed = useMemo(() => listings.filter((l) => l.lat != null && l.lng != null), [listings])
   return (
     <MapContainer center={BERLIN_CENTER} zoom={13} className="map" zoomControl={false} attributionControl>
@@ -67,8 +71,8 @@ export function MapView({ listings, selected, onSelect, visibleKey }: Props) {
         <Marker
           key={l.id}
           position={[l.lat!, l.lng!]}
-          icon={pinIcon(l, selected?.id === l.id)}
-          zIndexOffset={selected?.id === l.id ? 1000 : (l.score ?? 0)}
+          icon={pinIcon(l, selected?.id === l.id, isNew(l), isFavorite(l))}
+          zIndexOffset={selected?.id === l.id ? 1000 : isFavorite(l) ? 500 : isNew(l) ? 200 : 0}
           eventHandlers={{ click: () => onSelect(l.id) }}
           title={l.title}
         />
