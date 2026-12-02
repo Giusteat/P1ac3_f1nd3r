@@ -169,3 +169,19 @@ def test_kind_of():
     assert kind_of("Loft im Erdgeschoss, Strelitzer Straße 2") == "Loft"
     assert kind_of("Kontorhaus", "Ladenfläche in Mitte") == "Negozio"
     assert kind_of("Provisionsfrei!") == "Superficie commerciale"
+
+
+def test_rents():
+    from agent.rents import from_text, resolve
+    r = from_text("Nettokaltmiete 1.615 € zzgl. Nebenkosten 400 € zzgl. MwSt", 170)
+    assert (r.cold, r.charges, r.vat_extra) == (1615, 400, True)
+    r = from_text("Kaltmiete: 2.000 EUR, Nebenkosten 5,00 €/m²", 100)
+    assert (r.cold, r.charges) == (2000, 500)
+    assert from_text("Warmmiete 1.200 €", 50).warm == 1200
+    x = resolve({}, "Kaltmiete 1.000 € Nebenkosten 300 €", 80, None, None)
+    assert (x.cold, x.charges, x.warm) == (1000, 300, 1300)
+    # vecchio campo unico senza indicazioni: trattato come freddo
+    y = resolve({}, "Laden zu vermieten", 80, 1500, None)
+    assert (y.cold, y.warm) == (1500, None)
+    z = resolve({"rent_cold_eur": 2544, "rent_warm_eur": 2944, "vat_extra": False}, "", 167, None, None)
+    assert (z.cold, z.warm, z.vat_extra) == (2544, 2944, False)

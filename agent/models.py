@@ -20,6 +20,10 @@ class Listing:
     area_m2: float | None = None
     rent_eur: float | None = None
     rent_type: str | None = None          # "kalt" | "warm" | None
+    rent_cold_eur: float | None = None    # affitto freddo
+    service_charges_eur: float | None = None  # spese (Nebenkosten)
+    rent_warm_eur: float | None = None    # affitto caldo (freddo + spese)
+    vat_extra: bool | None = None         # True se l'annuncio dice "zzgl. MwSt"
     price_per_m2: float | None = None
     available_from: str | None = None
     floor: str | None = None
@@ -39,6 +43,7 @@ class Listing:
     questions_de: list[str] = field(default_factory=list)
     contact_message_de: str | None = None
     analyzed_by: str | None = None        # "ai:<modello>" | "regole"
+    analysis_version: int = 1             # 2 = estrae anche freddo/spese/caldo/IVA
     # Ciclo di vita
     first_seen: str | None = None
     last_seen: str | None = None

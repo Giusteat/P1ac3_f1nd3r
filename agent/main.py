@@ -15,6 +15,7 @@ from . import config
 from .config import Profile, Settings, load_profiles
 from .geocode import Geocoder
 from .kind import kind_of
+from .rents import resolve as resolve_rents
 from .models import Listing, RawListing
 from .net import DIAG
 from .sources import kleinanzeigen, web
@@ -28,6 +29,8 @@ def build_listing(raw: RawListing, profile: Profile, analysis: dict, by: str) ->
     plz = a.get("postal_code") if a.get("postal_code") in profile.all_postal_codes else raw.postal_code
     area = a.get("area_m2") or raw.area_m2
     rent = a.get("rent_eur") or raw.rent_eur
+    rents = resolve_rents(a, raw.text, area, rent, a.get("rent_type"))
+    rent = rents.cold or rents.warm or rent
     return Listing(
         id=raw.id,
         url=raw.url,
@@ -42,6 +45,10 @@ def build_listing(raw: RawListing, profile: Profile, analysis: dict, by: str) ->
         area_m2=area,
         rent_eur=rent,
         rent_type=a.get("rent_type"),
+        rent_cold_eur=rents.cold,
+        service_charges_eur=rents.charges,
+        rent_warm_eur=rents.warm,
+        vat_extra=rents.vat_extra,
         price_per_m2=round(rent / area, 1) if rent and area else None,
         available_from=a.get("available_from"),
         floor=a.get("floor"),
@@ -57,6 +64,7 @@ def build_listing(raw: RawListing, profile: Profile, analysis: dict, by: str) ->
         questions_de=list(a.get("questions_de") or [])[:4],
         contact_message_de=a.get("contact_message_de"),
         analyzed_by=by,
+        analysis_version=2 if by.startswith("ai:") else 1,
         first_seen=now_iso(),
         last_seen=now_iso(),
     )
@@ -104,9 +112,11 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
 
     # Se l'AI è disponibile, migliora gli annunci valutati solo a regole
     upgraded = 0
-    # Almeno 5 rivalutazioni a giro, così gli annunci vecchi passano all'AI anche nei giorni pieni
-    budget = max(5, settings.max_new_per_run - len(new))
-    for listing in [x for x in store.listings.values() if x.profile == profile.id and x.analyzed_by == "regole" and x.active]:
+    # Almeno 10 rivalutazioni a giro: annunci valutati a regole o con la versione vecchia dell'analisi
+    budget = max(10, settings.max_new_per_run - len(new))
+    stale = [x for x in store.listings.values()
+             if x.profile == profile.id and x.active and (x.analyzed_by == "regole" or x.analysis_version < 2)]
+    for listing in stale:
         if budget <= 0 or not ai.enabled:
             break
         raw = RawListing(
@@ -151,10 +161,14 @@ def main() -> None:
         fresh += s.pop("_new")
         stats.append(s)
 
-    # Tipo di locale per tutti (anche gli annunci salvati prima che esistesse questo campo)
+    # Campi calcolati per tutti (anche gli annunci salvati prima che esistessero)
     for listing in store.listings.values():
         original = listing.title_original or listing.description.split(" | ", 1)[0]
         listing.kind = kind_of(original, listing.description)
+        if listing.rent_cold_eur is None and listing.rent_warm_eur is None:
+            r = resolve_rents({}, listing.description, listing.area_m2, listing.rent_eur, listing.rent_type)
+            listing.rent_cold_eur, listing.service_charges_eur = r.cold, r.charges
+            listing.rent_warm_eur, listing.vat_extra = r.warm, r.vat_extra
 
     expired = store.expire_old()
     run = {"at": now_iso(), "profiles": stats, "expired": expired, "ai_calls": ai.calls,

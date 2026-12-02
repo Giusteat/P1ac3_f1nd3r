@@ -24,10 +24,14 @@ Rispondi SOLO con un oggetto JSON valido, senza testo prima o dopo, con queste c
   "address": str|null,          // via e numero se presenti
   "postal_code": str|null,
   "area_m2": number|null,       // superficie totale
-  "rent_eur": number|null,      // affitto mensile in euro
+  "rent_eur": number|null,      // affitto mensile in euro (il principale indicato)
   "rent_type": "kalt"|"warm"|null,
+  "rent_cold_eur": number|null, // affitto freddo (Kaltmiete / Nettokaltmiete), al mese
+  "service_charges_eur": number|null, // spese (Nebenkosten/Betriebskosten) al mese in euro; se date in €/m² moltiplica per la superficie
+  "rent_warm_eur": number|null, // affitto caldo (Warmmiete / inkl. Nebenkosten) solo se scritto o calcolabile
+  "vat_extra": bool|null,       // true se l'affitto è "zzgl. MwSt/USt" (IVA da aggiungere), false se dice esplicitamente senza IVA
   "available_from": str|null,
-  "floor": str|null,            // es. "piano terra", "1° piano", "cortile"
+  "floor": str|null,            // in italiano: "piano terra", "seminterrato", "1° piano", "ultimo piano", "cortile interno"
   "ceiling_height_m": number|null,
   "commission": bool|null,      // true se c'è provvigione per l'inquilino
   "score": int,                 // 0-100: quanto è adatto al progetto
