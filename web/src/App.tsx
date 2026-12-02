@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import type { Dataset, Filters, Listing, SortKey, View } from './types'
-import { ago, isNew, isRelevant, useHashSelection, usePersonal } from './lib'
+import { ago, coldRent, isNew, isRelevant, useHashSelection, usePersonal, withinBudget } from './lib'
 import { ListingCard } from './components/ListingCard'
 import { MapView } from './components/MapView'
 import { Detail } from './components/Detail'
@@ -9,7 +9,7 @@ const DEFAULT_FILTERS: Filters = { view: 'all', district: 'all', maxRent: null, 
 
 const SORTS: Record<SortKey, { label: string; fn: (a: Listing, b: Listing) => number }> = {
   recent: { label: 'Più recenti', fn: (a, b) => (b.first_seen ?? '').localeCompare(a.first_seen ?? '') },
-  rent: { label: 'Affitto più basso', fn: (a, b) => (a.rent_eur ?? 1e9) - (b.rent_eur ?? 1e9) },
+  rent: { label: 'Affitto più basso', fn: (a, b) => (coldRent(a) ?? 1e9) - (coldRent(b) ?? 1e9) },
   ppm: { label: '€/m² più basso', fn: (a, b) => (a.price_per_m2 ?? 1e9) - (b.price_per_m2 ?? 1e9) },
   area: { label: 'Più grandi', fn: (a, b) => (b.area_m2 ?? 0) - (a.area_m2 ?? 0) },
 }
@@ -42,7 +42,10 @@ export default function App() {
   const data = load.status === 'ok' ? load.data : null
   const profile = data?.profiles[profileId]
   const all = useMemo(
-    () => (data?.listings ?? []).filter((l) => l.profile === profileId && isRelevant(l)),
+    () =>
+      (data?.listings ?? []).filter(
+        (l) => l.profile === profileId && isRelevant(l) && withinBudget(l, data?.profiles[profileId]?.max_rent_eur),
+      ),
     [data, profileId],
   )
 
@@ -66,7 +69,7 @@ export default function App() {
         : l.active,
       )
       .filter((l) => f.district === 'all' || l.district === f.district)
-      .filter((l) => f.maxRent == null || l.rent_eur == null || l.rent_eur <= f.maxRent)
+      .filter((l) => f.maxRent == null || coldRent(l) == null || coldRent(l)! <= f.maxRent)
       .filter((l) => f.minArea == null || l.area_m2 == null || l.area_m2 >= f.minArea)
       .sort(SORTS[f.sort].fn)
   }, [all, filters, personal])
@@ -149,10 +152,10 @@ export default function App() {
             </select>
           </label>
           <label>
-            <span>Affitto massimo</span>
+            <span>Affitto freddo max</span>
             <select value={filters.maxRent ?? ''} onChange={(e) => set('maxRent', e.target.value ? Number(e.target.value) : null)}>
-              <option value="">Nessun limite</option>
-              {[1500, 2000, 2500, 3000, 3500, 4000].map((v) => <option key={v} value={v}>{v.toLocaleString('it-IT')} €</option>)}
+              <option value="">Fino a 3.500 €</option>
+              {[1500, 2000, 2500, 3000].map((v) => <option key={v} value={v}>{v.toLocaleString('it-IT')} €</option>)}
             </select>
           </label>
           <label>

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import type { Listing } from '../types'
-import { MISSING, ago, date, euro, meters, ppm, sqm } from '../lib'
+import { MISSING, ago, coldRent, date, euro, meters, ppm, sqm } from '../lib'
 import { Heart } from './Heart'
 import { OpenLink } from './OpenLink'
 
@@ -56,7 +56,7 @@ export function Detail({ listing: l, position, onPrev, onNext, favorite, note, o
     }
   }
 
-  const rentLabel = l.rent_type === 'kalt' ? 'Affitto (freddo)' : l.rent_type === 'warm' ? 'Affitto (caldo)' : 'Affitto'
+  const vat = l.vat_extra ? <small className="vat"> + IVA</small> : null
 
   return (
     <article className="detail" aria-labelledby="detail-title" ref={paneTop}>
@@ -97,14 +97,14 @@ export function Detail({ listing: l, position, onPrev, onNext, favorite, note, o
       )}
 
       <dl className="facts">
+        <div><dt>Affitto freddo</dt><dd>{dash(euro(coldRent(l)))}{coldRent(l) != null && vat}</dd></div>
+        <div><dt>Affitto caldo</dt><dd>{dash(euro(l.rent_warm_eur ?? null))}{l.rent_warm_eur != null && vat}</dd></div>
         <div><dt>Superficie</dt><dd>{dash(sqm(l.area_m2))}</dd></div>
-        <div><dt>{rentLabel}</dt><dd>{dash(euro(l.rent_eur))}</dd></div>
         <div><dt>Prezzo al m²</dt><dd>{dash(ppm(l.price_per_m2))}</dd></div>
         <div><dt>Soffitto</dt><dd>{dash(meters(l.ceiling_height_m))}</dd></div>
         <div><dt>Piano</dt><dd>{dash(l.floor)}</dd></div>
         <div><dt>Disponibile</dt><dd>{dash(l.available_from)}</dd></div>
         <div><dt>Provvigione</dt><dd>{l.commission == null ? MISSING : l.commission ? 'Sì' : 'No'}</dd></div>
-        <div><dt>Trovato il</dt><dd>{dash(date(l.first_seen))}</dd></div>
       </dl>
 
       {l.summary && <p className="detail__summary">{l.summary}</p>}

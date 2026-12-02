@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import type { Listing } from '../types'
-import { MISSING, ago, euro, meters, ppm, sqm } from '../lib'
+import { MISSING, ago, coldRent, euro, meters, ppm, sqm } from '../lib'
 import { Heart } from './Heart'
 import { OpenLink } from './OpenLink'
 
@@ -15,7 +15,7 @@ interface Props {
 
 export function ListingCard({ listing: l, selected, isNew, favorite, onSelect, onFavorite }: Props) {
   const [imgOk, setImgOk] = useState(true)
-  const facts = [sqm(l.area_m2), euro(l.rent_eur), ppm(l.price_per_m2)]
+  const facts = [sqm(l.area_m2), euro(coldRent(l)), ppm(l.price_per_m2)]
   return (
     <li className={`card${selected ? ' is-selected' : ''}${!l.active ? ' is-closed' : ''}`}>
       <button className="card__open" onClick={() => onSelect(l.id)} aria-current={selected || undefined}>

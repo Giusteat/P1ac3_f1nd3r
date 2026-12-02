@@ -26,6 +26,15 @@ export function ago(iso: string | null | undefined): string {
 /** Annunci che non sono un locale da affittare tutto per sé: vendite, "cerco", coworking, affitto a ore. */
 export const isRelevant = (l: Listing) => l.score !== 0
 
+/** Affitto freddo, con il vecchio campo unico come riserva. */
+export const coldRent = (l: Listing) => l.rent_cold_eur ?? (l.rent_type === 'warm' ? null : l.rent_eur)
+
+/** Limite del profilo: gli affitti freddi più alti non si mostrano (restano nei dati per l'archivio prezzi). */
+export const withinBudget = (l: Listing, max: number | null | undefined) => {
+  const c = coldRent(l)
+  return max == null || c == null || c <= max
+}
+
 /** "Nuovo" = non ancora aperto da te. */
 export const isNew = (l: Listing, p: Personal) => !p.seen[l.id]
 

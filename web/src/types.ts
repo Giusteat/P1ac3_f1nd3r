@@ -14,6 +14,10 @@ export interface Listing {
   area_m2: number | null
   rent_eur: number | null
   rent_type: 'kalt' | 'warm' | null
+  rent_cold_eur?: number | null
+  service_charges_eur?: number | null
+  rent_warm_eur?: number | null
+  vat_extra?: boolean | null
   price_per_m2: number | null
   available_from: string | null
   floor: string | null
