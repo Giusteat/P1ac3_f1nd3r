@@ -157,3 +157,15 @@ def test_parse_results_new_layout():
     # prezzo indicato al m²: diventa affitto mensile
     b = items["ka-3583181931"]
     assert b.postal_code == "10243" and b.area_m2 == 330.0 and b.rent_eur == round(23.5 * 330)
+
+
+def test_kind_of():
+    from agent.kind import kind_of
+    assert kind_of("Helles, geräumiges Ladengeschäft") == "Negozio"
+    assert kind_of("Ca. 115 m² charmante Laden-/Büro-/Praxisfläche") == "Negozio"
+    assert kind_of("Gewerbefläche im Arnimkiez / Prenzlauer Berg 179 m²") == "Superficie commerciale"
+    assert kind_of("60 m² Gewerbe in der Greifswalder Straße", "Keine Gastro, kein Späti") == "Superficie commerciale"
+    assert kind_of("Kursraum für Yoga, Pilates, Personal Training") == "Studio di danza/yoga"
+    assert kind_of("Loft im Erdgeschoss, Strelitzer Straße 2") == "Loft"
+    assert kind_of("Kontorhaus", "Ladenfläche in Mitte") == "Negozio"
+    assert kind_of("Provisionsfrei!") == "Superficie commerciale"

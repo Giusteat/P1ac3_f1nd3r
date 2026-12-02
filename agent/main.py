@@ -14,6 +14,7 @@ from .analyze import AIAnalyzer, rule_score
 from . import config
 from .config import Profile, Settings, load_profiles
 from .geocode import Geocoder
+from .kind import kind_of
 from .models import Listing, RawListing
 from .net import DIAG
 from .sources import kleinanzeigen, web
@@ -33,6 +34,8 @@ def build_listing(raw: RawListing, profile: Profile, analysis: dict, by: str) ->
         source=raw.source,
         title=(a.get("title_it") or raw.title or "Annuncio senza titolo")[:120],
         profile=profile.id,
+        kind=kind_of(raw.title, raw.text),
+        title_original=raw.title,
         postal_code=plz,
         district=profile.district_for(plz),
         address=a.get("address") or raw.address,
@@ -147,6 +150,11 @@ def main() -> None:
         s = run_profile(profile, settings, store, ai, geo, use_web=not args.no_web)
         fresh += s.pop("_new")
         stats.append(s)
+
+    # Tipo di locale per tutti (anche gli annunci salvati prima che esistesse questo campo)
+    for listing in store.listings.values():
+        original = listing.title_original or listing.description.split(" | ", 1)[0]
+        listing.kind = kind_of(original, listing.description)
 
     expired = store.expire_old()
     run = {"at": now_iso(), "profiles": stats, "expired": expired, "ai_calls": ai.calls,

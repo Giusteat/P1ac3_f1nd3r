@@ -12,6 +12,8 @@ class Listing:
     source: str                  # "Kleinanzeigen", "Immowelt", ...
     title: str
     profile: str                 # id del profilo ("pole", "cafe")
+    kind: str | None = None               # tipo di locale breve, es. "Negozio"
+    title_original: str | None = None     # titolo come scritto nell'annuncio
     postal_code: str | None = None
     district: str | None = None
     address: str | None = None
