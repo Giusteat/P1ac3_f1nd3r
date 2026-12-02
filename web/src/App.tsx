@@ -72,6 +72,10 @@ export default function App() {
   }, [all, filters, personal])
 
   const selected = useMemo(() => all.find((l) => l.id === selectedId) ?? null, [all, selectedId])
+  // Le frecce del dettaglio seguono l'ordine della lista che stai guardando
+  const index = selected ? visible.findIndex((l) => l.id === selected.id) : -1
+  const prevId = index > 0 ? visible[index - 1].id : null
+  const nextId = index >= 0 && index < visible.length - 1 ? visible[index + 1].id : null
   useEffect(() => {
     if (selected) markSeen(selected.id)
   }, [selected, markSeen])
@@ -213,6 +217,9 @@ export default function App() {
           <aside className="detail-pane">
             <Detail
               listing={selected}
+              position={index >= 0 ? { index, total: visible.length } : null}
+              onPrev={prevId ? () => select(prevId) : null}
+              onNext={nextId ? () => select(nextId) : null}
               favorite={!!personal.favorites[selected.id]}
               note={personal.notes[selected.id] ?? ''}
               onFavorite={() => toggleFavorite(selected.id)}

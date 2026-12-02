@@ -32,7 +32,7 @@ export function ListingCard({ listing: l, selected, isNew, favorite, onSelect, o
             {!l.active && <span className="tag tag--closed">Chiuso</span>}
             {l.source}, {ago(l.first_seen)}
           </span>
-          <span className="card__title">{l.title}</span>
+          <span className="card__title">{l.kind ?? l.title}</span>
           <span className="card__facts">
             {facts.map((f, i) => <span key={i} className={f ? '' : 'muted'}>{f ?? MISSING}</span>)}
             {l.ceiling_height_m != null && <span className="muted">soffitto {meters(l.ceiling_height_m)}</span>}

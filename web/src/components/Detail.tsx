@@ -6,6 +6,9 @@ import { OpenLink } from './OpenLink'
 
 interface Props {
   listing: Listing
+  position: { index: number; total: number } | null
+  onPrev: (() => void) | null
+  onNext: (() => void) | null
   favorite: boolean
   note: string
   onFavorite: () => void
@@ -15,7 +18,7 @@ interface Props {
 
 const dash = (v: string | null | undefined) => v ?? MISSING
 
-export function Detail({ listing: l, favorite, note, onFavorite, onNote, onClose }: Props) {
+export function Detail({ listing: l, position, onPrev, onNext, favorite, note, onFavorite, onNote, onClose }: Props) {
   const [copied, setCopied] = useState(false)
   const [imgOk, setImgOk] = useState(true)
   const closeRef = useRef<HTMLButtonElement>(null)
@@ -27,10 +30,21 @@ export function Detail({ listing: l, favorite, note, onFavorite, onNote, onClose
   }, [l.id])
 
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose()
+      const typing = (e.target as HTMLElement)?.tagName === 'TEXTAREA'
+      if (typing) return
+      if (e.key === 'ArrowRight' && onNext) onNext()
+      if (e.key === 'ArrowLeft' && onPrev) onPrev()
+    }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [onClose])
+  }, [onClose, onNext, onPrev])
+
+  const paneTop = useRef<HTMLElement>(null)
+  useEffect(() => {
+    paneTop.current?.closest('.detail-pane')?.scrollTo({ top: 0 })
+  }, [l.id])
 
   const copy = async () => {
     if (!l.contact_message_de) return
@@ -45,12 +59,20 @@ export function Detail({ listing: l, favorite, note, onFavorite, onNote, onClose
   const rentLabel = l.rent_type === 'kalt' ? 'Affitto (freddo)' : l.rent_type === 'warm' ? 'Affitto (caldo)' : 'Affitto'
 
   return (
-    <article className="detail" aria-labelledby="detail-title">
+    <article className="detail" aria-labelledby="detail-title" ref={paneTop}>
       <header className="detail__head">
         <button ref={closeRef} className="btn-icon" onClick={onClose} aria-label="Chiudi">
           <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg>
         </button>
-        <span className="detail__src">{l.source}, {ago(l.first_seen)}</span>
+        <span className="pager">
+          <button className="btn-icon" onClick={onPrev ?? undefined} disabled={!onPrev} aria-label="Annuncio precedente">
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden><path d="M12.5 4.5L7 10l5.5 5.5" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" /></svg>
+          </button>
+          {position && <span className="pager__n">{position.index + 1} di {position.total}</span>}
+          <button className="btn-icon" onClick={onNext ?? undefined} disabled={!onNext} aria-label="Annuncio successivo">
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden><path d="M7.5 4.5L13 10l-5.5 5.5" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" /></svg>
+          </button>
+        </span>
         <span className="detail__actions">
           <Heart on={favorite} onToggle={onFavorite} />
           <OpenLink url={l.url} source={l.source} />
@@ -61,7 +83,8 @@ export function Detail({ listing: l, favorite, note, onFavorite, onNote, onClose
         {!l.active && (
           <p className="closed-note">Annuncio chiuso{l.last_seen ? `, visto l'ultima volta il ${date(l.last_seen)}` : ''}. Resta qui come riferimento di prezzo.</p>
         )}
-        <h2 id="detail-title">{l.title}</h2>
+        <p className="detail__src">{l.source}, {ago(l.first_seen)}</p>
+        <h2 id="detail-title">{l.kind ?? l.title}</h2>
         <p className="detail__where">
           {l.address && l.postal_code && l.address.includes(l.postal_code)
             ? l.address

@@ -6,6 +6,8 @@ export interface Listing {
   source: string
   title: string
   profile: string
+  kind?: string | null
+  title_original?: string | null
   postal_code: string | null
   district: string | null
   address: string | null

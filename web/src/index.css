@@ -257,7 +257,10 @@ select.profile { border-bottom: 1.5px solid var(--line); cursor: pointer; }
 }
 .detail { padding: 12px 24px 32px; display: grid; gap: 20px; }
 .detail__head { display: flex; align-items: center; gap: 10px; position: sticky; top: 0; background: var(--paper); padding: 6px 0; z-index: 1; }
-.detail__src { font-size: 13px; color: var(--ink-2); flex: 1; }
+.detail__src { margin: 0; font-size: 13px; color: var(--ink-2); }
+.pager { display: flex; align-items: center; gap: 6px; flex: 1; justify-content: center; }
+.pager__n { font-size: 13px; color: var(--ink-2); font-variant-numeric: tabular-nums; min-width: 64px; text-align: center; }
+.btn-icon:disabled { opacity: .35; cursor: default; }
 .detail__actions { display: flex; gap: 2px; }
 .btn-icon { border: 0; background: var(--putz); border-radius: 50%; width: 36px; height: 36px; display: grid; place-items: center; }
 .detail__img { width: 100%; max-height: 240px; object-fit: cover; border-radius: var(--radius-m); background: var(--putz); }
