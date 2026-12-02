@@ -1,24 +1,23 @@
 {
  "meta": {
-  "updated_at": "2026-12-02T22:08:55+00:00",
+  "updated_at": "2026-12-02T22:28:46+00:00",
   "last_run": {
-   "at": "2026-12-02T22:08:55+00:00",
+   "at": "2026-12-02T22:28:46+00:00",
    "profiles": [
     {
      "profile": "pole",
-     "found": 50,
-     "new": 2,
-     "seen_again": 43,
-     "upgraded_by_ai": 3
+     "found": 55,
+     "new": 0,
+     "seen_again": 49,
+     "upgraded_by_ai": 0
     }
    ],
    "expired": 0,
-   "ai_calls": 5,
-   "ai_model": "openai/gpt-oss-120b",
+   "ai_calls": 0,
+   "ai_model": null,
    "ai_configured": true,
    "http": {
-    "www.kleinanzeigen.de 200": 29,
-    "www.kleinanzeigen.de 403": 1,
+    "www.kleinanzeigen.de 200": 30,
     "html.duckduckgo.com 202": 5
    },
    "notes": []
@@ -65,6 +64,8 @@
    "source": "Kleinanzeigen",
    "title": "Locale commerciale ristrutturato in Altbau, 114 m², 3,5 m di altezza",
    "profile": "pole",
+   "kind": "Negozio",
+   "title_original": null,
    "postal_code": "10439",
    "district": "Prenzlauer Berg",
    "address": "10439 Pankow - Prenzlauer Berg",
@@ -105,7 +106,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich sehr für das sanierte Altbau‑Ladenlokal nahe Arnimplatz. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -114,6 +115,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio commerciale di 170 m² a Prenzlauer Berg",
    "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": null,
    "postal_code": "10405",
    "district": "Prenzlauer Berg",
    "address": null,
@@ -163,6 +166,8 @@
    "source": "Kleinanzeigen",
    "title": "Altbau luminoso di 71 m² in Winskiez, ideale per studio di danza",
    "profile": "pole",
+   "kind": "Studio professionale",
+   "title_original": null,
    "postal_code": "10405",
    "district": "Prenzlauer Berg",
    "address": "Christburger Straße 48",
@@ -203,7 +208,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich sehr für die Altbau‑Räumlichkeiten in der Christburger Straße 48. Könnten wir einen Besichtigungstermin vereinbaren, um insbesondere die Deckenhöhe und die Tragfähigkeit für Pole‑Dance‑Ausrüstung zu prüfen?\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:56:09+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -212,6 +217,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio commerciale 84 m² a Berlin-Mitte, piano terra, 2.8 m altezza",
    "profile": "pole",
+   "kind": "Salone di bellezza",
+   "title_original": null,
    "postal_code": "10179",
    "district": "Mitte",
    "address": "Alte Jakobstraße",
@@ -252,7 +259,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für die 84 m² Einheit in der Alten Jakobstraße 10179. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:57:35+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -261,6 +268,8 @@
    "source": "Kleinanzeigen",
    "title": "Ampio locale al piano terra con vetrine a Winsstraße 42",
    "profile": "pole",
+   "kind": "Negozio",
+   "title_original": null,
    "postal_code": "10405",
    "district": "Prenzlauer Berg",
    "address": "Winsstraße 42",
@@ -301,7 +310,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich sehr für die Ladenfläche in der Winsstraße 42. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:03:55+00:00",
-   "last_seen": "2026-12-02T09:04:50+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -310,6 +319,8 @@
    "source": "Immonet",
    "title": "Ex Scuola di Musica, Kuglerstraße 9 - 112,7 m²",
    "profile": "pole",
+   "kind": "Sala prove / musica",
+   "title_original": null,
    "postal_code": "10439",
    "district": "Prenzlauer Berg",
    "address": "Kuglerstraße 9",
@@ -359,6 +370,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio commerciale 179 m² in Prenzlauer Berg",
    "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": null,
    "postal_code": "10439",
    "district": "Prenzlauer Berg",
    "address": "Schönfließer Straße, Berlin",
@@ -399,7 +412,7 @@
    "contact_message_de": "Guten Tag,\nich interessiere mich sehr für die Gewerbefläche im Arnimkiez (179 m²). Könnten wir einen Besichtigungstermin vereinbaren? Bitte teilen Sie mir mögliche Termine mit.\nVielen Dank und freundliche Grüße,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:57:13+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -408,6 +421,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazioso Altbau di 172 m² a Prenzlauer Berg",
    "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": null,
    "postal_code": "10437",
    "district": "Prenzlauer Berg",
    "address": "Greifenhagener Straße 52",
@@ -448,7 +463,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Altbau‑Gewerbefläche in der Greifenhagener Straße 52. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:57:56+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -457,6 +472,8 @@
    "source": "Kleinanzeigen",
    "title": "Ampia superficie commerciale di 125 m² in Prenzlauer Berg",
    "profile": "pole",
+   "kind": "Negozio",
+   "title_original": null,
    "postal_code": "10439",
    "district": "Prenzlauer Berg",
    "address": "Schivelbeiner Straße 48, 10439 Pankow - Prenzlauer Berg",
@@ -497,7 +514,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die 125 m² große Laden-/Praxisfläche in der Schönhauser Allee. Könnten wir einen Besichtigungstermin vereinbaren, um die Eignung für ein Pole‑Dance‑Studio zu prüfen?\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:05:21+00:00",
-   "last_seen": "2026-12-02T22:07:51+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -506,6 +523,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio commerciale luminoso al piano terra in Schönhauser Allee",
    "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": null,
    "postal_code": "10435",
    "district": "Prenzlauer Berg",
    "address": null,
@@ -546,7 +565,7 @@
    "contact_message_de": "Guten Tag,\nich interessiere mich sehr für die Gewerbefläche in der Schönhauser Allee. Könnten Sie mir bitte weitere Details zur Deckenhöhe, den Sanitäreinrichtungen und den Nutzungsmöglichkeiten für ein Pole-Dance-Studio zusenden? Gerne würde ich einen Besichtigungstermin vereinbaren.\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:08:14+00:00",
-   "last_seen": "2026-12-02T22:07:51+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -555,6 +574,8 @@
    "source": "Kleinanzeigen",
    "title": "Locale commerciale 98 m² al piano terra a Friedrichshain",
    "profile": "pole",
+   "kind": "Negozio",
+   "title_original": null,
    "postal_code": "10247",
    "district": "Friedrichshain",
    "address": "10247 Friedrichshain-Kreuzberg - Friedrichshain",
@@ -595,7 +616,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich sehr für die 98 m² Ladenfläche in Friedrichshain (PLZ 10247). Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-12-02T22:07:30+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -604,6 +625,8 @@
    "source": "Kleinanzeigen",
    "title": "Gewerbefläche im Denkmalschutz, Karl-Marx-Allee",
    "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": null,
    "postal_code": "10243",
    "district": "Friedrichshain",
    "address": "Karl-Marx-Allee",
@@ -653,6 +676,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio commerciale versatile 139 m² a Prenzlauer Berg",
    "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": null,
    "postal_code": "10405",
    "district": "Prenzlauer Berg",
    "address": null,
@@ -702,6 +727,8 @@
    "source": "Kleinanzeigen",
    "title": "Gewerbefläche Stralau 113 m² a 2.250 €/mese",
    "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": null,
    "postal_code": "10245",
    "district": "Friedrichshain",
    "address": null,
@@ -751,6 +778,8 @@
    "source": "von Poll",
    "title": "Locale commerciale 152 m² in Mitte (ex gastronomia)",
    "profile": "pole",
+   "kind": "Negozio",
+   "title_original": null,
    "postal_code": "10119",
    "district": "Mitte",
    "address": null,
@@ -800,6 +829,8 @@
    "source": "Kleinanzeigen",
    "title": "Locale commerciale 126 m² in Petersburger Str. 67, Friedrichshain",
    "profile": "pole",
+   "kind": "Laboratorio",
+   "title_original": null,
    "postal_code": "10249",
    "district": "Friedrichshain",
    "address": "Petersburger Str. 67",
@@ -840,7 +871,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\n\nich interessiere mich sehr für die Gewerbefläche in der Petersburger Str. 67 (126,38 m²). Könnten wir bitte einen Besichtigungstermin vereinbaren? Ich würde gern mehr über die Deckenhöhe, die Etage und mögliche Schallschutzmaßnahmen erfahren.\n\nVielen Dank und freundliche Grüße,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -849,6 +880,8 @@
    "source": "Kleinanzeigen",
    "title": "Ladengeschäft luminoso di 228 m² a Prenzlauer Berg",
    "profile": "pole",
+   "kind": "Negozio",
+   "title_original": null,
    "postal_code": "10407",
    "district": "Prenzlauer Berg",
    "address": null,
@@ -898,6 +931,8 @@
    "source": "Kleinanzeigen",
    "title": "Locale commerciale 107 m² a Prenzlauer Berg",
    "profile": "pole",
+   "kind": "Negozio",
+   "title_original": null,
    "postal_code": "10435",
    "district": "Prenzlauer Berg",
    "address": null,
@@ -947,6 +982,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio commerciale di 115 m² in zona Friedrichshain",
    "profile": "pole",
+   "kind": "Negozio",
+   "title_original": null,
    "postal_code": "10245",
    "district": "Friedrichshain",
    "address": null,
@@ -994,6 +1031,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio commerciale 132 m² a Mitte, affitto 1.320 €/mese",
    "profile": "pole",
+   "kind": "Negozio",
+   "title_original": null,
    "postal_code": "10117",
    "district": "Mitte",
    "address": null,
@@ -1034,7 +1073,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich sehr für die Ladenfläche in Mitte (132 m², 10117). Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:09:13+00:00",
-   "last_seen": "2026-12-02T09:04:50+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1043,6 +1082,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio danza e yoga 90 m² a Prenzlauer Berg",
    "profile": "pole",
+   "kind": "Studio di danza/yoga",
+   "title_original": null,
    "postal_code": "10247",
    "district": "Friedrichshain",
    "address": "Erich-Nehlhans-Str. 19",
@@ -1083,7 +1124,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für den Tanzraum in der Erich-Nehlhans-Str. 19. Könnten Sie mir bitte die Deckenhöhe mitteilen und ob eine langfristige Anmietung mit monatlicher Miete möglich ist? Außerdem würde ich gern wissen, ob Pole‑Fitness dort eingerichtet werden darf. Vielen Dank! [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1092,6 +1133,8 @@
    "source": "Kleinanzeigen",
    "title": "Locale commerciale 60 m² in zona richiesta",
    "profile": "pole",
+   "kind": "Negozio",
+   "title_original": null,
    "postal_code": "10437",
    "district": "Prenzlauer Berg",
    "address": null,
@@ -1139,6 +1182,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio commerciale al piano terra in Altbau, Prenzlauer Berg",
    "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": null,
    "postal_code": "10407",
    "district": "Prenzlauer Berg",
    "address": "Pasteurstraße",
@@ -1179,7 +1224,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Gewerbeeinheit in der Pasteurstraße, 10407. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1188,6 +1233,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio ufficio 90 m² a Prenzlauer Berg, 1.817 €/mese",
    "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": null,
    "postal_code": "10407",
    "district": "Prenzlauer Berg",
    "address": "Liselotte-Herrmann-Straße 6",
@@ -1228,7 +1275,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\n\nich interessiere mich für die Gewerbefläche in der Liselotte-Herrmann-Straße 6 und würde gerne einen Besichtigungstermin vereinbaren. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zu möglichen Umbaumaßnahmen für ein Pole‑Dance‑Studio mitteilen?\n\nVielen Dank und freundliche Grüße,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:07:31+00:00",
-   "last_seen": "2026-12-02T22:07:51+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1237,6 +1284,8 @@
    "source": "ImmoScout24",
    "title": "Loft con altezza fino a 6,9 m",
    "profile": "pole",
+   "kind": "Loft",
+   "title_original": null,
    "postal_code": "10243",
    "district": "Friedrichshain",
    "address": "Straße der Pariser Kommune 8",
@@ -1285,6 +1334,8 @@
    "source": "Kleinanzeigen",
    "title": "Locale commerciale 140 m² a Prenzlauer Berg (affitto 2.300 €/mese)",
    "profile": "pole",
+   "kind": "Salone di bellezza",
+   "title_original": null,
    "postal_code": "10435",
    "district": "Prenzlauer Berg",
    "address": "10435 Berlin - Mitte",
@@ -1325,7 +1376,7 @@
    "contact_message_de": "Guten Tag,\nich interessiere mich für das Gewerbeobjekt in Prenzlauer Berg (140 m², Warmmiete 2.296 €). Könnten Sie mir bitte weitere Details zur Deckenhöhe, zur Möglichkeit von Pole-Installationen und zu den vorhandenen Sanitären zusenden? Ich würde das Objekt gern besichtigen.\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:05:06+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1334,6 +1385,8 @@
    "source": "Kleinanzeigen",
    "title": "Loft ufficio arredato in Berlin-Mitte, 22 m²",
    "profile": "pole",
+   "kind": "Loft",
+   "title_original": null,
    "postal_code": "10179",
    "district": "Mitte",
    "address": "Wallstraße, 10179 Berlin - Mitte",
@@ -1374,7 +1427,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für das Loft‑Büro in Berlin‑Mitte (Objekt‑Nr. 227416). Könnten wir einen Besichtigungstermin vereinbaren, um zu prüfen, ob der Raum für ein Pole‑Dance‑Studio geeignet ist?\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1383,6 +1436,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio ufficio/praxis 74 m² in Berlin-Mitte",
    "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": null,
    "postal_code": "10115",
    "district": "Mitte",
    "address": "10115 Berlin - Mitte",
@@ -1423,7 +1478,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\n\nich interessiere mich für die 74 m² Büro-/Praxisfläche in Berlin-Mitte (PLZ 10115). Könnten Sie mir bitte weitere Details zur Deckenhöhe, Tragfähigkeit und Möglichkeiten einer Nutzungsänderung zum Sport/Freizeit‑Bereich zukommen lassen? Ich würde die Räumlichkeiten gern besichtigen.\n\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:04:59+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1432,6 +1487,8 @@
    "source": "Kleinanzeigen",
    "title": "Ufficio 268 m² al 5° piano, 10117 Mitte",
    "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": null,
    "postal_code": "10117",
    "district": "Mitte",
    "address": "10117 Berlin - Mitte",
@@ -1470,7 +1527,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Bürofläche in 10117 Berlin. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:06:47+00:00",
-   "last_seen": "2026-12-02T22:07:51+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1479,6 +1536,8 @@
    "source": "Kleinanzeigen",
    "title": "60 m² Gewerbe in Greifswalder Straße",
    "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": null,
    "postal_code": "10405",
    "district": "Prenzlauer Berg",
    "address": "Greifswalder Straße",
@@ -1527,6 +1586,8 @@
    "source": "wohnglueck",
    "title": "Loft al piano terra, Strelitzer Straße 2",
    "profile": "pole",
+   "kind": "Loft",
+   "title_original": null,
    "postal_code": "10115",
    "district": "Mitte",
    "address": "Strelitzer Straße 2",
@@ -1576,6 +1637,8 @@
    "source": "Kleinanzeigen",
    "title": "Ufficio/Studio 57 m² in Altbau a Rosa-Luxemburg-Platz",
    "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": null,
    "postal_code": "10178",
    "district": "Mitte",
    "address": "Rosa-Luxemburg-Straße 39, 10178 Berlin - Mitte",
@@ -1616,7 +1679,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Gewerbefläche am Rosa-Luxemburg-Platz für ein Pole‑Dance‑Studio. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1625,6 +1688,8 @@
    "source": "Kleinanzeigen",
    "title": "Design studio loft con bagno in Berlin Mitte",
    "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": null,
    "postal_code": "10115",
    "district": "Mitte",
    "address": "Novalisstraße, 10115 Berlin - Mitte",
@@ -1665,7 +1730,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für das Loft-Designstudio in Berlin Mitte und würde gern einen Besichtigungstermin vereinbaren. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zur möglichen Nutzung als Pole‑Dance‑Studio mitteilen? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1674,6 +1739,8 @@
    "source": "Kleinanzeigen",
    "title": "Luminoso atelier artistico a Prenzlauer Berg – 60 m²",
    "profile": "pole",
+   "kind": "Atelier",
+   "title_original": null,
    "postal_code": "10439",
    "district": "Prenzlauer Berg",
    "address": "Arnimplatz, 10439 Pankow - Prenzlauer Berg",
@@ -1714,7 +1781,7 @@
    "contact_message_de": "Sehr geehrte Frau Anna, ich interessiere mich für Ihr Atelier in Prenzlauer Berg und würde gerne mehr über die Möglichkeiten einer Nutzung für ein Pole‑Dance‑Studio erfahren. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:55:05+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1723,6 +1790,8 @@
    "source": "Kleinanzeigen",
    "title": "Studio 55 m² per yoga/corpo lavoro (subaffitto)",
    "profile": "pole",
+   "kind": "Studio professionale",
+   "title_original": null,
    "postal_code": "10247",
    "district": "Friedrichshain",
    "address": "Voigtstraße 13, 10247 Friedrichshain-Kreuzberg - Friedrichshain",
@@ -1762,7 +1831,7 @@
    "contact_message_de": "Hallo Mica und Max, ich interessiere mich für Ihr Studio und würde gern einen Besichtigungstermin vereinbaren, um die Raumhöhe und die Möglichkeiten für Pole‑Fitness zu prüfen. Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:55:47+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1771,6 +1840,8 @@
    "source": "Kleinanzeigen",
    "title": "Sala per Yoga e Pilates 40 m²",
    "profile": "pole",
+   "kind": "Studio di danza/yoga",
+   "title_original": null,
    "postal_code": "10115",
    "district": "Mitte",
    "address": "Bergstraße 27, 10115 Berlin - Mitte",
@@ -1811,7 +1882,7 @@
    "contact_message_de": "Hallo Bianca, ich interessiere mich für den Kursraum in der 10115. Könnten Sie mir bitte weitere Details zur Deckenhöhe, zum Stockwerk und zu den sanitären Einrichtungen mitteilen? Ich würde gern einen Besichtigungstermin vereinbaren. Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:56:30+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1820,6 +1891,8 @@
    "source": "Kleinanzeigen",
    "title": "Piccola superficie commerciale in Rigaer Passage",
    "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": null,
    "postal_code": "10247",
    "district": "Friedrichshain",
    "address": "Rigaer Str. 29D, 10247 Friedrichshain-Kreuzberg - Friedrichshain",
@@ -1860,7 +1933,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Gewerbefläche in der Rigaer Passage (10247). Könnten wir einen Besichtigungstermin vereinbaren, um die Eignung für ein Pole‑Dance‑Studio zu prüfen?\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:59:22+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1869,6 +1942,8 @@
    "source": "Kleinanzeigen",
    "title": "Ladenfläche 55 m² in Schröderstraße, Mitte",
    "profile": "pole",
+   "kind": "Negozio",
+   "title_original": null,
    "postal_code": "10115",
    "district": "Mitte",
    "address": "Schröderstraße",
@@ -1909,7 +1984,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Ladenfläche in der Schröderstraße 10115. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:59:43+00:00",
-   "last_seen": "2026-12-02T09:04:50+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1918,6 +1993,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio commerciale 107 m² in Mitte, affitto 5.885 €/mese",
    "profile": "pole",
+   "kind": "Negozio",
+   "title_original": null,
    "postal_code": "10117",
    "district": "Mitte",
    "address": null,
@@ -1956,7 +2033,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Ladenfläche in Mitte (10117) mit 107 m². Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:00:04+00:00",
-   "last_seen": "2026-12-02T09:04:50+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -1965,6 +2042,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio flessibile con alti soffitti a Friedrichshain",
    "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": null,
    "postal_code": "10243",
    "district": "Friedrichshain",
    "address": "10243 Friedrichshain-Kreuzberg - Friedrichshain",
@@ -2005,7 +2084,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für den Flexspace in Friedrichshain. Könnten Sie mir bitte weitere Details zu Deckenhöhe, Mietpreis und möglichen Nutzungsänderungen zukommen lassen? Ich würde gern einen Besichtigungstermin vereinbaren.\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:04:38+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2014,6 +2093,8 @@
    "source": "Kleinanzeigen",
    "title": "Ufficio luminoso in Friedrichshain, 62 m²",
    "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": null,
    "postal_code": "10249",
    "district": "Friedrichshain",
    "address": "Friedenstraße",
@@ -2054,7 +2135,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Praxisfläche in der Friedenstraße 10249. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:05:43+00:00",
-   "last_seen": "2026-12-02T22:07:51+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2063,6 +2144,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio ufficio/pratica 268 m² vicino alla stazione centrale",
    "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": null,
    "postal_code": "10117",
    "district": "Mitte",
    "address": "10117 Berlin - Mitte",
@@ -2102,7 +2185,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\n\nich interessiere mich für die von Ihnen angebotene Büro- & Praxisfläche (ca. 268 m²) im 2. Obergeschoss, 10117 Berlin. Könnten Sie mir bitte weitere Details zur Deckenhöhe, Tragfähigkeit für Pole und zur Möglichkeit einer Nutzungsänderung zum Sport/Freizeit geben? Ich würde die Fläche gern besichtigen.\n\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:06:26+00:00",
-   "last_seen": "2026-12-02T22:07:51+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2111,6 +2194,8 @@
    "source": "Kleinanzeigen",
    "title": "Ufficio rappresentativo a Prenzlauer Berg, 150 m²",
    "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": null,
    "postal_code": "10405",
    "district": "Prenzlauer Berg",
    "address": "Greifswalder Straße 33a",
@@ -2150,7 +2235,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für Ihr Büro in der Greifswalder Straße 33a. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:07:52+00:00",
-   "last_seen": "2026-12-02T22:07:51+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2159,6 +2244,8 @@
    "source": "Kleinanzeigen",
    "title": "Immobiliare per ristorazione e tempo libero, 302 m², affitto 3.600 €",
    "profile": "pole",
+   "kind": "Locale gastronomico",
+   "title_original": null,
    "postal_code": "10439",
    "district": "Prenzlauer Berg",
    "address": null,
@@ -2198,7 +2285,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Gewerbeimmobilie in der 10439. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:08:35+00:00",
-   "last_seen": "2026-12-02T22:07:51+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2207,6 +2294,8 @@
    "source": "Kleinanzeigen",
    "title": "Sushibar con 109 m² + terrazza 125 m², affitto 3450 €/mese",
    "profile": "pole",
+   "kind": "Locale gastronomico",
+   "title_original": null,
    "postal_code": "10178",
    "district": "Mitte",
    "address": "10178 Berlin - Mitte",
@@ -2256,6 +2345,8 @@
    "source": "Kleinanzeigen",
    "title": "Ufficio e spazi per studio vicino S-Bhf Friedrichstraße",
    "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": null,
    "postal_code": "10117",
    "district": "Mitte",
    "address": "Marienstraße",
@@ -2296,7 +2387,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für die Praxisfläche in der Marienstraße 10117. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zu möglichen Nutzungsänderungen für ein Pole‑Dance‑Studio mitteilen? Ich würde die Fläche gern besichtigen. Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-12-02T22:07:51+00:00",
-   "last_seen": "2026-12-02T22:07:51+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2305,6 +2396,8 @@
    "source": "Kleinanzeigen",
    "title": "Ampia Praxisfläche in Friedrichshain (ca. 420 m²)",
    "profile": "pole",
+   "kind": "Studio professionale",
+   "title_original": null,
    "postal_code": "10249",
    "district": "Friedrichshain",
    "address": "10249 Pankow - Prenzlauer Berg",
@@ -2345,7 +2438,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Praxisfläche in der Mühsamstraße/Ebertystraße, 10249 Berlin. Könnten Sie mir bitte weitere Details zusenden und einen Besichtigungstermin vereinbaren?\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:56:52+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2354,6 +2447,8 @@
    "source": "Kleinanzeigen",
    "title": "Studio/Studio per pratica 765 m² a 23,50 €/m²",
    "profile": "pole",
+   "kind": "Studio professionale",
+   "title_original": null,
    "postal_code": "10243",
    "district": "Friedrichshain",
    "address": "10243 Friedrichshain-Kreuzberg - Friedrichshain",
@@ -2392,7 +2487,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für Ihr Angebot und würde gern einen Besichtigungstermin vereinbaren. Mit freundlichen Grüßen, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T22:07:51+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2401,6 +2496,8 @@
    "source": "Kleinanzeigen",
    "title": "Lounge, Yoga e Uffici condivisi a Prenzlauer Berg",
    "profile": "pole",
+   "kind": "Studio di danza/yoga",
+   "title_original": null,
    "postal_code": "10405",
    "district": "Prenzlauer Berg",
    "address": null,
@@ -2440,7 +2537,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Lösung. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2449,6 +2546,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio commerciale con charme industriale in Strelitzer Straße",
    "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": null,
    "postal_code": "10115",
    "district": "Mitte",
    "address": "Strelitzer Straße",
@@ -2489,7 +2588,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Gewerbefläche in der Strelitzer Straße 10115. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:59:01+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2498,6 +2597,8 @@
    "source": "Kleinanzeigen",
    "title": "Spaziosa superficie commerciale in Winsviertel, 236 m²",
    "profile": "pole",
+   "kind": "Negozio",
+   "title_original": null,
    "postal_code": "10405",
    "district": "Prenzlauer Berg",
    "address": "Winsstraße 48, 10405 Pankow - Prenzlauer Berg",
@@ -2547,6 +2648,8 @@
    "source": "Kleinanzeigen",
    "title": "Ufficio e studio vicino alla stazione centrale",
    "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": null,
    "postal_code": "10117",
    "district": "Mitte",
    "address": "10117 Berlin - Mitte",
@@ -2585,7 +2688,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Büro‑ & Praxisfläche in 10117 Berlin. Könnten Sie mir bitte weitere Details zur Deckenhöhe, vorhandenen Sanitäranlagen und Möglichkeiten einer Nutzungsänderung zum Sport/Freizeit‑Bereich mitteilen? Ich würde die Fläche gern besichtigen.\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:06:04+00:00",
-   "last_seen": "2026-12-02T22:07:51+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2594,6 +2697,8 @@
    "source": "Kleinanzeigen",
    "title": "Studio/Atelier 58 m² al piano terra, Prenzlauer Berg",
    "profile": "pole",
+   "kind": "Studio",
+   "title_original": null,
    "postal_code": "10407",
    "district": "Prenzlauer Berg",
    "address": "10407 Pankow - Prenzlauer Berg",
@@ -2634,7 +2739,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für das Studio/Atelier in Prenzlauer Berg. Könnten Sie mir bitte die Deckenhöhe und die Tragfähigkeit für Pole‑Stangen mitteilen? Außerdem würde ich gern wissen, ob sportliche Nutzung und laute Musik erlaubt sind. Vielen Dank! [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-12-02T09:03:04+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2643,6 +2748,8 @@
    "source": "Kleinanzeigen",
    "title": "Studio musicale ristrutturato a Friedrichshain, 540€/mese",
    "profile": "pole",
+   "kind": "Sala prove / musica",
+   "title_original": null,
    "postal_code": "10243",
    "district": "Friedrichshain",
    "address": "Warschauer Straße 70, 10243 Friedrichshain-Kreuzberg - Friedrichshain",
@@ -2683,7 +2790,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für das Musikstudio in Friedrichshain. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-12-02T09:03:25+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2692,6 +2799,8 @@
    "source": "Kleinanzeigen",
    "title": "Loft ufficio storico a Hackescher Markt, 300 m²",
    "profile": "pole",
+   "kind": "Loft",
+   "title_original": null,
    "postal_code": "10178",
    "district": "Mitte",
    "address": "Rosenthaler Straße 36",
@@ -2732,7 +2841,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für mein Pole-Dance-Studio für die Miete dieses Lofts. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2741,6 +2850,8 @@
    "source": "Kleinanzeigen",
    "title": "Spaziosa area commerciale di 753 m² in centro",
    "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": null,
    "postal_code": "10178",
    "district": "Mitte",
    "address": "Gertraudenstraße, Berlin",
@@ -2781,7 +2892,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für die Gewerbefläche in der Gertraudenstraße und würde gerne einen Besichtigungstermin vereinbaren. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zur Möglichkeit einer Nutzungsänderung für ein Pole‑Dance‑Studio mitteilen? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:58:39+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2790,6 +2901,8 @@
    "source": "Kleinanzeigen",
    "title": "Uffici rappresentativi in zona Alexanderplatz",
    "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": null,
    "postal_code": "10178",
    "district": "Mitte",
    "address": "Karl-Liebknecht-Straße 32, 10178 Berlin - Mitte",
@@ -2829,7 +2942,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Bürofläche am Alexanderplatz und würde gern einen Besichtigungstermin vereinbaren. Mit freundlichen Grüßen, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:07:09+00:00",
-   "last_seen": "2026-12-02T22:07:51+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2838,6 +2951,8 @@
    "source": "Kleinanzeigen",
    "title": "Grande negozio al piano terra in zona Mitte, 310 m²",
    "profile": "pole",
+   "kind": "Negozio",
+   "title_original": null,
    "postal_code": "10117",
    "district": "Mitte",
    "address": "10117 Berlin - Mitte",
@@ -2878,7 +2993,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für das Ladenlokal in der Mitte (10117). Könnten Sie mir bitte weitere Details zur Nutzung als Pole‑Dance‑Studio, zu den Nebenkosten und zu einer möglichen Besichtigung mitteilen? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2887,6 +3002,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio per studio di danza in Immanuelkirchstraße (affitto orario)",
    "profile": "pole",
+   "kind": "Studio di danza/yoga",
+   "title_original": null,
    "postal_code": "10405",
    "district": "Prenzlauer Berg",
    "address": "Immanuelkirchstraße",
@@ -2922,7 +3039,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Anmietung des Tanzstudios in der Immanuelkirchstraße. Könnten Sie mir bitte mitteilen, ob das gesamte Objekt oder nur ein Teil davon vermietet wird, welche monatliche Miete zu erwarten ist und wie hoch die Deckenhöhe ist?\nVielen Dank und freundliche Grüße,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2931,6 +3048,8 @@
    "source": "Kleinanzeigen",
    "title": "Büro-Loft mit besonderem Flair",
    "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": null,
    "postal_code": "10179",
    "district": "Mitte",
    "address": "10179 Berlin - Mitte",
@@ -2968,7 +3087,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für das Loft in der Nähe der Köpenicker Straße. Könnten Sie mir bitte weitere Details zusenden und einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -2977,6 +3096,8 @@
    "source": "Kleinanzeigen",
    "title": "4er-Büroinsel im Loft Berlin-Mitte: 24/7 Zugang, Kaffee-Flatrate",
    "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": null,
    "postal_code": "10115",
    "district": "Mitte",
    "address": "Chausseestraße, 10115 Mitte - Wedding",
@@ -3016,6 +3137,8 @@
    "source": "Kleinanzeigen",
    "title": "Studio di danza in affitto a ore a Berlino",
    "profile": "pole",
+   "kind": "Studio di danza/yoga",
+   "title_original": null,
    "postal_code": "10247",
    "district": "Friedrichshain",
    "address": "Samariterstr. 34",
@@ -3043,7 +3166,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für Ihr Tanzstudio in der Samariterstr. 34. Könnten Sie mir bitte mitteilen, ob eine längerfristige Anmietung möglich ist und welche Konditionen gelten?\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -3052,6 +3175,8 @@
    "source": "Kleinanzeigen",
    "title": "Studio condiviso con spazio foto/video e area bagno",
    "profile": "pole",
+   "kind": "Studio",
+   "title_original": null,
    "postal_code": "10407",
    "district": "Prenzlauer Berg",
    "address": "Liselotte-Herrmann-Straße 37, 10407 Pankow - Prenzlauer Berg",
@@ -3096,6 +3221,8 @@
    "source": "Kleinanzeigen",
    "title": "Titel: Yoga-, Pilates- & Tanzräume zu vermieten | Kulturbrauerei",
    "profile": "pole",
+   "kind": "Studio di danza/yoga",
+   "title_original": null,
    "postal_code": "10435",
    "district": "Prenzlauer Berg",
    "address": "Schönhauser Allee 36, 10435 Pankow - Prenzlauer Berg",
@@ -3124,7 +3251,7 @@
    "contact_message_de": "[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:55:26+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -3133,6 +3260,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazio commerciale flessibile di 207 m² in centro",
    "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": null,
    "postal_code": "10178",
    "district": "Mitte",
    "address": "Gertraudenstraße 18-20, 10178 Berlin - Mitte",
@@ -3173,7 +3302,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für die flexible Gewerbefläche mit ca. 207 m² in der Fischerinsel. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:58:18+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -3182,6 +3311,8 @@
    "source": "Kleinanzeigen",
    "title": "Helles Studio für 2-3 Kreative im DAZ an der Spree, Berlin-Mitte",
    "profile": "pole",
+   "kind": "Studio",
+   "title_original": null,
    "postal_code": "10179",
    "district": "Mitte",
    "address": "Wilhelmine-Gemberg-Weg, 10179 Berlin - Mitte",
@@ -3207,7 +3338,7 @@
    "contact_message_de": "[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-12-02T09:03:46+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -3216,6 +3347,8 @@
    "source": "Kleinanzeigen",
    "title": "Studio di registrazione high‑end, ufficio chiuso a Berlino",
    "profile": "pole",
+   "kind": "Studio",
+   "title_original": null,
    "postal_code": "10119",
    "district": "Mitte",
    "address": "Brunnenstraße",
@@ -3255,7 +3388,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für das angebotene Büro in der Brunnenstraße und würde gern einen Besichtigungstermin vereinbaren. Mit freundlichen Grüßen, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-12-02T09:04:07+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -3264,6 +3397,8 @@
    "source": "Kleinanzeigen",
    "title": "Spazi di lavoro condivisi a Prenzlauer Berg – 24/7",
    "profile": "pole",
+   "kind": "Studio",
+   "title_original": null,
    "postal_code": "10439",
    "district": "Prenzlauer Berg",
    "address": "Kanzowstraße, 10439 Pankow - Prenzlauer Berg",
@@ -3298,7 +3433,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für das Angebot und würde gern einen Besichtigungstermin vereinbaren. Mit freundlichen Grüßen, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-12-02T09:04:28+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   },
   {
@@ -3307,6 +3442,8 @@
    "source": "Kleinanzeigen",
    "title": "Co‑Working Desk Island in Loft Berlin-Mitte",
    "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": null,
    "postal_code": "10115",
    "district": "Mitte",
    "address": "Chausseestraße, 10115 Mitte - Wedding",
@@ -3346,7 +3483,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für das angebotene Loft in Berlin-Mitte und würde gern einen Besichtigungstermin vereinbaren, um zu prüfen, ob es für unser Pole‑Dance‑Studio geeignet ist.\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-12-02T09:04:50+00:00",
-   "last_seen": "2026-12-02T22:07:30+00:00",
+   "last_seen": "2026-12-02T22:28:46+00:00",
    "active": true
   }
  ]
