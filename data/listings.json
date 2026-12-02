@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated_at": "2026-12-02T23:13:13+00:00",
+  "updated_at": "2026-12-02T23:23:47+00:00",
   "last_run": {
-   "at": "2026-12-02T23:13:13+00:00",
+   "at": "2026-12-02T23:23:47+00:00",
    "profiles": [
     {
      "profile": "pole",
@@ -25,8 +25,8 @@
     "www.kleinanzeigen.de 200": 46,
     "html.duckduckgo.com 202": 5,
     "www.immonet.de 200": 1,
-    "www.von-poll.com 404": 1,
     "www.immobilienscout24.de 401": 1,
+    "www.von-poll.com 404": 1,
     "wohnglueck.de 410": 1
    },
    "notes": []
@@ -176,7 +176,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -232,7 +232,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:57:13+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -288,7 +288,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:57:35+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -344,7 +344,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:03:55+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -400,7 +400,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T22:07:30+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -512,7 +512,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:09:13+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -568,7 +568,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -624,7 +624,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:09+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -680,7 +680,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:05:21+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -736,7 +736,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:08:14+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -903,7 +903,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:05:06+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -959,7 +959,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:57:56+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -1069,7 +1069,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -1078,18 +1078,18 @@
    "source": "Kleinanzeigen",
    "title": "Ufficio/Studio 57 m² in Altbau a Rosa-Luxemburg-Platz",
    "profile": "pole",
-   "kind": "Ufficio",
-   "title_original": null,
+   "kind": "Studio",
+   "title_original": "Ufficio/Studio 57 m² in Altbau a Rosa-Luxemburg-Platz",
    "postal_code": "10178",
    "district": "Mitte",
    "address": "Rosa-Luxemburg-Straße 39, 10178 Berlin - Mitte",
    "area_m2": 57.0,
-   "rent_eur": 1254,
+   "rent_eur": 1254.0,
    "rent_type": "kalt",
    "rent_cold_eur": 1254.0,
    "service_charges_eur": null,
    "rent_warm_eur": null,
-   "vat_extra": null,
+   "vat_extra": true,
    "price_per_m2": 22.0,
    "available_from": null,
    "floor": "2° piano (Hinterhaus)",
@@ -1102,40 +1102,40 @@
    "location_precise": false,
    "score": 30,
    "verdict": "no",
-   "summary": "Spazio di 57 m² in edificio storico, ma troppo piccolo e senza informazioni sull'altezza del soffitto, necessario per un studio di pole dance.",
+   "summary": "Spazio di 57 m², inferiore al minimo richiesto (70 m²) e senza informazioni sull'altezza del soffitto, quindi non adatto per uno studio di pole dance.",
    "pros": [
-    "Posizione centrale a Mitte",
-    "Edificio storico con possibilità di ristrutturazione",
-    "Disponibile subito dopo accordo",
-    "Proprietà senza provvigione"
+    "Posizione centrale in Mitte",
+    "Edificio storico (Altbau)",
+    "Possibilità di ristrutturazione completa",
+    "Accesso con ascensore"
    ],
    "cons": [
-    "Superficie inferiore al minimo richiesto (70 m²)",
-    "Altezza del soffitto non indicata (probabile insufficiente)",
-    "Accesso tramite cortile interno, non ideale per pubblico",
-    "Possibili limitazioni d'uso per attività sportiva"
+    "Superficie insufficiente (57 m² < 70 m²)",
+    "Altezza soffitto non specificata",
+    "Possibile rumore da attività circostanti",
+    "Accesso tramite cortile interno non ideale per pubblico"
    ],
    "questions_de": [
-    "Wie hoch ist die Deckenhöhe in den 57 m²?",
-    "Ist eine Nutzungsänderung zu Sport/Freizeit möglich?",
-    "Gibt es bereits sanitäre Einrichtungen (WC, Dusche) im Raum?",
-    "Wie ist die Schalldämmung gegenüber den oberen bzw. unteren Nachbarn?"
+    "Wie hoch ist die Deckenhöhe in Metern?",
+    "Wie hoch sind die Nebenkosten pro Monat?",
+    "Gibt es bereits sanitäre Einrichtungen wie WC oder Dusche?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness ohne großen Aufwand möglich?"
    ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für die Gewerbefläche am Rosa-Luxemburg-Platz für ein Pole‑Dance‑Studio. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Gewerbefläche am Rosa-Luxemburg-Platz und würde gerne einen Besichtigungstermin vereinbaren. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zu den Nebenkosten mitteilen?\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 1,
+   "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
    "id": "ka-3582688702",
    "url": "https://www.kleinanzeigen.de/s-anzeige/helles-kunstatelier-im-prenzlauer-berg-60-m-fuer-620-/3582688702-277-3490",
    "source": "Kleinanzeigen",
-   "title": "Luminoso atelier artistico a Prenzlauer Berg – 60 m²",
+   "title": "Atelier luminoso a Prenzlauer Berg – 60 m²",
    "profile": "pole",
    "kind": "Atelier",
-   "title_original": null,
+   "title_original": "Luminoso atelier artistico a Prenzlauer Berg – 60 m²",
    "postal_code": "10439",
    "district": "Prenzlauer Berg",
    "address": "Arnimplatz, 10439 Pankow - Prenzlauer Berg",
@@ -1144,8 +1144,8 @@
    "rent_type": "kalt",
    "rent_cold_eur": 620.0,
    "service_charges_eur": 0.0,
-   "rent_warm_eur": null,
-   "vat_extra": null,
+   "rent_warm_eur": 620.0,
+   "vat_extra": false,
    "price_per_m2": 10.3,
    "available_from": "Januar 2027",
    "floor": "3° piano",
@@ -1158,30 +1158,30 @@
    "location_precise": false,
    "score": 30,
    "verdict": "no",
-   "summary": "Spazio luminoso di 60 m² al terzo piano, ideale per attività artistiche silenziose, ma troppo piccolo e al piano superiore per uno studio di pole dance con esigenze di altezza e isolamento acustico.",
+   "summary": "Spazio luminoso di 60 m² con altezza 4 m, ma troppo piccolo per le esigenze di un studio di pole dance (minimo 70 m²) e situato al terzo piano, non ideale per rumori e attività sportive.",
    "pros": [
-    "Altezza soffitto 4 m",
-    "Affitto molto basso",
-    "Buona illuminazione naturale",
-    "Cucina attrezzata"
+    "Altezza soffitto eccellente (4 m)",
+    "Prezzo molto basso",
+    "Cucina attrezzata",
+    "Edificio con comunità artistica"
    ],
    "cons": [
-    "Superficie 60 m² < minimo richiesto",
-    "Al piano 3, rumore verso/da appartamenti",
-    "Nessun bagno o spogliatoio indicato",
-    "Uso consentito solo per lavoro tranquillo"
+    "Superficie insufficiente (60 m² < 70 m² richiesti)",
+    "Al piano 3, difficile isolamento acustico per musica e salti",
+    "Uso previsto per attività silenziose, non sportiva",
+    "Possibile necessità di cambio destinazione d'uso"
    ],
    "questions_de": [
-    "Gibt es ein separates WC oder eine Dusche im Raum?",
-    "Ist der Raum schalldicht oder gibt es Möglichkeiten zur Schalldämmung?",
-    "Darf der Raum für sportliche Aktivitäten wie Pole Dance genutzt werden?",
-    "Wie hoch ist die Deckenlast und ist eine Befestigung von Pole-Equipment möglich?"
+    "Ist die Nutzung als Sport- bzw. Pole‑Dance‑Studio genehmigt oder kann eine Nutzungsänderung erfolgen?",
+    "Gibt es eine Möglichkeit, das Objekt barrierefrei zu erreichen (z. B. Aufzug) für Kunden mit Behinderungen?",
+    "Sind die Nebenkosten tatsächlich 0 €, oder fallen zusätzliche Kosten (Strom, Heizung) an?",
+    "Wie ist die Schalldämmung zu den darüber bzw. darunter liegenden Einheiten?"
    ],
-   "contact_message_de": "Sehr geehrte Frau Anna, ich interessiere mich für Ihr Atelier in Prenzlauer Berg und würde gerne mehr über die Möglichkeiten einer Nutzung für ein Pole‑Dance‑Studio erfahren. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
+   "contact_message_de": "Sehr geehrte*r Vermieter*in, ich interessiere mich für Ihr Atelier in Prenzlauer Berg und würde gerne mehr über die Möglichkeit einer Nutzung als Pole‑Dance‑Studio erfahren. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 1,
+   "analysis_version": 2,
    "first_seen": "2026-11-30T21:55:05+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -1190,21 +1190,21 @@
    "source": "Kleinanzeigen",
    "title": "Studio 55 m² per yoga/corpo lavoro (subaffitto)",
    "profile": "pole",
-   "kind": "Studio professionale",
-   "title_original": null,
+   "kind": "Studio",
+   "title_original": "Studio 55 m² per yoga/corpo lavoro (subaffitto)",
    "postal_code": "10247",
    "district": "Friedrichshain",
    "address": "Voigtstraße 13, 10247 Friedrichshain-Kreuzberg - Friedrichshain",
    "area_m2": 55.0,
    "rent_eur": 120.0,
-   "rent_type": "kalt",
+   "rent_type": null,
    "rent_cold_eur": 120.0,
    "service_charges_eur": null,
    "rent_warm_eur": null,
    "vat_extra": null,
    "price_per_m2": 2.2,
    "available_from": null,
-   "floor": "piano terra",
+   "floor": null,
    "ceiling_height_m": null,
    "commission": null,
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/47/4748780f-2d66-484e-9544-1781f0a3e318?rule=$_59.AUTO",
@@ -1214,29 +1214,29 @@
    "location_precise": false,
    "score": 30,
    "verdict": "no",
-   "summary": "Lo spazio è troppo piccolo (55 m²) e non sono indicati soffitto né strutture per pali, quindi non adatto a uno studio di pole dance.",
+   "summary": "Lo spazio è troppo piccolo (55 m²) e non fornisce informazioni su altezza soffitto, servizi o condizioni di affitto mensile, quindi non adatto al progetto di studio di pole dance.",
    "pros": [
-    "Prezzo molto basso",
-    "Posizione centrale nel Samariterkiez",
+    "Prezzo giornaliero molto basso",
+    "Posizione nel cuore di Friedrichshain",
     "Disponibile subito nei weekend"
    ],
    "cons": [
-    "Superficie insufficiente (minimo 70 m²)",
-    "Altezza soffitto non specificata (probabile insufficiente)",
-    "Solo disponibilità venerdì‑domenica, non full‑time",
-    "Uso limitato a yoga/terapia, non indicato per sport/fitness"
+    "Superficie insufficiente (<70 m²)",
+    "Altezza soffitto non indicata (probabile insufficiente)",
+    "Nessuna informazione su WC, doccia o spogliatoio",
+    "Affitto mensile non specificato, solo tariffe giornaliere"
    ],
    "questions_de": [
     "Wie hoch ist die Deckenhöhe im Raum?",
-    "Ist der Boden für Pole‑Fitness geeignet (z. B. Holz/Parquet)?",
-    "Gibt es die Möglichkeit, den Raum ganzjährig und ganztags zu mieten?",
-    "Ist eine Nutzungsänderung zu Sport/Freizeit genehmigt oder möglich?"
+    "Gibt es eine feste monatliche Kaltmiete oder nur Tagespreise?",
+    "Sind Sanitäranlagen (WC, Dusche) vorhanden?",
+    "Ist eine Umnutzung zu Sport/Freizeit (z.B. Pole Dance) genehmigt?"
    ],
-   "contact_message_de": "Hallo Mica und Max, ich interessiere mich für Ihr Studio und würde gern einen Besichtigungstermin vereinbaren, um die Raumhöhe und die Möglichkeiten für Pole‑Fitness zu prüfen. Viele Grüße, [Name]",
+   "contact_message_de": "Guten Tag, ich interessiere mich für Ihr Studio für ein Pole-Dance-Training. Könnten Sie mir bitte die Deckenhöhe, die monatliche Kaltmiete und die vorhandenen Sanitäreinrichtungen mitteilen? Vielen Dank! Mit freundlichen Grüßen, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 1,
+   "analysis_version": 2,
    "first_seen": "2026-11-30T21:55:47+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -1246,13 +1246,13 @@
    "title": "Sala per Yoga e Pilates 40 m²",
    "profile": "pole",
    "kind": "Studio di danza/yoga",
-   "title_original": null,
+   "title_original": "Sala per Yoga e Pilates 40 m²",
    "postal_code": "10115",
    "district": "Mitte",
    "address": "Bergstraße 27, 10115 Berlin - Mitte",
    "area_m2": 40.0,
    "rent_eur": 1600,
-   "rent_type": "kalt",
+   "rent_type": null,
    "rent_cold_eur": 1600,
    "service_charges_eur": null,
    "rent_warm_eur": null,
@@ -1269,30 +1269,86 @@
    "location_precise": false,
    "score": 30,
    "verdict": "no",
-   "summary": "Spazio di 40 m² in affitto a 10115, troppo piccolo per le esigenze di un studio di pole dance (minimo 70 m²) e mancano dati cruciali come altezza soffitto e piano.",
+   "summary": "Spazio di 40 m² a Mitte, troppo piccolo per le esigenze di un studio di pole dance e senza informazioni su altezza soffitto o condizioni strutturali.",
    "pros": [
-    "Prezzo di affitto contenuto",
-    "Posizione centrale a Mitte",
-    "Disponibile subito",
+    "Prezzo contenuto",
+    "Posizione centrale (10115)",
+    "Arredato con attrezzature per yoga/pilates",
     "Cucina in comune"
    ],
    "cons": [
-    "Superficie insufficiente (40 m²)",
+    "Superficie insufficiente (<70 m²)",
     "Altezza soffitto non indicata (probabile <2,80 m)",
-    "Possibile presenza di piani superiori con rumore",
-    "Mancano info su WC/servizi"
+    "Possibili limitazioni per installare pali",
+    "Nessuna informazione su piano o isolamento acustico"
    ],
    "questions_de": [
     "Wie hoch ist die Deckenhöhe im Raum?",
-    "Auf welchem Stockwerk befindet sich der Raum?",
-    "Gibt es ein separates WC oder eine Dusche?",
-    "Ist eine Nutzungsänderung zu Sport/Fitness möglich?"
+    "In welchem Stockwerk befindet sich der Raum und gibt es eine Schalldämmung?",
+    "Ist die Miete als Kaltmiete angegeben und fallen Nebenkosten an?",
+    "Ist eine Genehmigung für die Nutzung als Pole‑Dance‑Studio (Sport/Freizeit) möglich?"
    ],
-   "contact_message_de": "Hallo Bianca, ich interessiere mich für den Kursraum in der 10115. Könnten Sie mir bitte weitere Details zur Deckenhöhe, zum Stockwerk und zu den sanitären Einrichtungen mitteilen? Ich würde gern einen Besichtigungstermin vereinbaren. Vielen Dank und freundliche Grüße, [Name]",
+   "contact_message_de": "Guten Tag Frau Röpke,\nich interessiere mich für den Kursraum in der 10115. Könnten Sie mir bitte die Deckenhöhe, das Stockwerk und mögliche Nebenkosten mitteilen? Außerdem würde ich gern wissen, ob eine Nutzung als Pole‑Dance‑Studio zulässig ist.\nVielen Dank und freundliche Grüße,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 1,
+   "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:30+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3420207993",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/nur-noch-eine-praxisflaeche-verfuegbar-teilbar-ab-ca-180m2/3420207993-277-9662",
+   "source": "Kleinanzeigen",
+   "title": "Ampia Praxisfläche in Friedrichshain (420 m²)",
+   "profile": "pole",
+   "kind": "Studio professionale",
+   "title_original": "Ampia Praxisfläche in Friedrichshain (ca. 420 m²)",
+   "postal_code": "10249",
+   "district": "Friedrichshain",
+   "address": "10249 Pankow - Prenzlauer Berg",
+   "area_m2": 420.0,
+   "rent_eur": 15750,
+   "rent_type": null,
+   "rent_cold_eur": 15750,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 37.5,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": true,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/79/79a7e201-a591-42e5-abc2-f4d6a70554c7?rule=$_59.AUTO",
+   "description": "Nur noch eine Praxisfläche verfügbar! Teilbar ab ca. 180m2 | Nach dem Entwurf von Brenner Krohm und Partner Architekten entsteht im belebten Berliner Stadtbezirk Friedrichshain auf dem Eckgrundstück Mühsamstraße/ Ebertystraße ein Wohn- und Geschäftshaus mit prägnant ausgearbeiteter Ecke. Verteilt auf 8 Etag... |  Nach dem Entwurf von Brenner Krohm und Partner Architekten entsteht im belebten Berliner... 420 m² · 37,50 €/m² VB IMMOADDICT Immobilienservice GmbH 5.0 ( 26 ) | VB | Beschreibung Nach dem Entwurf von Brenner Krohm und Partner Architekten entsteht im belebten Berliner Stadtbezirk Friedrichshain auf dem Eckgrundstück Mühsamstraße/ Ebertystraße ein Wohn- und Geschäftshaus mit prägnant ausgearbeiteter Ecke. Verteilt auf 8 Etagen entstehen insgesamt ca. 3000 m² Wohn-/Nutzfläche. Das Objekt umfasst 45 Wohnungen und 3 Gewerbeeinheiten, welche im Erdgeschoss und im Obergeschoss verortet sind. Das Eckhaus beeindruckt nicht nur durch seine ausdrucksstarke Ecklösung, sondern vor allem durch die pointierte Fassadengestaltung. So grenzt sich der gewerblich genutzte Teil klar gegenüber den darüber liegenden Wohnbereichen ab. Detaillierte horizontale und vertikale Gestaltungselemente verleihen dem Gebäude sein charakteristisches Erscheinungsbild. Für das Objekt wird eine DGNB-Zertifizierung in Gold angestrebt. # Ausstattung 45 WE 3 Gewerbeeinheiten 4.234m² BGF # Weitere Angaben - Objektzustand: Erstbezug - Qualität der Ausstattung: Gehoben - Bürofläche: ca. 805 m² # Sonstiges HAFTUNG Wir weisen darauf hin, dass die von uns weitergegebenen Objektinformationen, Unterlagen, Grundrisse, Vermarktungspläne oder Ähnliches vom Eigentümer, bzw. Vermieter zur Verfügung gestellt wurden. Eine Haftung für die Richtigkeit oder Vollständigkeit der Angaben übernehmen wir daher nicht. Es obliegt daher unseren Kunden, die darin enthaltenen Objektinformationen und Angaben auf ihre Richtigkeit hin zu überprüfen. Alle Immobilienangebote sind freibleibend und vorbehaltlich Irrtümer, Zwischenverkauf- und Vermietung oder sonstige Zwischenverwertung. GELDWÄSCHEGESETZ Als Immobilienmaklerunternehmen sind wir nach § 1, 2 Abs. 1 Nr. 10, 4 Abs. 3 Geldwäschegesetz (GwG) dazu verpflichtet, vor Begründung einer Geschäftsbeziehung die Identität des Vertragspartners festzustellen und zu überprüfen. Hierzu ist es erforderlich, dass wir die relevanten Daten Ihres Ausweisdokumentes (Pass oder Personalausweis) festhalten. Das Geldwäschegesetz (GwG) sieht vor, dass der Makler die Kopien, bzw. Unterl",
+   "lat": 52.522511718749996,
+   "lng": 13.44544140625,
+   "location_precise": false,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Spazio molto grande (420 m²) e affitto ben oltre il budget (15.750 €/mese); mancano dati cruciali come altezza soffitto e possibilità di uso sportivo.",
+   "pros": [
+    "Posizione in Friedrichshain",
+    "Edificio nuovo di costruzione",
+    "Possibilità di suddividere a partire da 180 m²",
+    "Buona visibilità d'angolo"
+   ],
+   "cons": [
+    "Superficie troppo ampia per le esigenze (min 70‑250 m²)",
+    "Affitto molto superiore al budget (max 3.500 €/mese)",
+    "Altezza soffitto non indicata (critica per pole)",
+    "Uso previsto non specificato per sport/fitness"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe in den Praxisräumen?",
+    "Ist die Fläche bereits für sportliche Nutzung (z.B. Sport/Freizeit) zugelassen oder kann eine Nutzungsänderung erfolgen?",
+    "Wie setzt sich die Kaltmiete zusammen und fallen Nebenkosten separat an?",
+    "Ist eine Teilung der Fläche auf ca. 120 m² möglich und zu welchen Konditionen?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für die Praxisfläche in Friedrichshain (420 m²). Könnten Sie mir bitte Details zur Deckenhöhe, den Nebenkosten und einer möglichen Teilung auf ca. 120 m² mitteilen? Ich würde die Räumlichkeiten gern besichtigen. Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-11-30T21:56:52+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -1302,15 +1358,15 @@
    "title": "Piccola superficie commerciale in Rigaer Passage",
    "profile": "pole",
    "kind": "Superficie commerciale",
-   "title_original": null,
+   "title_original": "Piccola superficie commerciale in Rigaer Passage",
    "postal_code": "10247",
    "district": "Friedrichshain",
    "address": "Rigaer Str. 29D, 10247 Friedrichshain-Kreuzberg - Friedrichshain",
    "area_m2": 53.06,
    "rent_eur": 690.0,
    "rent_type": "kalt",
-   "rent_cold_eur": null,
-   "service_charges_eur": null,
+   "rent_cold_eur": 690.0,
+   "service_charges_eur": 113.0,
    "rent_warm_eur": 913.78,
    "vat_extra": null,
    "price_per_m2": 13.0,
@@ -1325,30 +1381,30 @@
    "location_precise": false,
    "score": 30,
    "verdict": "no",
-   "summary": "Spazio di 53 m², troppo piccolo per lo studio di pole dance e manca l'indicazione dell'altezza del soffitto, requisito fondamentale.",
+   "summary": "Spazio di 53 m², troppo piccolo per lo studio di pole dance e con altezza del soffitto non specificata. L'affitto è ben al di sotto del budget, ma non soddisfa i requisiti minimi.",
    "pros": [
-    "Prezzo di affitto molto basso",
-    "Posizione in zona Friedrichshain con buona connessione U-Bahn",
+    "Affitto molto basso",
+    "Posizione con buona connessione ai trasporti pubblici",
     "Edificio recente (1996) con buona isolamento termico",
-    "Accesso per disabili e ascensore"
+    "Accesso al parcheggio sotterraneo"
    ],
    "cons": [
-    "Superficie insufficiente (min 70 m²)",
-    "Altezza soffitto non specificata (necessaria ≥2,80 m)",
-    "Destinazione d'uso indicata per ufficio/atelier, non per sport/fitness",
-    "Possibile presenza di abitazioni sopra o sotto, rischio rumore"
+    "Superficie insufficiente (<70 m²)",
+    "Altezza del soffitto non indicata (probabile insufficiente)",
+    "Destinazione d'uso limitata a ufficio/atelier creativo",
+    "Nessuna informazione su servizi sportivi (doccia, spogliatoio)"
    ],
    "questions_de": [
-    "Wie hoch ist die Deckenhöhe in diesem Raum?",
-    "Ist eine Nutzungsänderung zu Sport/Fitness möglich?",
-    "Gibt es bereits vorhandene oder mögliche Befestigungen für Pole-Equipment?",
-    "Wie ist die Schalldämmung gegenüber angrenzenden Wohnungen?"
+    "Wie hoch ist die Deckenhöhe in Metern?",
+    "Ist eine Umnutzung zu Sport/Freizeit (z.B. Pole Dance) möglich?",
+    "Gibt es eine Möglichkeit, eigene Pole-Stangen zu installieren?",
+    "Stehen Umkleide- und Duschmöglichkeiten zur Verfügung?"
    ],
-   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Gewerbefläche in der Rigaer Passage (10247). Könnten wir einen Besichtigungstermin vereinbaren, um die Eignung für ein Pole‑Dance‑Studio zu prüfen?\nMit freundlichen Grüßen,\n[Name]",
+   "contact_message_de": "Guten Tag, ich interessiere mich für die Gewerbefläche in der Rigaer Passage. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 1,
+   "analysis_version": 2,
    "first_seen": "2026-11-30T21:59:22+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -1358,7 +1414,7 @@
    "title": "Ladenfläche 55 m² in Schröderstraße, Mitte",
    "profile": "pole",
    "kind": "Negozio",
-   "title_original": null,
+   "title_original": "Ladenfläche 55 m² in Schröderstraße, Mitte",
    "postal_code": "10115",
    "district": "Mitte",
    "address": "Schröderstraße",
@@ -1381,46 +1437,46 @@
    "location_precise": false,
    "score": 30,
    "verdict": "no",
-   "summary": "Spazio commerciale di 55 m² al piano terra, ma troppo piccolo e senza informazioni sull'altezza del soffitto, indispensabili per uno studio di pole dance.",
+   "summary": "Spazio di 55 m², al di sotto della superficie minima richiesta (70 m²) e senza indicazioni sull'altezza del soffitto, quindi non adatto per uno studio di pole dance.",
    "pros": [
     "Prezzo di affitto inferiore al budget",
     "Posizione centrale in Mitte",
-    "Provvigione assente",
-    "Buona accessibilità con trasporti"
+    "Disponibile subito (aprile 2027)",
+    "Locale al piano terra con ingresso indipendente"
    ],
    "cons": [
-    "Superficie insufficiente (<70 m²)",
-    "Altezza soffitto non indicata (probabile <2,80 m)",
-    "Non specificato se è possibile cambiare destinazione d'uso a sport/fitness",
-    "Assenza di spogliatoi/doccia"
+    "Superficie insufficiente (55 m² < 70 m²)",
+    "Altezza del soffitto non specificata (probabile < 2,80 m)",
+    "Solo uso commerciale generico, non specifico per sport/fitness",
+    "Servizi limitati (solo WC, nessuna doccia)"
    ],
    "questions_de": [
-    "Wie hoch ist die Deckenhöhe in der Einheit?",
-    "Ist eine Nutzungsänderung zu Sport/Fitness möglich?",
-    "Gibt es Umkleide- bzw. Duschmöglichkeiten?",
-    "Wie ist die Schalldämmung gegenüber den oberen bzw. unteren Nachbarn?"
+    "Wie hoch ist die Deckenhöhe in diesem Objekt?",
+    "Gibt es die Möglichkeit, die Deckenstruktur für Pole-Installationen zu verstärken?",
+    "Sind Umbaumaßnahmen für ein Sport- bzw. Fitnessstudio genehmigungsfähig?",
+    "Gibt es eine separate Umkleide- bzw. Duschgelegenheit?"
    ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für die Ladenfläche in der Schröderstraße 10115. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
+   "contact_message_de": "Guten Tag, ich interessiere mich für die Ladenfläche in der Schröderstraße. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 1,
+   "analysis_version": 2,
    "first_seen": "2026-11-30T21:59:43+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
    "id": "ka-3583179297",
    "url": "https://www.kleinanzeigen.de/s-anzeige/kontorhaus-ladenflaeche-in-mitte-provisionsfrei/3583179297-277-3520",
    "source": "Kleinanzeigen",
-   "title": "Spazio commerciale 107 m² in Mitte, affitto 5.885 €/mese",
+   "title": "Spazio commerciale 107 m² in Mitte",
    "profile": "pole",
    "kind": "Negozio",
-   "title_original": null,
+   "title_original": "Spazio commerciale 107 m² in Mitte, affitto 5.885 €/mese",
    "postal_code": "10117",
    "district": "Mitte",
    "address": null,
    "area_m2": 107.0,
    "rent_eur": 5885,
-   "rent_type": "kalt",
+   "rent_type": null,
    "rent_cold_eur": 5885,
    "service_charges_eur": null,
    "rent_warm_eur": null,
@@ -1437,84 +1493,30 @@
    "location_precise": false,
    "score": 30,
    "verdict": "no",
-   "summary": "Locale di 107 m² in Mitte, ma l'affitto supera di molto il budget e mancano informazioni cruciali come l'altezza del soffitto.",
+   "summary": "Locale commerciale di 107 m² in Mitte, ma l'affitto supera di molto il budget e mancano informazioni chiave come altezza del soffitto e piano.",
    "pros": [
-    "Posizione centrale a Mitte",
-    "Superficie adeguata"
+    "Buona superficie (107 m²)",
+    "Posizione centrale (Mitte)",
+    "Disponibile a partire dal Q2 2026",
+    "Provisionsfrei (senza provvigione)"
    ],
    "cons": [
-    "Affitto 5.885 €/mese supera il budget di 3.800 €/mese",
+    "Affitto 5.885 €/mese, ben oltre il massimo di 3.500 €/mese",
     "Altezza soffitto non indicata (critica per pole dance)",
-    "Possibile destinazione commerciale non specificata per sport",
-    "Possibili rumori da attività vicine"
+    "Piano e tipologia di spazio non specificati (potrebbe essere al piano superiore)",
+    "Nessuna informazione su servizi igienici, doccia o cambio destinazione d'uso"
    ],
    "questions_de": [
-    "Wie hoch ist die Deckenhöhe im Verkaufsraum?",
-    "Ist die Nutzung als Sport/Fitnessstudio (z.B. Pole Dance) zulässig oder kann eine Nutzungsänderung erfolgen?",
-    "Gibt es vorhandene Sanitäranlagen, Umkleideräume oder Duschen?",
-    "Wie hoch ist die Kaltmiete inkl. Nebenkosten und gibt es zusätzliche Kosten?"
+    "Wie hoch ist die Deckenhöhe im Raum?",
+    "In welchem Stockwerk befindet sich die Fläche?",
+    "Ist eine Umnutzung zu Sport/Freizeit (z.B. Pole Dance) genehmigt?",
+    "Entfallen Nebenkosten oder gibt es zusätzliche Kosten pro m²?"
    ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für die Ladenfläche in Mitte (10117) mit 107 m². Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
+   "contact_message_de": "Guten Tag, ich interessiere mich für die Ladenfläche in Mitte (107 m²). Könnten Sie mir bitte weitere Details zur Deckenhöhe, zum Stockwerk und zu möglichen Nutzungsmöglichkeiten für ein Pole‑Dance‑Studio mitteilen? Vielen Dank! [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 1,
+   "analysis_version": 2,
    "first_seen": "2026-11-30T22:00:04+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
-   "active": true
-  },
-  {
-   "id": "ka-3580326469",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/hohe-decken-auf-vier-etagen-friedrichshain-flexible-groessen-provisionsfrei/3580326469-277-3354",
-   "source": "Kleinanzeigen",
-   "title": "Spazio flessibile con alti soffitti a Friedrichshain",
-   "profile": "pole",
-   "kind": "Superficie commerciale",
-   "title_original": null,
-   "postal_code": "10243",
-   "district": "Friedrichshain",
-   "address": "10243 Friedrichshain-Kreuzberg - Friedrichshain",
-   "area_m2": 1900,
-   "rent_eur": null,
-   "rent_type": null,
-   "rent_cold_eur": null,
-   "service_charges_eur": null,
-   "rent_warm_eur": null,
-   "vat_extra": null,
-   "price_per_m2": null,
-   "available_from": "sofort",
-   "floor": null,
-   "ceiling_height_m": null,
-   "commission": false,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/68/68848a1a-e0eb-407f-bf04-5fa3613616d3?rule=$_59.AUTO",
-   "description": "Hohe Decken auf vier Etagen | Friedrichshain | flexible Größen | PROVISIONSFREI | Dieser Flexspace erstreckt sich über vier Etagen auf über 1.900 m² und ermöglicht produktives Arbeiten mit zeitgemäßer Ausstattung. Im Gebäude sind die konstruktiven Elemente betont: Schöne, hohe Fenster gewährleisten gute Lichtverteilung in den B... |  Dieser Flexspace erstreckt sich über vier Etagen auf über 1.900 m² und ermöglicht produktives... 1.900 m² VB My Office - Mein Büro | VB | Beschreibung Dieser Flexspace erstreckt sich über vier Etagen auf über 1.900 m² und ermöglicht produktives Arbeiten mit zeitgemäßer Ausstattung. Im Gebäude sind die konstruktiven Elemente betont: Schöne, hohe Fenster gewährleisten gute Lichtverteilung in den Büros. Die großzügigen Räume mit hohen Decken erschließen sich über seitlich gelegene Treppentürme und Aufzüge. # Ausstattung - Hochwertige Möblierung (Lampen, Tische, Stühle, Büroschränke) - Hochwertiges Interior Design - Lounges - Meetingräume (TV/ Whiteboard) - hochwertige Küchen mit vollständiger Ausstattung - Rezeption # Weitere Angaben - Verfügbar ab: sofort - Bodenbelag: Fertigparkett, Parkett, Kunststoff, Doppelboden - Hinweis zur Kaution: 3 Bruttomonatsmieten - Bürofläche: ca. 1900 m² # Lagebeschreibung Das Objekt befindet sich in Friedrichshain unweit der Spree und in unmittelbarer Nähe zur Mercedes-Benz Arena und der neuen East Side Mall. Der Standort bietet ein umfangreiches gastronomisches Angebot mit zahlreichen Restaurants, Bars und Cafés. Der U- und S-Bahnhof Warschauer Straße und weitere zentrale Knotenpunkte sowie der Flughafen Schönefeld sind in Kürze erreichbar. Ebenso ist die Verbindung mit der Straßenbahn in Richtung Prenzlauer Berg sowie zu zahlreichen Buslinien nicht weit entfernt.Entfernungen: Einkaufsmoeglichkeiten 0,6 km Flughafen 11,9 km Fernbahnhof 1 km Autobahn 5,2 km U/S Bahn 0,6 km Bus 0,2 km Gaststaetten 0,5 km Zentrum 4,2 km Anbieter-Objekt-ID: B-SC-1006 (function(){const displayAdBackwardsCompatible = false; const opts = {}; opts.markdownSourceElementId = \"viewad-description-text\"; opts.postProcessParagraphs = displayAdBackwardsCompatible; window.adMarkdownViewer?.render(opts); })();",
-   "lat": 52.513546874999996,
-   "lng": 13.43987890625,
-   "location_precise": false,
-   "score": 30,
-   "verdict": "no",
-   "summary": "Spazio di circa 1900 m² destinato a uffici, senza informazioni su affitto né altezza soffitto; troppo grande e non adatto a uno studio di pole dance.",
-   "pros": [
-    "Posizione centrale a Friedrichshain",
-    "Alti soffitti potenziali",
-    "Buona connessione trasporti pubblici",
-    "Disponibile subito"
-   ],
-   "cons": [
-    "Superficie molto superiore al necessario",
-    "Nessun dato su affitto (budget superato)",
-    "Altezza soffitto non specificata",
-    "Uso previsto per ufficio, non per sport/fitness"
-   ],
-   "questions_de": [
-    "Wie hoch ist die Deckenhöhe in den einzelnen Etagen?",
-    "Wie hoch ist die monatliche Kaltmiete?",
-    "Ist eine Nutzungsänderung zu Sport/Fitness zulässig?",
-    "Gibt es vorhandene Sanitäranlagen und Umkleideräume?"
-   ],
-   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für den Flexspace in Friedrichshain. Könnten Sie mir bitte weitere Details zu Deckenhöhe, Mietpreis und möglichen Nutzungsänderungen zukommen lassen? Ich würde gern einen Besichtigungstermin vereinbaren.\nMit freundlichen Grüßen,\n[Name]",
-   "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 1,
-   "first_seen": "2026-11-30T22:04:38+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -1570,30 +1572,30 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:04:59+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
    "id": "ka-3448552482",
    "url": "https://www.kleinanzeigen.de/s-anzeige/helle-und-gut-nutzbare-buero-praxisflaeche-mit-guter-anbindung-in-friedrichshain-/3448552482-277-9662",
    "source": "Kleinanzeigen",
-   "title": "Ufficio luminoso in Friedrichshain, 62 m²",
+   "title": "Ufficio luminoso 62 m² a Friedrichshain",
    "profile": "pole",
    "kind": "Ufficio",
-   "title_original": null,
+   "title_original": "Ufficio luminoso in Friedrichshain, 62 m²",
    "postal_code": "10249",
    "district": "Friedrichshain",
    "address": "Friedenstraße",
    "area_m2": 62.0,
    "rent_eur": 990.0,
-   "rent_type": "kalt",
+   "rent_type": "warm",
    "rent_cold_eur": 990.0,
    "service_charges_eur": 130.0,
    "rent_warm_eur": 1120.0,
    "vat_extra": null,
    "price_per_m2": 16.0,
    "available_from": "15.07.2026",
-   "floor": "piano terra",
+   "floor": null,
    "ceiling_height_m": null,
    "commission": null,
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a2a4db23-3b3e-435e-9ed2-3cc5f656aac3?rule=$_59.AUTO",
@@ -1603,49 +1605,48 @@
    "location_precise": false,
    "score": 30,
    "verdict": "no",
-   "summary": "Spazio ufficio di 62 m² in Friedrichshain, disponibile dal 15 luglio 2026, ma troppo piccolo e senza informazioni sull'altezza del soffitto, indispensabili per uno studio di pole dance.",
+   "summary": "Spazio di 62 m², inferiore al minimo richiesto e senza informazioni su altezza soffitto o struttura portante, quindi poco adatto per uno studio di pole dance.",
    "pros": [
-    "Buona luce naturale",
-    "Posizione con ottimi collegamenti pubblici",
-    "Accesso barriere libero",
-    "Prezzo di affitto molto basso"
+    "Affitto molto inferiore al budget",
+    "Buona connessione ai trasporti pubblici",
+    "Luminosa e con pavimento in laminato"
    ],
    "cons": [
     "Superficie insufficiente (<70 m²)",
-    "Altezza soffitto non indicata (critica)",
-    "Nessuna informazione su servizi come doccia o spogliatoio",
-    "Destinazione d'uso non specificata per sport/fitness"
+    "Altezza soffitto non indicata (probabile <2,80 m)",
+    "Possibili limitazioni per installare pali (struttura non specificata)",
+    "Piano non specificato, rischio di rumore verso abitazioni"
    ],
    "questions_de": [
-    "Wie hoch ist die Deckenhöhe in Metern?",
-    "Gibt es eine Möglichkeit, die Decke tragend zu nutzen oder selbsttragende Pole zu installieren?",
-    "Sind Sanitäranlagen wie WC und Dusche vorhanden?",
-    "Ist eine NutzungsÄnderung zu Sport/Freizeit (z.B. Pole Dance) genehmigt?"
+    "Wie hoch ist die Deckenhöhe in der Einheit?",
+    "Auf welchem Stockwerk befindet sich die Fläche?",
+    "Ist die Decke tragfähig für feste Pole oder nur für freistehende Modelle?",
+    "Gibt es Lärmschutzmaßnahmen, da Musik und Sprünge geplant sind?"
    ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für die Praxisfläche in der Friedenstraße 10249. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Büro-/Praxisfläche in der Friedenstraße 10249. Könnten Sie mir bitte weitere Details zur Deckenhöhe, zum Stockwerk und zu den Möglichkeiten für die Installation von Pole‑Fitness‑Geräten mitteilen? Ich würde die Räumlichkeiten gern besichtigen.\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 1,
+   "analysis_version": 2,
    "first_seen": "2026-11-30T22:05:43+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
    "id": "ka-3583173303",
    "url": "https://www.kleinanzeigen.de/s-anzeige/buero-praxisflaechen-nahe-hauptbahnhof-provisionsfrei/3583173303-277-3520",
    "source": "Kleinanzeigen",
-   "title": "Spazio ufficio/pratica 268 m² vicino alla stazione centrale",
+   "title": "Ufficio 268 m² vicino alla stazione centrale",
    "profile": "pole",
    "kind": "Ufficio",
-   "title_original": null,
+   "title_original": "Spazio ufficio/pratica 268 m² vicino alla stazione centrale",
    "postal_code": "10117",
    "district": "Mitte",
    "address": "10117 Berlin - Mitte",
-   "area_m2": 268.0,
+   "area_m2": 268,
    "rent_eur": 8040.0,
    "rent_type": "kalt",
-   "rent_cold_eur": 8040,
-   "service_charges_eur": 1340,
-   "rent_warm_eur": 9380,
+   "rent_cold_eur": 8040.0,
+   "service_charges_eur": 1340.0,
+   "rent_warm_eur": 9380.0,
    "vat_extra": null,
    "price_per_m2": 30.0,
    "available_from": "Kurzfristig",
@@ -1659,29 +1660,30 @@
    "location_precise": false,
    "score": 30,
    "verdict": "no",
-   "summary": "Ufficio di 268 m² al 2° piano, troppo grande e con altezza del soffitto non specificata; non ideale per uno studio di pole dance.",
+   "summary": "Spazio ufficio di 268 m² al 2° piano, troppo grande, troppo costoso e senza informazioni sull’altezza del soffitto, quindi inadatto per uno studio di pole dance.",
    "pros": [
+    "Posizione centrale (Mitte)",
+    "Disponibilità immediata",
     "Provisionsfrei (senza provvigione)",
-    "Buona posizione centrale",
-    "Affitto netto chiaro"
+    "Spese di gestione indicate"
    ],
    "cons": [
-    "Superficie molto superiore al massimo richiesto (250 m²)",
-    "Altezza soffitto sconosciuta, probabilmente insufficiente",
-    "Piano sopra/ sotto abitazioni, rischio rumore",
-    "Uso attuale ufficio, cambio destinazione d'uso incerto"
+    "Superficie 268 m² (oltre il massimo di 250 m²)",
+    "Affitto 8040 €/mese (oltre il budget di 3500 €)",
+    "Altezza soffitto non specificata",
+    "Piano 2° (rumore e vibrazioni verso appartamenti)"
    ],
    "questions_de": [
-    "Wie hoch ist die Deckenhöhe im gesamten Raum?",
-    "Ist die Decke tragfähig bzw. können freistehende Pole installiert werden?",
-    "Gibt es eine Schalldämmung gegen Lärm von oben/unten?",
-    "Ist eine Nutzungsänderung zu Sport/Freizeit genehmigungsfähig?"
+    "Wie hoch ist die Deckenhöhe in dem Objekt?",
+    "Ist die Decke tragfähig für Pole‑Installation oder können freistehende Pole verwendet werden?",
+    "Gibt es eine Genehmigung für die Nutzung als Sport/Fitness‑Studio bzw. ist eine Nutzungsänderung möglich?",
+    "Wie ist die Schalldämmung gegenüber den darüber bzw. darunter liegenden Räumen?"
    ],
-   "contact_message_de": "Sehr geehrte Damen und Herren,\n\nich interessiere mich für die von Ihnen angebotene Büro- & Praxisfläche (ca. 268 m²) im 2. Obergeschoss, 10117 Berlin. Könnten Sie mir bitte weitere Details zur Deckenhöhe, Tragfähigkeit für Pole und zur Möglichkeit einer Nutzungsänderung zum Sport/Freizeit geben? Ich würde die Fläche gern besichtigen.\n\nMit freundlichen Grüßen,\n[Name]",
+   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für die Bürofläche im 2. Obergeschoss (268 m²) und würde gerne mehr über die Deckenhöhe, die Möglichkeit einer Pole‑Installation und die Nutzungsänderung zum Sport‑/Fitness‑Studio erfahren. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 1,
+   "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:26+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -1736,7 +1738,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:47+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -1792,28 +1794,28 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:07:31+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
    "id": "ka-3466337026",
    "url": "https://www.kleinanzeigen.de/s-anzeige/repraesentatives-buero-im-prenzlauer-berg-ca-150-m-/3466337026-277-3492",
    "source": "Kleinanzeigen",
-   "title": "Ufficio rappresentativo a Prenzlauer Berg, 150 m²",
+   "title": "Ufficio rappresentativo 150 m² a Prenzlauer Berg",
    "profile": "pole",
    "kind": "Ufficio",
-   "title_original": null,
+   "title_original": "Ufficio rappresentativo a Prenzlauer Berg, 150 m²",
    "postal_code": "10405",
    "district": "Prenzlauer Berg",
    "address": "Greifswalder Straße 33a",
    "area_m2": 150.0,
-   "rent_eur": 2553.0,
+   "rent_eur": 1147.49,
    "rent_type": "kalt",
-   "rent_cold_eur": 2553.0,
-   "service_charges_eur": null,
-   "rent_warm_eur": null,
+   "rent_cold_eur": 1147.49,
+   "service_charges_eur": 229.0,
+   "rent_warm_eur": 1376.49,
    "vat_extra": null,
-   "price_per_m2": 17.0,
+   "price_per_m2": 7.6,
    "available_from": "09/2026",
    "floor": null,
    "ceiling_height_m": null,
@@ -1825,29 +1827,29 @@
    "location_precise": true,
    "score": 30,
    "verdict": "no",
-   "summary": "Ufficio di circa 150 m² in zona Prenzlauer Berg, disponibile da settembre 2026, ma non risponde ai requisiti di altezza e uso sportivo richiesti per uno studio di pole dance.",
+   "summary": "Ufficio di 150 m² in zona Prenzlauer Berg, ma non risponde ai requisiti di altezza e struttura per uno studio di pole dance.",
    "pros": [
-    "Posizione centrale nel quartiere Prenzlauer Berg",
-    "Superficie adeguata",
-    "Affitto inferiore al budget massimo"
+    "Posizione centrale in Prenzlauer Berg",
+    "Superficie adeguata (150 m²)",
+    "Affitto entro il budget"
    ],
    "cons": [
-    "Altezza del soffitto non indicata (probabile insufficiente)",
-    "Uso previsto per ufficio/pratica, non sportivo",
-    "Possibili limitazioni di rumore verso abitazioni vicine",
-    "Nessuna informazione su servizi come doccia o spogliatoio"
+    "Altezza soffitto non indicata (probabile insufficiente)",
+    "Probabile presenza di pareti/colonne, non garantita apertura",
+    "Uso previsto per ufficio, non per attività sportiva",
+    "Piano non specificato, rischio di rumore per vicini"
    ],
    "questions_de": [
-    "Wie hoch ist die Deckenhöhe im gesamten Raum?",
-    "Ist eine Nutzungsänderung zu Sport/Freizeit ohne großen Aufwand möglich?",
-    "Gibt es vorhandene Sanitäranlagen, Umkleideräume oder Duschen?",
-    "Wie ist die Schalldämmung gegen über- oder unterliegende Wohnräume?"
+    "Wie hoch ist die Deckenhöhe in diesem Objekt?",
+    "In welchem Stockwerk befindet sich die Fläche?",
+    "Gibt es tragende Decken oder können freistehende Pole installiert werden?",
+    "Ist eine Nutzung als Sport/Freizeit (z.B. Pole Dance) genehmigt?"
    ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für Ihr Büro in der Greifswalder Straße 33a. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für das Büro in der Greifswalder Straße 33a, 10405 Berlin. Könnten Sie mir bitte weitere Informationen zur Deckenhöhe, zum Stockwerk und zur Möglichkeit einer Nutzung als Pole‑Dance‑Studio zukommen lassen? Ich würde das Objekt gern besichtigen.\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 1,
+   "analysis_version": 2,
    "first_seen": "2026-11-30T22:07:52+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -1857,7 +1859,7 @@
    "title": "Immobiliare per ristorazione e tempo libero, 302 m², affitto 3.600 €",
    "profile": "pole",
    "kind": "Locale gastronomico",
-   "title_original": null,
+   "title_original": "Immobiliare per ristorazione e tempo libero, 302 m², affitto 3.600 €",
    "postal_code": "10439",
    "district": "Prenzlauer Berg",
    "address": null,
@@ -1880,197 +1882,29 @@
    "location_precise": false,
    "score": 30,
    "verdict": "no",
-   "summary": "Spazio commerciale di 302 m² attualmente usato come ristorante, troppo grande per lo studio di pole dance e mancano dati critici come l’altezza del soffitto.",
+   "summary": "Spazio molto ampio (302 m²) e senza informazioni sull'altezza del soffitto; supera i limiti di superficie richiesti e manca di dati chiave per uno studio di pole dance.",
    "pros": [
-    "Posizione in zona Prenzlauer Berg",
-    "Affitto entro il budget massimo",
-    "Attualmente in uso commerciale, possibile cambio destinazione"
+    "Posizione nel CAP consentito (Prenzlauer Berg)",
+    "Attualmente in uso come ristorante, quindi già attrezzato per attività di ristorazione",
+    "Affitto entro il budget massimo"
    ],
    "cons": [
-    "Superficie 302 m² supera il massimo richiesto (250 m²)",
-    "Altezza soffitto non indicata, rischio di non soddisfare i 2,80 m minimi",
-    "Possibile presenza di colonne o strutture interne non note",
-    "Uso attuale ristorante, potrebbe richiedere ristrutturazione per pole dance"
+    "Superficie 302 m², oltre il massimo di 250 m² richiesto",
+    "Altezza del soffitto non specificata (rischio di non raggiungere i 2,80 m)",
+    "Nessuna informazione su piano, accesso interno o isolamento acustico",
+    "Manca indicazione di servizi come spogliatoi o docce"
    ],
    "questions_de": [
-    "Wie hoch ist die Deckenhöhe im gesamten Raum?",
-    "Gibt es tragende Decken oder können freistehende Pole installiert werden?",
-    "Gibt es Innen- oder Außenstützen/​Säulen, die den Raum einschränken?",
-    "Ist eine Nutzungsänderung zu Sport/Fitness ohne großen Aufwand möglich?"
+    "Wie hoch ist die Deckenhöhe in diesem Objekt?",
+    "In welchem Stockwerk befindet sich die Immobilie?",
+    "Gibt es separate Umkleideräume oder Duschen?",
+    "Sind die Nebenkosten pro Monat angegeben oder als €/m²?"
    ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für die Gewerbeimmobilie in der 10439. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Objekt in der 10439. Könnten Sie mir bitte weitere Details zur Deckenhöhe, zu den vorhandenen Sanitäreinrichtungen und zu den Nebenkosten zusenden? Vielen Dank. [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 1,
+   "analysis_version": 2,
    "first_seen": "2026-11-30T22:08:35+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
-   "active": true
-  },
-  {
-   "id": "ka-3428012115",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/a-lage-sushibar-nahezu-u-bahn-naturkundemuseum-nutzflaeche-109-m-mit-125-m-terrasse-nettomiete-3450-10178-berlin-mitte-/3428012115-277-3522",
-   "source": "Kleinanzeigen",
-   "title": "Sushibar con 109 m² + terrazza 125 m², affitto 3450 €/mese",
-   "profile": "pole",
-   "kind": "Locale gastronomico",
-   "title_original": null,
-   "postal_code": "10178",
-   "district": "Mitte",
-   "address": "10178 Berlin - Mitte",
-   "area_m2": 236.0,
-   "rent_eur": 3450.0,
-   "rent_type": "kalt",
-   "rent_cold_eur": 3450.0,
-   "service_charges_eur": null,
-   "rent_warm_eur": null,
-   "vat_extra": true,
-   "price_per_m2": 14.6,
-   "available_from": null,
-   "floor": "Dachgeschoss",
-   "ceiling_height_m": null,
-   "commission": true,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/ba90a71d-5535-49e1-883e-b2b4b0becace?rule=$_59.AUTO",
-   "description": "A-Lage Sushibar nahezu U-Bahn Naturkundemuseum Nutzfläche 109 m² mit 125 m² Terrasse Nettomiete 3450 € 10178 Berlin - Mitte | Objektart Sushibar DG 130426 Ablöse Anfangspreis 125.000,-€ VB – Angebot 115.000,- € (Inventar mit Kundenstamm Miete (netto) 3450 EUR kalt Provision 4 Monatskaltmiete + MwSt. Nutzfläche Ca.235 m² ( Ladenfläche 109 m² + Terrasse 125 m² ) Weit... |  Objektart Sushibar DG 130426 Ablöse Anfangspreis 125.000,-€ VB – Angebot 115.000,- € (Inventar... 236 m² 115.000 € Demir Group | 115.000 € | Beschreibung Objektart Sushibar DG 130426 Ablöse Anfangspreis 125.000,-€ VB – Angebot 115.000,- € (Inventar mit Kundenstamm Miete (netto) 3450 EUR kalt Provision 4 Monatskaltmiete + MwSt. Nutzfläche Ca.235 m² ( Ladenfläche 109 m² + Terrasse 125 m² ) Weitere Merkmale : • Mietdauer 6 Jahre + Option • Erwarteter täglicher Umsatz 800€ bis 1200 € • Bäckerei , Café möglich ( Halb Küche ) • Sehr belebte Umgebung mit hoher Laufkundschaft, ausgezeichneter Verkehrsanbindung und vielen Touristen (function(){const displayAdBackwardsCompatible = false; const opts = {}; opts.markdownSourceElementId = \"viewad-description-text\"; opts.postProcessParagraphs = displayAdBackwardsCompatible; window.adMarkdownViewer?.render(opts); })();",
-   "lat": 52.5250625,
-   "lng": 13.40512109375,
-   "location_precise": false,
-   "score": 30,
-   "verdict": "no",
-   "summary": "Locale commerciale al piano superiore, 236 m² totali, affitto 3450 €/mese, ma non risponde ai requisiti di altezza, rumore e destinazione d'uso per uno studio di pole dance.",
-   "pros": [
-    "Posizione centrale vicino alla U‑Bahn",
-    "Ampia superficie totale con terrazza",
-    "Alto traffico pedonale",
-    "Possibilità di uso come caffè o panetteria"
-   ],
-   "cons": [
-    "Altezza soffitto non indicata, probabile insufficiente per pali (min 2,80 m)",
-    "Situato al piano superiore, non ideale per rumori e vibrazioni",
-    "Destinazione d'uso attuale Sushibar, cambio uso sportivo incerto",
-    "Possibile necessità di autorizzazione per cambio uso"
-   ],
-   "questions_de": [
-    "Wie hoch ist die Deckenhöhe im Verkaufsraum?",
-    "Ist das Gebäude mit einer tragenden Decke ausgestattet, die Pole‑Stangen tragen kann?",
-    "Ist eine Nutzungsänderung zu \"Sport/Freizeit\" genehmigungsfähig?",
-    "Gibt es Möglichkeiten, den Raum schalltechnisch zu dämmen, um Lärm nach unten zu reduzieren?"
-   ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für die Immobilie in der 10178 Berlin. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
-   "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 1,
-   "first_seen": "2026-12-01T07:45:44+00:00",
-   "last_seen": "2026-12-01T07:45:44+00:00",
-   "active": true
-  },
-  {
-   "id": "ka-3401628812",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/repraesentative-buero-praxisflaechen-nahe-s-bhf-friedrichstrasse-10117-berlin-mitte-/3401628812-277-3520",
-   "source": "Kleinanzeigen",
-   "title": "Ufficio e spazi per studio vicino S-Bhf Friedrichstraße",
-   "profile": "pole",
-   "kind": "Ufficio",
-   "title_original": null,
-   "postal_code": "10117",
-   "district": "Mitte",
-   "address": "Marienstraße",
-   "area_m2": 167.0,
-   "rent_eur": 2544.0,
-   "rent_type": "kalt",
-   "rent_cold_eur": 2544.0,
-   "service_charges_eur": 584,
-   "rent_warm_eur": 3128.0,
-   "vat_extra": true,
-   "price_per_m2": 15.2,
-   "available_from": null,
-   "floor": "1° piano",
-   "ceiling_height_m": null,
-   "commission": false,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f1/f1c10431-d6d9-4a27-9899-c213c6129c58?rule=$_59.AUTO",
-   "description": "Repräsentative Büro- & Praxisflächen nahe S-Bhf Friedrichstraße (10117 Berlin-Mitte) | Wir freuen uns auf Ihre Anfrage und stellen Ihnen gern weitere Informationen und das Exposé zur Verfügung. Hinterlassen Sie uns hierzu bitte Ihre vollständigen Kontaktdaten - vielen Dank. Marienstraße | 10117 Berlin: 1. OG ca. 167 m² ab 22,00 €/... |  Wir freuen uns auf Ihre Anfrage und stellen Ihnen gern weitere Informationen und das Exposé zur... 167 m² 2.544 € VB | 2.544 € VB | Beschreibung Wir freuen uns auf Ihre Anfrage und stellen Ihnen gern weitere Informationen und das Exposé zur Verfügung. Hinterlassen Sie uns hierzu bitte Ihre vollständigen Kontaktdaten - vielen Dank. **Marienstraße | 10117 Berlin:** 1. OG ca. 167 m² ab 22,00 €/m² \\* (ab sofort verfügbar) 2. OG ca. 106 m² ab 24,00 €/m² \\* (ab sofort verfügbar) \\*netto zzgl. 19% MwSt. Nebenkosten ca. 3,50 €/m² Energieausweis liegt zur Besichtigung vor. Provisionsfrei für den Mieter ### Objektbeschreibung Die auf den Bildern abgebildete (möblierte) Mietfläche liegt im 2. Obergeschoss und ist ca. 106 m² groß. Derzeit aufgeteilt in zwei Büroräume und einen Besprechungsraum, bietet die Fläche vielerlei Nutzungsmöglichkeiten. Eine Teeküche ist im Mietpreis enthalten und die Büroausstattung kann nach Absprache direkt übernommen werden. Individualisierte Umbauarbeiten nach Mieterwunsch sind nach Absprache möglich. Glasfaser liegt in der Mieteinheit an. Die zweite Einheit befindet sich im 1. Obergeschoss und ist ca. 167 m² groß. Derzeit aufgeteilt in einzelne Büros und einen Aufenthaltsraum inkl. ausgestatteter Teeküche, bietet die Fläche vielerlei Nutzungskonzepte. Im Zuge der Neuvermietung wird in Abstimmung mit dem Mieter ein neuer Boden verlegt (ohne Kostenumlage). Des Weiteren sind die innenliegenden Wände flexibel gestaltbar und individualisierte Umbaumaßnahmen sind nach Mieterwunsch und nach Absprache möglich. Beide Einheiten sind komplett barrierefrei zu erreichen. Des Weiteren kann ein Tiefgaragenstellplatz für 150,00 € (netto) im Monat in der hauseigenen Tiefgarage angemietet werden. ### Lagebeschreibung Das Objekt befindet sich in herausragender Lage im Regierungsviertel des Berliner Bezirks Mitte – einem der renommiertesten und geschichtsträchtigsten Stadtteile der Hauptstadt. In unmittelbarer Umgebung liegen zentrale Institutionen der Bundesrepublik Deutschland, darunter der Bundestag, das Bundeskanzleramt sowie zahlreiche Ministerien, Botschaften und Verbände. Entlang der Spree prägen moderne Regierungsbau",
-   "lat": 52.5153828125,
-   "lng": 13.39191015625,
-   "location_precise": false,
-   "score": 30,
-   "verdict": "no",
-   "summary": "Spazio ufficio di 167 m² al 1° piano, affitto 2.544 €/mese, ma non soddisfa i requisiti di altezza soffitto, piano terra e uso sportivo richiesti per uno studio di pole dance.",
-   "pros": [
-    "Posizione centrale in Mitte",
-    "Affitto sotto il budget massimo",
-    "Spazio ampio (167 m²)",
-    "Barriera per disabili"
-   ],
-   "cons": [
-    "Altezza soffitto non indicata (probabile insufficiente)",
-    "Situato al 1° piano, non al piano terra o cortile",
-    "Uso principale ufficio, non sport/freizeit",
-    "Possibili restrizioni d'uso per attività di pole dance"
-   ],
-   "questions_de": [
-    "Wie hoch ist die Deckenhöhe in Metern?",
-    "Ist eine Nutzungsänderung zu Sport/Freizeit ohne Genehmigungsaufwand möglich?",
-    "Gibt es eine Möglichkeit, die Fläche im Erdgeschoss oder im Hinterhof zu beziehen?",
-    "Sind Schallschutzmaßnahmen für laute Musik und Sprünge vorhanden?"
-   ],
-   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für die Praxisfläche in der Marienstraße 10117. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zu möglichen Nutzungsänderungen für ein Pole‑Dance‑Studio mitteilen? Ich würde die Fläche gern besichtigen. Vielen Dank und freundliche Grüße, [Name]",
-   "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 1,
-   "first_seen": "2026-12-02T22:07:51+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
-   "active": true
-  },
-  {
-   "id": "ka-3420207993",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/nur-noch-eine-praxisflaeche-verfuegbar-teilbar-ab-ca-180m2/3420207993-277-9662",
-   "source": "Kleinanzeigen",
-   "title": "Ampia Praxisfläche in Friedrichshain (ca. 420 m²)",
-   "profile": "pole",
-   "kind": "Studio professionale",
-   "title_original": null,
-   "postal_code": "10249",
-   "district": "Friedrichshain",
-   "address": "10249 Pankow - Prenzlauer Berg",
-   "area_m2": 420.0,
-   "rent_eur": 15750,
-   "rent_type": "warm",
-   "rent_cold_eur": null,
-   "service_charges_eur": null,
-   "rent_warm_eur": 15750,
-   "vat_extra": null,
-   "price_per_m2": 37.5,
-   "available_from": null,
-   "floor": null,
-   "ceiling_height_m": null,
-   "commission": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/79/79a7e201-a591-42e5-abc2-f4d6a70554c7?rule=$_59.AUTO",
-   "description": "Nur noch eine Praxisfläche verfügbar! Teilbar ab ca. 180m2 | Nach dem Entwurf von Brenner Krohm und Partner Architekten entsteht im belebten Berliner Stadtbezirk Friedrichshain auf dem Eckgrundstück Mühsamstraße/ Ebertystraße ein Wohn- und Geschäftshaus mit prägnant ausgearbeiteter Ecke. Verteilt auf 8 Etag... |  Nach dem Entwurf von Brenner Krohm und Partner Architekten entsteht im belebten Berliner... 420 m² · 37,50 €/m² VB IMMOADDICT Immobilienservice GmbH 5.0 ( 26 ) | VB | Beschreibung Nach dem Entwurf von Brenner Krohm und Partner Architekten entsteht im belebten Berliner Stadtbezirk Friedrichshain auf dem Eckgrundstück Mühsamstraße/ Ebertystraße ein Wohn- und Geschäftshaus mit prägnant ausgearbeiteter Ecke. Verteilt auf 8 Etagen entstehen insgesamt ca. 3000 m² Wohn-/Nutzfläche. Das Objekt umfasst 45 Wohnungen und 3 Gewerbeeinheiten, welche im Erdgeschoss und im Obergeschoss verortet sind. Das Eckhaus beeindruckt nicht nur durch seine ausdrucksstarke Ecklösung, sondern vor allem durch die pointierte Fassadengestaltung. So grenzt sich der gewerblich genutzte Teil klar gegenüber den darüber liegenden Wohnbereichen ab. Detaillierte horizontale und vertikale Gestaltungselemente verleihen dem Gebäude sein charakteristisches Erscheinungsbild. Für das Objekt wird eine DGNB-Zertifizierung in Gold angestrebt. # Ausstattung 45 WE 3 Gewerbeeinheiten 4.234m² BGF # Weitere Angaben - Objektzustand: Erstbezug - Qualität der Ausstattung: Gehoben - Bürofläche: ca. 805 m² # Sonstiges HAFTUNG Wir weisen darauf hin, dass die von uns weitergegebenen Objektinformationen, Unterlagen, Grundrisse, Vermarktungspläne oder Ähnliches vom Eigentümer, bzw. Vermieter zur Verfügung gestellt wurden. Eine Haftung für die Richtigkeit oder Vollständigkeit der Angaben übernehmen wir daher nicht. Es obliegt daher unseren Kunden, die darin enthaltenen Objektinformationen und Angaben auf ihre Richtigkeit hin zu überprüfen. Alle Immobilienangebote sind freibleibend und vorbehaltlich Irrtümer, Zwischenverkauf- und Vermietung oder sonstige Zwischenverwertung. GELDWÄSCHEGESETZ Als Immobilienmaklerunternehmen sind wir nach § 1, 2 Abs. 1 Nr. 10, 4 Abs. 3 Geldwäschegesetz (GwG) dazu verpflichtet, vor Begründung einer Geschäftsbeziehung die Identität des Vertragspartners festzustellen und zu überprüfen. Hierzu ist es erforderlich, dass wir die relevanten Daten Ihres Ausweisdokumentes (Pass oder Personalausweis) festhalten. Das Geldwäschegesetz (GwG) sieht vor, dass der Makler die Kopien, bzw. Unterl",
-   "lat": 52.522511718749996,
-   "lng": 13.44544140625,
-   "location_precise": false,
-   "score": 28,
-   "verdict": "no",
-   "summary": "Spazio commerciale di 420 m² in Friedrichshain, ma l'affitto è molto superiore al budget (15.750 €/mese) e mancano dati cruciali come altezza soffitto e piano.",
-   "pros": [
-    "Posizione in zona Friedrichshain",
-    "Ampia superficie totale",
-    "Edificio nuovo con certificazione DGNB",
-    "Possibilità di suddividere lo spazio"
-   ],
-   "cons": [
-    "Affitto molto sopra il budget (15.750 €/mese)",
-    "Superficie troppo grande rispetto alle esigenze (max 250 m²)",
-    "Altezza soffitto non indicata (rischio <2,80 m)",
-    "Mancano informazioni su piano, WC, doccia e accessibilità"
-   ],
-   "questions_de": [
-    "Wie hoch ist die Deckenhöhe in den Praxisräumen?",
-    "Auf welchem Stockwerk befindet sich die Praxisfläche?",
-    "Sind sanitäre Einrichtungen (WC, Dusche) vorhanden?",
-    "Wie hoch ist die Kaltmiete bzw. Warmmiete monatlich?"
-   ],
-   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Praxisfläche in der Mühsamstraße/Ebertystraße, 10249 Berlin. Könnten Sie mir bitte weitere Details zusenden und einen Besichtigungstermin vereinbaren?\nMit freundlichen Grüßen,\n[Name]",
-   "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 1,
-   "first_seen": "2026-11-30T21:56:52+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -2124,7 +1958,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -2179,7 +2013,63 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3428012115",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/a-lage-sushibar-nahezu-u-bahn-naturkundemuseum-nutzflaeche-109-m-mit-125-m-terrasse-nettomiete-3450-10178-berlin-mitte-/3428012115-277-3522",
+   "source": "Kleinanzeigen",
+   "title": "Sushibar con 109 m² + terrazza 125 m², affitto 3450 €/mese",
+   "profile": "pole",
+   "kind": "Locale gastronomico",
+   "title_original": "Sushibar con 109 m² + terrazza 125 m², affitto 3450 €/mese",
+   "postal_code": "10178",
+   "district": "Mitte",
+   "address": "10178 Berlin - Mitte",
+   "area_m2": 236.0,
+   "rent_eur": 3450.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 3450.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": true,
+   "price_per_m2": 14.6,
+   "available_from": null,
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": true,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/ba90a71d-5535-49e1-883e-b2b4b0becace?rule=$_59.AUTO",
+   "description": "A-Lage Sushibar nahezu U-Bahn Naturkundemuseum Nutzfläche 109 m² mit 125 m² Terrasse Nettomiete 3450 € 10178 Berlin - Mitte | Objektart Sushibar DG 130426 Ablöse Anfangspreis 125.000,-€ VB – Angebot 115.000,- € (Inventar mit Kundenstamm Miete (netto) 3450 EUR kalt Provision 4 Monatskaltmiete + MwSt. Nutzfläche Ca.235 m² ( Ladenfläche 109 m² + Terrasse 125 m² ) Weit... |  Objektart Sushibar DG 130426 Ablöse Anfangspreis 125.000,-€ VB – Angebot 115.000,- € (Inventar... 236 m² 115.000 € Demir Group | 115.000 € | Beschreibung Objektart Sushibar DG 130426 Ablöse Anfangspreis 125.000,-€ VB – Angebot 115.000,- € (Inventar mit Kundenstamm Miete (netto) 3450 EUR kalt Provision 4 Monatskaltmiete + MwSt. Nutzfläche Ca.235 m² ( Ladenfläche 109 m² + Terrasse 125 m² ) Weitere Merkmale : • Mietdauer 6 Jahre + Option • Erwarteter täglicher Umsatz 800€ bis 1200 € • Bäckerei , Café möglich ( Halb Küche ) • Sehr belebte Umgebung mit hoher Laufkundschaft, ausgezeichneter Verkehrsanbindung und vielen Touristen (function(){const displayAdBackwardsCompatible = false; const opts = {}; opts.markdownSourceElementId = \"viewad-description-text\"; opts.postProcessParagraphs = displayAdBackwardsCompatible; window.adMarkdownViewer?.render(opts); })();",
+   "lat": 52.5250625,
+   "lng": 13.40512109375,
+   "location_precise": false,
+   "score": 25,
+   "verdict": "no",
+   "summary": "Locale commerciale già attrezzato per ristorazione, non adatto a uno studio di pole dance per mancanza di altezza soffitto e requisiti sportivi.",
+   "pros": [
+    "Posizione centrale (Mitte)",
+    "Spazio totale 236 m² con terrazza",
+    "Affitto entro il budget massimo",
+    "Buona visibilità pedonale"
+   ],
+   "cons": [
+    "Altezza soffitto non indicata, probabilmente insufficiente per pali",
+    "Destinazione d'uso ristorazione, cambio d'uso complesso",
+    "Presenza di cucina/attrezzature non necessarie",
+    "Possibili vincoli di rumore verso vicini"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Verkaufsraum?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness möglich?",
+    "Gibt es bereits eine vorhandene Bodenbelag, der für Pole Dance geeignet ist?",
+    "Wie hoch sind die monatlichen Nebenkosten (Betriebskosten)?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für die Immobilie in der 10178 Berlin. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-01T07:45:44+00:00",
+   "last_seen": "2026-12-01T07:45:44+00:00",
    "active": true
   },
   {
@@ -2235,7 +2125,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-11-30T21:59:01+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -2345,7 +2235,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-11-30T22:06:04+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -2401,7 +2291,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-12-02T09:03:04+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -2457,7 +2347,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-12-02T09:03:25+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -2513,7 +2403,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -2569,7 +2459,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-11-30T21:58:39+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -2624,7 +2514,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-11-30T22:07:09+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -2680,7 +2570,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -2731,7 +2621,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -2772,7 +2662,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -2825,7 +2715,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -2868,7 +2758,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -2963,7 +2853,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-11-30T21:55:26+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -3019,7 +2909,53 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-11-30T21:58:18+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3580326469",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hohe-decken-auf-vier-etagen-friedrichshain-flexible-groessen-provisionsfrei/3580326469-277-3354",
+   "source": "Kleinanzeigen",
+   "title": "Spazio flessibile con alti soffitti a Friedrichshain",
+   "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": "Spazio flessibile con alti soffitti a Friedrichshain",
+   "postal_code": "10243",
+   "district": "Friedrichshain",
+   "address": "10243 Friedrichshain-Kreuzberg - Friedrichshain",
+   "area_m2": 1900,
+   "rent_eur": null,
+   "rent_type": null,
+   "rent_cold_eur": null,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": null,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/68/68848a1a-e0eb-407f-bf04-5fa3613616d3?rule=$_59.AUTO",
+   "description": "Hohe Decken auf vier Etagen | Friedrichshain | flexible Größen | PROVISIONSFREI | Dieser Flexspace erstreckt sich über vier Etagen auf über 1.900 m² und ermöglicht produktives Arbeiten mit zeitgemäßer Ausstattung. Im Gebäude sind die konstruktiven Elemente betont: Schöne, hohe Fenster gewährleisten gute Lichtverteilung in den B... |  Dieser Flexspace erstreckt sich über vier Etagen auf über 1.900 m² und ermöglicht produktives... 1.900 m² VB My Office - Mein Büro | VB | Beschreibung Dieser Flexspace erstreckt sich über vier Etagen auf über 1.900 m² und ermöglicht produktives Arbeiten mit zeitgemäßer Ausstattung. Im Gebäude sind die konstruktiven Elemente betont: Schöne, hohe Fenster gewährleisten gute Lichtverteilung in den Büros. Die großzügigen Räume mit hohen Decken erschließen sich über seitlich gelegene Treppentürme und Aufzüge. # Ausstattung - Hochwertige Möblierung (Lampen, Tische, Stühle, Büroschränke) - Hochwertiges Interior Design - Lounges - Meetingräume (TV/ Whiteboard) - hochwertige Küchen mit vollständiger Ausstattung - Rezeption # Weitere Angaben - Verfügbar ab: sofort - Bodenbelag: Fertigparkett, Parkett, Kunststoff, Doppelboden - Hinweis zur Kaution: 3 Bruttomonatsmieten - Bürofläche: ca. 1900 m² # Lagebeschreibung Das Objekt befindet sich in Friedrichshain unweit der Spree und in unmittelbarer Nähe zur Mercedes-Benz Arena und der neuen East Side Mall. Der Standort bietet ein umfangreiches gastronomisches Angebot mit zahlreichen Restaurants, Bars und Cafés. Der U- und S-Bahnhof Warschauer Straße und weitere zentrale Knotenpunkte sowie der Flughafen Schönefeld sind in Kürze erreichbar. Ebenso ist die Verbindung mit der Straßenbahn in Richtung Prenzlauer Berg sowie zu zahlreichen Buslinien nicht weit entfernt.Entfernungen: Einkaufsmoeglichkeiten 0,6 km Flughafen 11,9 km Fernbahnhof 1 km Autobahn 5,2 km U/S Bahn 0,6 km Bus 0,2 km Gaststaetten 0,5 km Zentrum 4,2 km Anbieter-Objekt-ID: B-SC-1006 (function(){const displayAdBackwardsCompatible = false; const opts = {}; opts.markdownSourceElementId = \"viewad-description-text\"; opts.postProcessParagraphs = displayAdBackwardsCompatible; window.adMarkdownViewer?.render(opts); })();",
+   "lat": 52.513546874999996,
+   "lng": 13.43987890625,
+   "location_precise": false,
+   "score": 0,
+   "verdict": "no",
+   "summary": "L'annuncio non è un'offerta di affitto di locale commerciale, manca il canone e le informazioni richieste.",
+   "pros": [],
+   "cons": [
+    "Nessun canone indicato",
+    "Nessuna informazione su altezza soffitto specifica",
+    "Non è chiaro se è possibile l'uso sportivo",
+    "Spazio troppo grande rispetto alle esigenze"
+   ],
+   "questions_de": [],
+   "contact_message_de": "[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-11-30T22:04:38+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -3060,7 +2996,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-12-02T09:03:46+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -3115,7 +3051,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-12-02T09:04:07+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -3165,7 +3101,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-12-02T09:04:28+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -3220,7 +3156,63 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-12-02T09:04:50+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3401628812",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/repraesentative-buero-praxisflaechen-nahe-s-bhf-friedrichstrasse-10117-berlin-mitte-/3401628812-277-3520",
+   "source": "Kleinanzeigen",
+   "title": "Ufficio e spazi per studio vicino S-Bhf Friedrichstraße",
+   "profile": "pole",
+   "kind": "Studio",
+   "title_original": "Ufficio e spazi per studio vicino S-Bhf Friedrichstraße",
+   "postal_code": "10117",
+   "district": "Mitte",
+   "address": "Marienstraße",
+   "area_m2": 167.0,
+   "rent_eur": 2544.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 2544.0,
+   "service_charges_eur": 584.5,
+   "rent_warm_eur": 3128.5,
+   "vat_extra": true,
+   "price_per_m2": 15.2,
+   "available_from": "ab sofort",
+   "floor": "1° piano",
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f1/f1c10431-d6d9-4a27-9899-c213c6129c58?rule=$_59.AUTO",
+   "description": "Repräsentative Büro- & Praxisflächen nahe S-Bhf Friedrichstraße (10117 Berlin-Mitte) | Wir freuen uns auf Ihre Anfrage und stellen Ihnen gern weitere Informationen und das Exposé zur Verfügung. Hinterlassen Sie uns hierzu bitte Ihre vollständigen Kontaktdaten - vielen Dank. Marienstraße | 10117 Berlin: 1. OG ca. 167 m² ab 22,00 €/... |  Wir freuen uns auf Ihre Anfrage und stellen Ihnen gern weitere Informationen und das Exposé zur... 167 m² 2.544 € VB | 2.544 € VB | Beschreibung Wir freuen uns auf Ihre Anfrage und stellen Ihnen gern weitere Informationen und das Exposé zur Verfügung. Hinterlassen Sie uns hierzu bitte Ihre vollständigen Kontaktdaten - vielen Dank. **Marienstraße | 10117 Berlin:** 1. OG ca. 167 m² ab 22,00 €/m² \\* (ab sofort verfügbar) 2. OG ca. 106 m² ab 24,00 €/m² \\* (ab sofort verfügbar) \\*netto zzgl. 19% MwSt. Nebenkosten ca. 3,50 €/m² Energieausweis liegt zur Besichtigung vor. Provisionsfrei für den Mieter ### Objektbeschreibung Die auf den Bildern abgebildete (möblierte) Mietfläche liegt im 2. Obergeschoss und ist ca. 106 m² groß. Derzeit aufgeteilt in zwei Büroräume und einen Besprechungsraum, bietet die Fläche vielerlei Nutzungsmöglichkeiten. Eine Teeküche ist im Mietpreis enthalten und die Büroausstattung kann nach Absprache direkt übernommen werden. Individualisierte Umbauarbeiten nach Mieterwunsch sind nach Absprache möglich. Glasfaser liegt in der Mieteinheit an. Die zweite Einheit befindet sich im 1. Obergeschoss und ist ca. 167 m² groß. Derzeit aufgeteilt in einzelne Büros und einen Aufenthaltsraum inkl. ausgestatteter Teeküche, bietet die Fläche vielerlei Nutzungskonzepte. Im Zuge der Neuvermietung wird in Abstimmung mit dem Mieter ein neuer Boden verlegt (ohne Kostenumlage). Des Weiteren sind die innenliegenden Wände flexibel gestaltbar und individualisierte Umbaumaßnahmen sind nach Mieterwunsch und nach Absprache möglich. Beide Einheiten sind komplett barrierefrei zu erreichen. Des Weiteren kann ein Tiefgaragenstellplatz für 150,00 € (netto) im Monat in der hauseigenen Tiefgarage angemietet werden. ### Lagebeschreibung Das Objekt befindet sich in herausragender Lage im Regierungsviertel des Berliner Bezirks Mitte – einem der renommiertesten und geschichtsträchtigsten Stadtteile der Hauptstadt. In unmittelbarer Umgebung liegen zentrale Institutionen der Bundesrepublik Deutschland, darunter der Bundestag, das Bundeskanzleramt sowie zahlreiche Ministerien, Botschaften und Verbände. Entlang der Spree prägen moderne Regierungsbau",
+   "lat": 52.5153828125,
+   "lng": 13.39191015625,
+   "location_precise": false,
+   "score": 0,
+   "verdict": "no",
+   "summary": "Spazio ufficio di 167 m² al 1° piano, affitto 2.544 €/mese, ma non risponde ai requisiti di altezza e uso per pole dance.",
+   "pros": [
+    "Posizione centrale in Mitte",
+    "Affitto al di sotto del budget",
+    "Spazio ampio (167 m²)",
+    "Possibilità di ristrutturazione"
+   ],
+   "cons": [
+    "Altezza soffitto non indicata (probabile insufficiente)",
+    "Uso ufficio, non sportivo",
+    "Piano sopra terra, possibile rumore per vicini",
+    "IVA da aggiungere"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe in diesem Objekt?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness ohne Auflagen möglich?",
+    "Gibt es bereits eine geeignete Bodenbeschichtung für Pole Dance?",
+    "Sind die Nebenkosten bereits im angegebenen Preis enthalten?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für die 167 m² Fläche in der Marienstraße 10117. Könnten Sie mir bitte weitere Details und einen Besichtigungstermin zusenden? Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-02T22:07:51+00:00",
+   "last_seen": "2026-12-02T23:17:17+00:00",
    "active": true
   },
   {
@@ -3277,7 +3269,7 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": true
+   "active": false
   },
   {
    "id": "web-vonpoll",
@@ -3333,7 +3325,7 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": true
+   "active": false
   },
   {
    "id": "ka-3519991360",
@@ -3389,7 +3381,7 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": true
+   "active": false
   },
   {
    "id": "ka-3510590223",
@@ -3445,7 +3437,7 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": true
+   "active": false
   },
   {
    "id": "ka-3482074937",
@@ -3501,7 +3493,7 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": true
+   "active": false
   },
   {
    "id": "ka-3471991042",
@@ -3556,7 +3548,7 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": true
+   "active": false
   },
   {
    "id": "ka-3477047033",
@@ -3610,7 +3602,7 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": true
+   "active": false
   },
   {
    "id": "web-strelitzer2",
@@ -3666,7 +3658,7 @@
    "analysis_version": 1,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": true
+   "active": false
   },
   {
    "id": "ka-3580098018",
@@ -3721,8 +3713,8 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 1,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
-   "active": true
+   "last_seen": "2026-12-02T23:17:17+00:00",
+   "active": false
   },
   {
    "id": "ka-3580118058",
@@ -3777,8 +3769,8 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-02T23:06:48+00:00",
-   "active": true
+   "last_seen": "2026-12-02T23:17:17+00:00",
+   "active": false
   },
   {
    "id": "ka-3580113736",
@@ -3824,7 +3816,7 @@
    "analysis_version": 1,
    "first_seen": "2026-11-30T16:12:33+00:00",
    "last_seen": "2026-12-01T07:45:22+00:00",
-   "active": true
+   "active": false
   }
  ]
 }
