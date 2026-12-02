@@ -49,22 +49,19 @@ export interface Dataset {
 }
 
 /** Quello che la persona decide su un annuncio: resta salvato nel browser. */
-export type Mark = 'saved' | 'contacted' | 'visit' | 'discarded'
-
 export interface Personal {
-  marks: Record<string, Mark>
+  favorites: Record<string, true>
   notes: Record<string, string>
   seen: Record<string, true>
 }
 
-export type SortKey = 'score' | 'rent' | 'ppm' | 'area' | 'recent'
+export type SortKey = 'recent' | 'rent' | 'ppm' | 'area'
+export type View = 'all' | 'new' | 'favorites' | 'archive'
 
 export interface Filters {
+  view: View
   district: string | 'all'
-  minScore: number
   maxRent: number | null
   minArea: number | null
-  show: 'all' | 'saved' | 'new'
-  hideDiscarded: boolean
   sort: SortKey
 }

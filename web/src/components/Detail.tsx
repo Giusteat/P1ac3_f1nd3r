@@ -1,20 +1,21 @@
 import { useEffect, useRef, useState } from 'react'
-import type { Listing, Mark } from '../types'
-import { MARK_LABEL, VERDICT_LABEL, ago, euro, ppm, sqm } from '../lib'
-import { CeilingGauge, ScorePole } from './Gauges'
+import type { Listing } from '../types'
+import { MISSING, ago, date, euro, meters, ppm, sqm } from '../lib'
+import { Heart } from './Heart'
+import { OpenLink } from './OpenLink'
 
 interface Props {
   listing: Listing
-  mark: Mark | undefined
+  favorite: boolean
   note: string
-  onMark: (mark: Mark | null) => void
+  onFavorite: () => void
   onNote: (note: string) => void
   onClose: () => void
 }
 
-const MARKS: Mark[] = ['saved', 'contacted', 'visit', 'discarded']
+const dash = (v: string | null | undefined) => v ?? MISSING
 
-export function Detail({ listing: l, mark, note, onMark, onNote, onClose }: Props) {
+export function Detail({ listing: l, favorite, note, onFavorite, onNote, onClose }: Props) {
   const [copied, setCopied] = useState(false)
   const [imgOk, setImgOk] = useState(true)
   const closeRef = useRef<HTMLButtonElement>(null)
@@ -41,7 +42,7 @@ export function Detail({ listing: l, mark, note, onMark, onNote, onClose }: Prop
     }
   }
 
-  const byAi = l.analyzed_by?.startsWith('ai:')
+  const rentLabel = l.rent_type === 'kalt' ? 'Affitto (freddo)' : l.rent_type === 'warm' ? 'Affitto (caldo)' : 'Affitto'
 
   return (
     <article className="detail" aria-labelledby="detail-title">
@@ -49,37 +50,39 @@ export function Detail({ listing: l, mark, note, onMark, onNote, onClose }: Prop
         <button ref={closeRef} className="btn-icon" onClick={onClose} aria-label="Chiudi">
           <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg>
         </button>
-        <span className="detail__src">
-          {l.source}, trovato {ago(l.first_seen)}
+        <span className="detail__src">{l.source}, {ago(l.first_seen)}</span>
+        <span className="detail__actions">
+          <Heart on={favorite} onToggle={onFavorite} />
+          <OpenLink url={l.url} source={l.source} />
         </span>
       </header>
+
+      <div className="detail__intro">
+        {!l.active && (
+          <p className="closed-note">Annuncio chiuso{l.last_seen ? `, visto l'ultima volta il ${date(l.last_seen)}` : ''}. Resta qui come riferimento di prezzo.</p>
+        )}
+        <h2 id="detail-title">{l.title}</h2>
+        <p className="detail__where">
+          {l.address && l.postal_code && l.address.includes(l.postal_code)
+            ? l.address
+            : [l.address, [l.postal_code, l.district].filter(Boolean).join(' ')].filter(Boolean).join(', ')}
+        </p>
+      </div>
 
       {l.image && imgOk && (
         <img className="detail__img" src={l.image} alt="" referrerPolicy="no-referrer" onError={() => setImgOk(false)} />
       )}
 
-      <div className="detail__hero">
-        <ScorePole score={l.score} verdict={l.verdict} size="lg" />
-        <div>
-          <p className={`verdict v-${l.verdict ?? 'no'}`}>{VERDICT_LABEL[l.verdict ?? 'no']}</p>
-          <h2 id="detail-title">{l.title}</h2>
-          <p className="detail__where">
-            {[l.address, [l.postal_code, l.district].filter(Boolean).join(' ')].filter(Boolean).join(', ')}
-            {!l.location_precise && <span className="muted"> (posizione sulla mappa approssimativa)</span>}
-          </p>
-        </div>
-      </div>
-
       <dl className="facts">
-        <div><dt>Superficie</dt><dd>{sqm(l.area_m2)}</dd></div>
-        <div><dt>Affitto{l.rent_type ? ` (${l.rent_type === 'kalt' ? 'freddo' : 'caldo'})` : ''}</dt><dd>{euro(l.rent_eur)}</dd></div>
-        <div><dt>Prezzo al m²</dt><dd>{ppm(l.price_per_m2)}</dd></div>
-        <div><dt>Disponibile</dt><dd>{l.available_from ?? '–'}</dd></div>
-        <div><dt>Piano</dt><dd>{l.floor ?? '–'}</dd></div>
-        <div><dt>Provvigione</dt><dd>{l.commission == null ? '–' : l.commission ? 'Sì' : 'No'}</dd></div>
+        <div><dt>Superficie</dt><dd>{dash(sqm(l.area_m2))}</dd></div>
+        <div><dt>{rentLabel}</dt><dd>{dash(euro(l.rent_eur))}</dd></div>
+        <div><dt>Prezzo al m²</dt><dd>{dash(ppm(l.price_per_m2))}</dd></div>
+        <div><dt>Soffitto</dt><dd>{dash(meters(l.ceiling_height_m))}</dd></div>
+        <div><dt>Piano</dt><dd>{dash(l.floor)}</dd></div>
+        <div><dt>Disponibile</dt><dd>{dash(l.available_from)}</dd></div>
+        <div><dt>Provvigione</dt><dd>{l.commission == null ? MISSING : l.commission ? 'Sì' : 'No'}</dd></div>
+        <div><dt>Trovato il</dt><dd>{dash(date(l.first_seen))}</dd></div>
       </dl>
-
-      <CeilingGauge height={l.ceiling_height_m} />
 
       {l.summary && <p className="detail__summary">{l.summary}</p>}
 
@@ -97,26 +100,11 @@ export function Detail({ listing: l, mark, note, onMark, onNote, onClose }: Prop
           </section>
         )}
       </div>
-      <p className="detail__by muted">
-        {byAi
-          ? `Valutato dall'agente con ${l.analyzed_by!.slice(3)}.`
-          : "Valutato a regole. L'agente lo rianalizza con l'AI al prossimo giro."}
-      </p>
 
-      <section className="detail__block">
-        <h3>Il tuo stato</h3>
-        <div className="seg" role="group" aria-label="Stato">
-          {MARKS.map((m) => (
-            <button key={m} className={mark === m ? 'is-on' : ''} aria-pressed={mark === m} onClick={() => onMark(mark === m ? null : m)}>
-              {MARK_LABEL[m]}
-            </button>
-          ))}
-        </div>
-        <label className="note">
-          <span>Note</span>
-          <textarea value={note} onChange={(e) => onNote(e.target.value)} placeholder="Es. visto il 4/12, soffitto ok, vicini sopra" rows={3} />
-        </label>
-      </section>
+      <label className="note detail__block">
+        <h3>Le tue note</h3>
+        <textarea value={note} onChange={(e) => onNote(e.target.value)} placeholder="Es. chiamato il 4/12, soffitto ok, vicini sopra" rows={3} />
+      </label>
 
       {l.questions_de.length > 0 && (
         <section className="detail__block">
@@ -132,12 +120,6 @@ export function Detail({ listing: l, mark, note, onMark, onNote, onClose }: Prop
           <button className="btn" onClick={copy}>{copied ? 'Messaggio copiato' : 'Copia il messaggio'}</button>
         </section>
       )}
-
-      <footer className="detail__foot">
-        <a className="btn btn--primary" href={l.url} target="_blank" rel="noreferrer">
-          Apri l'annuncio su {l.source}
-        </a>
-      </footer>
     </article>
   )
 }

@@ -1,41 +1,49 @@
-import type { Listing, Mark } from '../types'
-import { MARK_LABEL, euro, meters, ppm, sqm } from '../lib'
-import { ScorePole } from './Gauges'
+import { useState } from 'react'
+import type { Listing } from '../types'
+import { MISSING, ago, euro, meters, ppm, sqm } from '../lib'
+import { Heart } from './Heart'
+import { OpenLink } from './OpenLink'
 
 interface Props {
   listing: Listing
   selected: boolean
   isNew: boolean
-  mark: Mark | undefined
+  favorite: boolean
   onSelect: (id: string) => void
+  onFavorite: (id: string) => void
 }
 
-export function ListingCard({ listing: l, selected, isNew, mark, onSelect }: Props) {
+export function ListingCard({ listing: l, selected, isNew, favorite, onSelect, onFavorite }: Props) {
+  const [imgOk, setImgOk] = useState(true)
+  const facts = [sqm(l.area_m2), euro(l.rent_eur), ppm(l.price_per_m2)]
   return (
-    <li>
-      <button
-        className={`card${selected ? ' is-selected' : ''}${mark === 'discarded' ? ' is-discarded' : ''}${!l.active ? ' is-gone' : ''}`}
-        onClick={() => onSelect(l.id)}
-        aria-current={selected || undefined}
-      >
-        <ScorePole score={l.score} verdict={l.verdict} />
+    <li className={`card${selected ? ' is-selected' : ''}${!l.active ? ' is-closed' : ''}`}>
+      <button className="card__open" onClick={() => onSelect(l.id)} aria-current={selected || undefined}>
+        <span className="card__thumb">
+          {l.image && imgOk ? (
+            <img src={l.image} alt="" loading="lazy" referrerPolicy="no-referrer" onError={() => setImgOk(false)} />
+          ) : (
+            <span className="card__nothumb" aria-hidden />
+          )}
+        </span>
         <span className="card__body">
-          <span className="card__where">
-            {l.district ?? 'Berlino'} {l.postal_code}
+          <span className="card__src">
             {isNew && <span className="tag tag--new">Nuovo</span>}
-            {mark && mark !== 'discarded' && <span className={`tag tag--${mark}`}>{MARK_LABEL[mark]}</span>}
-            {!l.active && <span className="tag">Forse scaduto</span>}
+            {!l.active && <span className="tag tag--closed">Chiuso</span>}
+            {l.source}, {ago(l.first_seen)}
           </span>
           <span className="card__title">{l.title}</span>
           <span className="card__facts">
-            {l.area_m2 != null && <span>{sqm(l.area_m2)}</span>}
-            {l.rent_eur != null && <span>{euro(l.rent_eur)}</span>}
-            {l.price_per_m2 != null && <span className="muted">{ppm(l.price_per_m2)}</span>}
+            {facts.map((f, i) => <span key={i} className={f ? '' : 'muted'}>{f ?? MISSING}</span>)}
             {l.ceiling_height_m != null && <span className="muted">soffitto {meters(l.ceiling_height_m)}</span>}
-            {l.area_m2 == null && l.rent_eur == null && <span className="muted">Metratura e prezzo su richiesta</span>}
           </span>
+          <span className="card__where">{l.district ?? 'Berlino'} {l.postal_code}</span>
         </span>
       </button>
+      <span className="card__actions">
+        <Heart on={favorite} onToggle={() => onFavorite(l.id)} />
+        <OpenLink url={l.url} source={l.source} />
+      </span>
     </li>
   )
 }

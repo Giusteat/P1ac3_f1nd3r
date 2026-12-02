@@ -1,22 +1,13 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
-import type { Dataset, Filters, Listing, SortKey } from './types'
-import { ago, isNew, useHashSelection, usePersonal } from './lib'
+import type { Dataset, Filters, Listing, SortKey, View } from './types'
+import { ago, isNew, isRelevant, useHashSelection, usePersonal } from './lib'
 import { ListingCard } from './components/ListingCard'
 import { MapView } from './components/MapView'
 import { Detail } from './components/Detail'
 
-const DEFAULT_FILTERS: Filters = {
-  district: 'all',
-  minScore: 0,
-  maxRent: null,
-  minArea: null,
-  show: 'all',
-  hideDiscarded: true,
-  sort: 'score',
-}
+const DEFAULT_FILTERS: Filters = { view: 'all', district: 'all', maxRent: null, minArea: null, sort: 'recent' }
 
 const SORTS: Record<SortKey, { label: string; fn: (a: Listing, b: Listing) => number }> = {
-  score: { label: 'Punteggio', fn: (a, b) => (b.score ?? 0) - (a.score ?? 0) },
   recent: { label: 'Più recenti', fn: (a, b) => (b.first_seen ?? '').localeCompare(a.first_seen ?? '') },
   rent: { label: 'Affitto più basso', fn: (a, b) => (a.rent_eur ?? 1e9) - (b.rent_eur ?? 1e9) },
   ppm: { label: '€/m² più basso', fn: (a, b) => (a.price_per_m2 ?? 1e9) - (b.price_per_m2 ?? 1e9) },
@@ -29,9 +20,9 @@ export default function App() {
   const [load, setLoad] = useState<LoadState>({ status: 'loading' })
   const [profileId, setProfileId] = useState<string>('pole')
   const [filters, setFilters] = useState<Filters>(DEFAULT_FILTERS)
-  const [view, setView] = useState<'list' | 'map'>('list')
+  const [mobileView, setMobileView] = useState<'list' | 'map'>('list')
   const [selectedId, select] = useHashSelection()
-  const { personal, setMark, setNote, markSeen } = usePersonal()
+  const { personal, toggleFavorite, setNote, markSeen } = usePersonal()
 
   useEffect(() => {
     fetch(`./listings.json?t=${Date.now()}`)
@@ -50,22 +41,34 @@ export default function App() {
 
   const data = load.status === 'ok' ? load.data : null
   const profile = data?.profiles[profileId]
-  const all = useMemo(() => (data?.listings ?? []).filter((l) => l.profile === profileId), [data, profileId])
+  const all = useMemo(
+    () => (data?.listings ?? []).filter((l) => l.profile === profileId && isRelevant(l)),
+    [data, profileId],
+  )
+
+  const counts = useMemo(
+    () => ({
+      all: all.filter((l) => l.active).length,
+      new: all.filter((l) => l.active && isNew(l, personal)).length,
+      favorites: all.filter((l) => personal.favorites[l.id]).length,
+      archive: all.filter((l) => !l.active).length,
+    }),
+    [all, personal],
+  )
 
   const visible = useMemo(() => {
     const f = filters
     return all
+      .filter((l) =>
+        f.view === 'archive' ? !l.active
+        : f.view === 'favorites' ? !!personal.favorites[l.id]
+        : f.view === 'new' ? l.active && isNew(l, personal)
+        : l.active,
+      )
       .filter((l) => f.district === 'all' || l.district === f.district)
-      .filter((l) => (l.score ?? 0) >= f.minScore)
       .filter((l) => f.maxRent == null || l.rent_eur == null || l.rent_eur <= f.maxRent)
       .filter((l) => f.minArea == null || l.area_m2 == null || l.area_m2 >= f.minArea)
-      .filter((l) => !(f.hideDiscarded && personal.marks[l.id] === 'discarded'))
-      .filter((l) =>
-        f.show === 'saved' ? !!personal.marks[l.id] && personal.marks[l.id] !== 'discarded'
-        : f.show === 'new' ? isNew(l, personal)
-        : true,
-      )
-      .sort((a, b) => Number(!a.active) - Number(!b.active) || SORTS[f.sort].fn(a, b))
+      .sort(SORTS[f.sort].fn)
   }, [all, filters, personal])
 
   const selected = useMemo(() => all.find((l) => l.id === selectedId) ?? null, [all, selectedId])
@@ -74,15 +77,11 @@ export default function App() {
   }, [selected, markSeen])
 
   const districts = profile ? Object.keys(profile.postal_codes) : []
-  const counts = useMemo(() => {
-    const good = all.filter((l) => (l.score ?? 0) >= 60 && l.active).length
-    const fresh = all.filter((l) => isNew(l, personal)).length
-    return { good, fresh }
-  }, [all, personal])
-
   const set = useCallback(<K extends keyof Filters>(k: K, v: Filters[K]) => setFilters((f) => ({ ...f, [k]: v })), [])
   const onSelect = useCallback((id: string) => select(id), [select])
   const closeDetail = useCallback(() => select(null), [select])
+  const pinNew = useCallback((l: Listing) => l.active && isNew(l, personal), [personal])
+  const pinFav = useCallback((l: Listing) => !!personal.favorites[l.id], [personal])
 
   if (load.status === 'loading') return <div className="splash">Carico gli annunci…</div>
   if (load.status === 'error')
@@ -93,8 +92,22 @@ export default function App() {
       </div>
     )
 
+  const VIEWS: { id: View; label: string; n: number }[] = [
+    { id: 'all', label: 'Tutti', n: counts.all },
+    { id: 'new', label: 'Nuovi', n: counts.new },
+    { id: 'favorites', label: 'Preferiti', n: counts.favorites },
+    { id: 'archive', label: 'Archivio', n: counts.archive },
+  ]
+
+  const emptyText: Record<View, string> = {
+    all: 'Nessun annuncio con questi filtri.',
+    new: 'Hai già aperto tutti gli annunci. I nuovi arrivano 4 volte al giorno.',
+    favorites: 'Nessun preferito. Tocca il cuore su un annuncio per salvarlo qui.',
+    archive: 'Nessun annuncio chiuso per ora. Quando un annuncio viene tolto dal sito resta qui, con il suo prezzo.',
+  }
+
   return (
-    <div className={`app view-${view}${selected ? ' has-detail' : ''}`}>
+    <div className={`app view-${mobileView}${selected ? ' has-detail' : ''}`}>
       <header className="top">
         <div className="brand">
           <h1>Place Finder</h1>
@@ -106,35 +119,29 @@ export default function App() {
             <span className="profile">{profile?.name}</span>
           )}
         </div>
-        <p className="status">
-          {counts.good} spazi promettenti{counts.fresh ? `, ${counts.fresh} nuovi per te` : ''}. Agente aggiornato {ago(data!.meta.updated_at)}.
-        </p>
+        <p className="status">Locali in affitto a {districts.join(', ')}. Aggiornato {ago(data!.meta.updated_at)}.</p>
       </header>
 
       <nav className="filters" aria-label="Filtri">
-        <div className="chips" role="group" aria-label="Zona">
-          {['all', ...districts].map((d) => (
-            <button key={d} className={filters.district === d ? 'is-on' : ''} aria-pressed={filters.district === d} onClick={() => set('district', d)}>
-              {d === 'all' ? 'Tutte le zone' : d}
+        <div className="tabs" role="tablist" aria-label="Elenco">
+          {VIEWS.map((v) => (
+            <button
+              key={v.id}
+              role="tab"
+              aria-selected={filters.view === v.id}
+              className={filters.view === v.id ? 'is-on' : ''}
+              onClick={() => set('view', v.id)}
+            >
+              {v.label} <span className="tabs__n">{v.n}</span>
             </button>
           ))}
         </div>
         <div className="controls">
           <label>
-            <span>Mostra</span>
-            <select value={filters.show} onChange={(e) => set('show', e.target.value as Filters['show'])}>
-              <option value="all">Tutti</option>
-              <option value="new">Nuovi per me</option>
-              <option value="saved">I miei (salvati, contattati, visite)</option>
-            </select>
-          </label>
-          <label>
-            <span>Punteggio minimo</span>
-            <select value={filters.minScore} onChange={(e) => set('minScore', Number(e.target.value))}>
-              <option value={0}>Qualsiasi</option>
-              <option value={40}>40+</option>
-              <option value={60}>60+ promettenti</option>
-              <option value={80}>80+ da vedere</option>
+            <span>Zona</span>
+            <select value={filters.district} onChange={(e) => set('district', e.target.value)}>
+              <option value="all">Tutte</option>
+              {districts.map((d) => <option key={d} value={d}>{d}</option>)}
             </select>
           </label>
           <label>
@@ -157,20 +164,17 @@ export default function App() {
               {Object.entries(SORTS).map(([k, s]) => <option key={k} value={k}>{s.label}</option>)}
             </select>
           </label>
-          <label className="check">
-            <input type="checkbox" checked={!filters.hideDiscarded} onChange={(e) => set('hideDiscarded', !e.target.checked)} />
-            <span>Mostra scartati</span>
-          </label>
         </div>
       </nav>
 
       <main className="body">
         <section className="list-pane" aria-label="Annunci">
-          <p className="count">{visible.length === all.length ? `${all.length} annunci` : `${visible.length} di ${all.length} annunci`}</p>
           {visible.length === 0 ? (
             <div className="empty">
-              <p>Nessuno spazio con questi filtri.</p>
-              <button className="btn" onClick={() => setFilters(DEFAULT_FILTERS)}>Togli i filtri</button>
+              <p>{emptyText[filters.view]}</p>
+              {(filters.district !== 'all' || filters.maxRent || filters.minArea) && (
+                <button className="btn" onClick={() => setFilters((f) => ({ ...DEFAULT_FILTERS, view: f.view }))}>Togli i filtri</button>
+              )}
             </div>
           ) : (
             <ul className="cards">
@@ -179,9 +183,10 @@ export default function App() {
                   key={l.id}
                   listing={l}
                   selected={l.id === selectedId}
-                  isNew={isNew(l, personal)}
-                  mark={personal.marks[l.id]}
+                  isNew={l.active && isNew(l, personal)}
+                  favorite={!!personal.favorites[l.id]}
                   onSelect={onSelect}
+                  onFavorite={toggleFavorite}
                 />
               ))}
             </ul>
@@ -189,13 +194,18 @@ export default function App() {
         </section>
 
         <section className="map-pane" aria-label="Mappa">
-          <MapView listings={visible} selected={selected} onSelect={onSelect} visibleKey={`${view}-${!!selected}`} />
+          <MapView
+            listings={visible}
+            selected={selected}
+            onSelect={onSelect}
+            visibleKey={`${mobileView}-${!!selected}`}
+            isNew={pinNew}
+            isFavorite={pinFav}
+          />
           <div className="legend" aria-hidden>
-            <span className="v-top">80+</span>
-            <span className="v-buono">60+</span>
-            <span className="v-forse">40+</span>
-            <span className="v-no">sotto</span>
-            <span className="legend__approx">tratteggio: zona approssimativa</span>
+            <span className="lg lg--new">Nuovo</span>
+            <span className="lg lg--fav">Preferito</span>
+            <span className="lg">Già visto</span>
           </div>
         </section>
 
@@ -203,9 +213,9 @@ export default function App() {
           <aside className="detail-pane">
             <Detail
               listing={selected}
-              mark={personal.marks[selected.id]}
+              favorite={!!personal.favorites[selected.id]}
               note={personal.notes[selected.id] ?? ''}
-              onMark={(m) => setMark(selected.id, m)}
+              onFavorite={() => toggleFavorite(selected.id)}
               onNote={(n) => setNote(selected.id, n)}
               onClose={closeDetail}
             />
@@ -214,8 +224,8 @@ export default function App() {
       </main>
 
       <div className="switch" role="group" aria-label="Vista">
-        <button className={view === 'list' ? 'is-on' : ''} aria-pressed={view === 'list'} onClick={() => setView('list')}>Lista</button>
-        <button className={view === 'map' ? 'is-on' : ''} aria-pressed={view === 'map'} onClick={() => setView('map')}>Mappa</button>
+        <button className={mobileView === 'list' ? 'is-on' : ''} aria-pressed={mobileView === 'list'} onClick={() => setMobileView('list')}>Lista</button>
+        <button className={mobileView === 'map' ? 'is-on' : ''} aria-pressed={mobileView === 'map'} onClick={() => setMobileView('map')}>Mappa</button>
       </div>
     </div>
   )
