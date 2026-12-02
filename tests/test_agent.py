@@ -201,7 +201,7 @@ def test_liveness(monkeypatch):
     answers = {
         gone404.url: (404, gone404.url, ""),
         redirected.url: (200, "https://www.kleinanzeigen.de/s-gewerbeimmobilien/berlin/c277l3331", "<html>"),
-        alive.url: (200, alive.url, "<html>Kaltmiete 1.200 €</html>"),
+        alive.url: (200, alive.url, "<html><title>Laden</title><h1>Laden</h1><p>Ähnliche Anzeige nicht mehr verfügbar</p></html>"),
         blocked.url: (403, blocked.url, ""),
     }
     monkeypatch.setattr(liveness, "probe", lambda url: answers[url])

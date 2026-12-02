@@ -4,6 +4,8 @@ from __future__ import annotations
 import logging
 import re
 
+from selectolax.lexbor import LexborHTMLParser
+
 from .models import Listing
 from .net import probe
 
@@ -26,7 +28,15 @@ def is_gone(status: int | str, final_url: str, text: str, listing: Listing) -> b
         ad_id = listing.id[3:]
         if not re.search(rf"/{re.escape(ad_id)}(?:-|$|\?)", final_url):  # rimandato alla ricerca: annuncio tolto
             return True
-    return bool(GONE_TEXT.search(text[:200_000]))
+    # Solo titolo e intestazione della pagina: le stesse frasi compaiono anche altrove nel sito
+    tree = LexborHTMLParser(text or "")
+    head = " ".join(
+        n.text(separator=" ") for n in tree.css("title, h1") if n is not None
+    )
+    og = tree.css_first('meta[property="og:title"]')
+    if og:
+        head += " " + (og.attributes.get("content") or "")
+    return bool(GONE_TEXT.search(head))
 
 
 def check(listings: list[Listing], seen_ids: set[str], limit: int) -> dict:

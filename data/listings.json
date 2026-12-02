@@ -3277,7 +3277,7 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": false
+   "active": true
   },
   {
    "id": "web-vonpoll",
@@ -3333,7 +3333,7 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": false
+   "active": true
   },
   {
    "id": "ka-3519991360",
@@ -3389,7 +3389,7 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": false
+   "active": true
   },
   {
    "id": "ka-3510590223",
@@ -3445,7 +3445,7 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": false
+   "active": true
   },
   {
    "id": "ka-3482074937",
@@ -3501,7 +3501,7 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": false
+   "active": true
   },
   {
    "id": "ka-3471991042",
@@ -3556,7 +3556,7 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": false
+   "active": true
   },
   {
    "id": "ka-3477047033",
@@ -3610,7 +3610,7 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": false
+   "active": true
   },
   {
    "id": "web-strelitzer2",
@@ -3666,7 +3666,7 @@
    "analysis_version": 1,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": false
+   "active": true
   },
   {
    "id": "ka-3580098018",
@@ -3722,7 +3722,7 @@
    "analysis_version": 1,
    "first_seen": "2026-11-30T16:12:33+00:00",
    "last_seen": "2026-12-02T23:06:48+00:00",
-   "active": false
+   "active": true
   },
   {
    "id": "ka-3580118058",
@@ -3778,7 +3778,7 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
    "last_seen": "2026-12-02T23:06:48+00:00",
-   "active": false
+   "active": true
   },
   {
    "id": "ka-3580113736",
@@ -3824,7 +3824,7 @@
    "analysis_version": 1,
    "first_seen": "2026-11-30T16:12:33+00:00",
    "last_seen": "2026-12-01T07:45:22+00:00",
-   "active": false
+   "active": true
   }
  ]
 }
