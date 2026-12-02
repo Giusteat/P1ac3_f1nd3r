@@ -1,15 +1,15 @@
 {
  "meta": {
-  "updated_at": "2026-12-01T07:50:43+00:00",
+  "updated_at": "2026-12-02T09:08:01+00:00",
   "last_run": {
-   "at": "2026-12-01T07:50:43+00:00",
+   "at": "2026-12-02T09:08:01+00:00",
    "profiles": [
     {
      "profile": "pole",
-     "found": 50,
-     "new": 1,
-     "seen_again": 45,
-     "upgraded_by_ai": 14
+     "found": 53,
+     "new": 6,
+     "seen_again": 41,
+     "upgraded_by_ai": 9
     }
    ],
    "expired": 0,
@@ -17,7 +17,7 @@
    "ai_model": "openai/gpt-oss-120b",
    "ai_configured": true,
    "http": {
-    "www.kleinanzeigen.de 200": 29,
+    "www.kleinanzeigen.de 200": 36,
     "html.duckduckgo.com 202": 5
    },
    "notes": []
@@ -104,7 +104,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich sehr für das sanierte Altbau‑Ladenlokal nahe Arnimplatz. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -202,7 +202,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich sehr für die Altbau‑Räumlichkeiten in der Christburger Straße 48. Könnten wir einen Besichtigungstermin vereinbaren, um insbesondere die Deckenhöhe und die Tragfähigkeit für Pole‑Dance‑Ausrüstung zu prüfen?\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:56:09+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -251,7 +251,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für die 84 m² Einheit in der Alten Jakobstraße 10179. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:57:35+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -300,7 +300,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich sehr für die Ladenfläche in der Winsstraße 42. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:03:55+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -398,7 +398,7 @@
    "contact_message_de": "Guten Tag,\nich interessiere mich sehr für die Gewerbefläche im Arnimkiez (179 m²). Könnten wir einen Besichtigungstermin vereinbaren? Bitte teilen Sie mir mögliche Termine mit.\nVielen Dank und freundliche Grüße,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:57:13+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -447,7 +447,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Altbau‑Gewerbefläche in der Greifenhagener Straße 52. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:57:56+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -496,7 +496,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die 125 m² große Laden-/Praxisfläche in der Schönhauser Allee. Könnten wir einen Besichtigungstermin vereinbaren, um die Eignung für ein Pole‑Dance‑Studio zu prüfen?\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:05:21+00:00",
-   "last_seen": "2026-12-01T07:45:44+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -545,7 +545,7 @@
    "contact_message_de": "Guten Tag,\nich interessiere mich sehr für die Gewerbefläche in der Schönhauser Allee. Könnten Sie mir bitte weitere Details zur Deckenhöhe, den Sanitäreinrichtungen und den Nutzungsmöglichkeiten für ein Pole-Dance-Studio zusenden? Gerne würde ich einen Besichtigungstermin vereinbaren.\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:08:14+00:00",
-   "last_seen": "2026-12-01T07:45:44+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -696,6 +696,55 @@
    "active": true
   },
   {
+   "id": "web-vonpoll",
+   "url": "https://www.von-poll.com/de/expose/3100065793",
+   "source": "von Poll",
+   "title": "Locale commerciale 152 m² in Mitte (ex gastronomia)",
+   "profile": "pole",
+   "postal_code": "10119",
+   "district": "Mitte",
+   "address": null,
+   "area_m2": 152,
+   "rent_eur": 3192,
+   "rent_type": "kalt",
+   "price_per_m2": 21.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": true,
+   "image": null,
+   "description": "Ladenlokal 152 m² in Mitte (ex Gastronomie) | Vielseitig nutzbares Ladenlokal ca. 152 m² in gefragter Lage von Berlin-Mitte, derzeit gastronomisch genutzt. Mietpreis 3.192 €. Provision 3 Nettokaltmieten zzgl. USt.",
+   "lat": 52.5334453125,
+   "lng": 13.40428125,
+   "location_precise": false,
+   "score": 65,
+   "verdict": "buono",
+   "summary": "Locale di 152 m² in zona centrale di Mitte, affitto 3.192 €/mese, adatto per uno studio di pole dance se l’altezza del soffitto e la struttura lo consentono.",
+   "pros": [
+    "Superficie adeguata (152 m²)",
+    "Affitto entro il budget",
+    "Posizione centrale a Mitte",
+    "Attualmente ex gastronomia, spazio aperto"
+   ],
+   "cons": [
+    "Altezza soffitto non specificata (critica)",
+    "Nessuna informazione su piano o presenza di colonne",
+    "Servizi (WC, doccia) non menzionati",
+    "Possibile necessità di cambio destinazione d'uso"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Ladenlokal?",
+    "Ist das Objekt im Erdgeschoss oder gibt es einen Innenhof/Zugang?",
+    "Sind tragende Decken oder die Möglichkeit für freistehende Pole vorhanden?",
+    "Ist eine Nutzungsänderung zu Sport/Freizeit ohne großen Aufwand möglich?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Ladenlokal in der Mitte (152 m²). Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": true
+  },
+  {
    "id": "ka-3562604588",
    "url": "https://www.kleinanzeigen.de/s-anzeige/petersburger-str-67-ihre-idee-werkstatt-atelier-m-ladenbereich-wohn-und-geschaeftshaus-ab-/3562604588-277-3351",
    "source": "Kleinanzeigen",
@@ -741,7 +790,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\n\nich interessiere mich sehr für die Gewerbefläche in der Petersburger Str. 67 (126,38 m²). Könnten wir bitte einen Besichtigungstermin vereinbaren? Ich würde gern mehr über die Deckenhöhe, die Etage und mögliche Schallschutzmaßnahmen erfahren.\n\nVielen Dank und freundliche Grüße,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -935,50 +984,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich sehr für die Ladenfläche in Mitte (132 m², 10117). Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:09:13+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
-   "active": true
-  },
-  {
-   "id": "web-vonpoll",
-   "url": "https://www.von-poll.com/de/expose/3100065793",
-   "source": "von Poll",
-   "title": "Ladenlokal 152 m² in Mitte (ex Gastronomie)",
-   "profile": "pole",
-   "postal_code": "10119",
-   "district": "Mitte",
-   "address": null,
-   "area_m2": 152,
-   "rent_eur": 3192,
-   "rent_type": null,
-   "price_per_m2": 21.0,
-   "available_from": null,
-   "floor": null,
-   "ceiling_height_m": null,
-   "commission": null,
-   "image": null,
-   "description": "Ladenlokal 152 m² in Mitte (ex Gastronomie) | Vielseitig nutzbares Ladenlokal ca. 152 m² in gefragter Lage von Berlin-Mitte, derzeit gastronomisch genutzt. Mietpreis 3.192 €. Provision 3 Nettokaltmieten zzgl. USt.",
-   "lat": 52.5334453125,
-   "lng": 13.40428125,
-   "location_precise": false,
-   "score": 53,
-   "verdict": "forse",
-   "summary": null,
-   "pros": [
-    "Metratura giusta: 152 m²"
-   ],
-   "cons": [
-    "Altezza del soffitto da verificare"
-   ],
-   "questions_de": [
-    "Wie hoch ist die Decke (lichte Raumhöhe)?",
-    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
-    "Wie hoch sind die Nebenkosten?",
-    "Ab wann ist die Fläche verfügbar?"
-   ],
-   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
-   "analyzed_by": "regole",
-   "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -1027,47 +1033,52 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für den Tanzraum in der Erich-Nehlhans-Str. 19. Könnten Sie mir bitte die Deckenhöhe mitteilen und ob eine langfristige Anmietung mit monatlicher Miete möglich ist? Außerdem würde ich gern wissen, ob Pole‑Fitness dort eingerichtet werden darf. Vielen Dank! [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
-   "id": "ka-3477047033",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/60m-in-zentraler-lage-in-berlin-prenzlauer-berg-zu-vermieten-keine-gastro-kein-spaetie-moeglich-/3477047033-277-3492",
+   "id": "ka-3471991042",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ladenlokal-in-gefragter-kiezlage/3471991042-277-3491",
    "source": "Kleinanzeigen",
-   "title": "60 m² Gewerbe in der Greifswalder Straße",
+   "title": "Locale commerciale 60 m² in zona richiesta",
    "profile": "pole",
-   "postal_code": "10405",
+   "postal_code": "10437",
    "district": "Prenzlauer Berg",
-   "address": "Greifswalder Straße",
-   "area_m2": 59.2,
-   "rent_eur": 1480,
-   "rent_type": null,
-   "price_per_m2": 25.0,
+   "address": null,
+   "area_m2": 60,
+   "rent_eur": 2970,
+   "rent_type": "kalt",
+   "price_per_m2": 49.5,
    "available_from": null,
    "floor": null,
    "ceiling_height_m": null,
    "commission": null,
    "image": null,
-   "description": "60 m² Gewerbe in der Greifswalder Straße | 60 m² in zentraler Lage zu vermieten. Keine Gastro, kein Späti möglich. 1.480 €.",
-   "lat": 52.533082031250004,
-   "lng": 13.427277343750001,
+   "description": "Ladenlokal in gefragter Kiezlage | Ladenlokal 60 m² in gefragter Kiezlage, 2.970 €.",
+   "lat": 52.545914062499996,
+   "lng": 13.4145078125,
    "location_precise": false,
-   "score": 37,
+   "score": 35,
    "verdict": "no",
-   "summary": null,
-   "pros": [],
+   "summary": "Locale di 60 m² in zona centrale, ma troppo piccolo e mancano informazioni cruciali come l’altezza del soffitto e la presenza di servizi adeguati per uno studio di pole dance.",
+   "pros": [
+    "Posizione molto richiesta",
+    "Affitto entro il budget"
+   ],
    "cons": [
-    "Piccolo: 59 m²",
-    "Altezza del soffitto da verificare"
+    "Superficie inferiore al minimo richiesto (70 m²)",
+    "Altezza soffitto non specificata (critica)",
+    "Possibili limitazioni di rumore su piani superiori",
+    "Mancano dettagli su servizi (WC, doccia)"
    ],
    "questions_de": [
-    "Wie hoch ist die Decke (lichte Raumhöhe)?",
-    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
-    "Wie hoch sind die Nebenkosten?",
-    "Ab wann ist die Fläche verfügbar?"
+    "Wie hoch ist die Deckenhöhe im Objekt?",
+    " Gibt es ein separates WC und ggf. eine Dusche?",
+    " Auf welchem Stockwerk befindet sich das Ladenlokal?",
+    " Ist das Objekt für sportliche Aktivitäten (z.B. Pole Dance) nutzbar bzw. ist eine Nutzungsänderung möglich?"
    ],
-   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
-   "analyzed_by": "regole",
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Ladenlokal in der Kiezlage (PLZ 10437). Könnten Sie mir bitte weitere Details zusenden und einen Besichtigungstermin vereinbaren? Vielen Dank! [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
    "active": true
@@ -1118,55 +1129,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\n\nich interessiere mich für die Gewerbefläche in der Liselotte-Herrmann-Straße 6 und würde gerne einen Besichtigungstermin vereinbaren. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zu möglichen Umbaumaßnahmen für ein Pole‑Dance‑Studio mitteilen?\n\nVielen Dank und freundliche Grüße,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:07:31+00:00",
-   "last_seen": "2026-12-01T07:45:44+00:00",
-   "active": true
-  },
-  {
-   "id": "ka-3443844075",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/triple-aaa-lage-grossflaechiges-eck-ladengeschaeft-19m-fensterfront-in-aaa-kundenlauflage-in-mitte/3443844075-277-3520",
-   "source": "Kleinanzeigen",
-   "title": "Triple AAA Lage - Großflächiges Eck-Ladengeschäft, 19m Fensterfront in AAA Kundenlauflage in Mitte",
-   "profile": "pole",
-   "postal_code": "10117",
-   "district": "Mitte",
-   "address": "10117 Berlin - Mitte",
-   "area_m2": 310.87,
-   "rent_eur": 20050.0,
-   "rent_type": null,
-   "price_per_m2": 64.5,
-   "available_from": null,
-   "floor": null,
-   "ceiling_height_m": null,
-   "commission": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48beffcc-7ce8-4dc4-ada4-fa5eef0f03c5?rule=$_59.AUTO",
-   "description": "Triple AAA Lage - Großflächiges Eck-Ladengeschäft, 19m Fensterfront in AAA Kundenlauflage in Mitte | Exklusiver Standort , Shopping- und Einkaufsmeile mit extrem hoher Kundenfrequenz im erweiterten Umfeld S-Bahn Friedrichstraße. Dieses gepflegte Ladenlokal im Erdgeschoss überzeugt durch seine hochwertige Ausstattung und bietet eine erstklassige G... |  Exklusiver Standort , Shopping- und Einkaufsmeile mit extrem hoher Kundenfrequenz im erweiterten... 310,87 m² 20.050 € QUINZZ. GmbH | 20.050 € | Beschreibung Exklusiver Standort , Shopping- und Einkaufsmeile mit extrem hoher Kundenfrequenz im erweiterten Umfeld S-Bahn Friedrichstraße. Dieses gepflegte Ladenlokal im Erdgeschoss überzeugt durch seine hochwertige Ausstattung und bietet eine erstklassige Grundlage für Ihr Geschäftskonzept in einer der dynamischsten Städte Europas. Die Räumlichkeiten haben eine Fensterfront von 19m über Eck. Sie befinden sich in einem sehr guten Zustand und sind sofort bezugsfertig. Die gehobene Ausstattung des Ladenlokals setzt klare Maßstäbe: Eine durchdachte Raumaufteilung schaffen ein ansprechendes Ambiente, das sowohl Kunden als auch Mitarbeiter begeistert. Große Schaufensterflächen sorgen für optimale Präsentationsmöglichkeiten und eine einladende Außenwirkung. Die Beheizung erfolgt über das zuverlässige und umweltbewusste Fernwärmenetz Berlins, was nicht nur für angenehme Temperaturen das ganze Jahr über sorgt, sondern auch den Betrieb besonders komfortabel und planungssicher macht. Lästige Wartungsarbeiten an einer eigenen Heizungsanlage entfallen damit vollständig. Die Erdgeschosslage bietet barrierefreien Zugang und eine hervorragende Sichtbarkeit für Laufkundschaft – ideale Voraussetzungen für eine Vielzahl von Nutzungskonzepten, ob Einzelhandel oder Dienstleistung. Berlin als Standort verspricht dabei ein starkes und vielfältiges Kundenpotenzial in einem lebendigen städtischen Umfeld. Kommen Sie vorbei und verschaffen Sie sich einen persönlichen Eindruck von dieser spannenden Fläche. # Ausstattung Highlights: Ca. 310,87 m² Gesamtfläche Erdgeschoss ca.137,66 m² Großzügige Schaufensterfronten mit hoher Werbewirkung. Ca. 4 Meter Deckenhöhe im Erdgeschoss. Obergeschoss ca.173 m² Von dieser Fläche können ca. 100qm als Verkaufsfläche genutzt werden, welche über eine Treppe zu erreichen ist. Die Treppe ist zurzeit mit Rigips verkleidet und muss durch den Mieter selbst gestaltet werden. Im 1.OG gibt es des Weiteren ein Büro und Platz für eine mögliche Teeküche und ein WC. Est",
-   "lat": 52.51784375,
-   "lng": 13.392468749999999,
-   "location_precise": false,
-   "score": 33,
-   "verdict": "no",
-   "summary": null,
-   "pros": [
-    "Loft: spazi aperti e soffitti alti",
-    "Soffitti alti citati",
-    "Piano terra o seminterrato"
-   ],
-   "cons": [
-    "Molto grande: 311 m²",
-    "Sopra il budget: 20.050 €",
-    "Caro: 64,5 €/m²",
-    "Altezza del soffitto da verificare"
-   ],
-   "questions_de": [
-    "Wie hoch ist die Decke (lichte Raumhöhe)?",
-    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
-    "Wie hoch sind die Nebenkosten?",
-    "Ab wann ist die Fläche verfügbar?"
-   ],
-   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
-   "analyzed_by": "regole",
-   "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -1263,7 +1226,7 @@
    "contact_message_de": "Guten Tag,\nich interessiere mich für das Gewerbeobjekt in Prenzlauer Berg (140 m², Warmmiete 2.296 €). Könnten Sie mir bitte weitere Details zur Deckenhöhe, zur Möglichkeit von Pole-Installationen und zu den vorhandenen Sanitären zusenden? Ich würde das Objekt gern besichtigen.\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:05:06+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:28+00:00",
    "active": true
   },
   {
@@ -1312,7 +1275,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\n\nich interessiere mich für die 74 m² Büro-/Praxisfläche in Berlin-Mitte (PLZ 10115). Könnten Sie mir bitte weitere Details zur Deckenhöhe, Tragfähigkeit und Möglichkeiten einer Nutzungsänderung zum Sport/Freizeit‑Bereich zukommen lassen? Ich würde die Räumlichkeiten gern besichtigen.\n\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:04:59+00:00",
-   "last_seen": "2026-12-01T07:45:44+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -1359,7 +1322,55 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Bürofläche in 10117 Berlin. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:06:47+00:00",
-   "last_seen": "2026-12-01T07:45:44+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3477047033",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/60m-in-zentraler-lage-in-berlin-prenzlauer-berg-zu-vermieten-keine-gastro-kein-spaetie-moeglich-/3477047033-277-3492",
+   "source": "Kleinanzeigen",
+   "title": "60 m² Gewerbe in Greifswalder Straße",
+   "profile": "pole",
+   "postal_code": "10405",
+   "district": "Prenzlauer Berg",
+   "address": "Greifswalder Straße",
+   "area_m2": 59.2,
+   "rent_eur": 1480,
+   "rent_type": "kalt",
+   "price_per_m2": 25.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": null,
+   "description": "60 m² Gewerbe in der Greifswalder Straße | 60 m² in zentraler Lage zu vermieten. Keine Gastro, kein Späti möglich. 1.480 €.",
+   "lat": 52.533082031250004,
+   "lng": 13.427277343750001,
+   "location_precise": false,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Locale commerciale di 59 m² in zona centrale, ma troppo piccolo e senza informazioni sull’altezza del soffitto, indispensabili per uno studio di pole dance.",
+   "pros": [
+    "Prezzo di affitto molto basso",
+    "Posizione centrale nel quartiere Prenzlauer Berg",
+    "Facile accesso con i mezzi pubblici"
+   ],
+   "cons": [
+    "Superficie inferiore al minimo richiesto (70 m²)",
+    "Altezza del soffitto non indicata (probabile insufficiente)",
+    "Nessuna indicazione su servizi igienici o spogliatoi",
+    "Possibile restrizione d'uso (esclusi gastro e Späti)"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Raum?",
+    "Gibt es sanitäre Einrichtungen (WC, Dusche) im Objekt?",
+    "Ist eine Nutzungsänderung zu \"Sport/Freizeit\" möglich?",
+    "Wie ist die Bodenbeschaffenheit (z. B. Holz/Parquet)?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das 60 m² Gewerbeobjekt in der Greifswalder Straße. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-11-30T15:37:26+00:00",
    "active": true
   },
   {
@@ -1457,7 +1468,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Gewerbefläche am Rosa-Luxemburg-Platz für ein Pole‑Dance‑Studio. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -1506,7 +1517,7 @@
    "contact_message_de": "Sehr geehrte Frau Anna, ich interessiere mich für Ihr Atelier in Prenzlauer Berg und würde gerne mehr über die Möglichkeiten einer Nutzung für ein Pole‑Dance‑Studio erfahren. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:55:05+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -1554,7 +1565,7 @@
    "contact_message_de": "Hallo Mica und Max, ich interessiere mich für Ihr Studio und würde gern einen Besichtigungstermin vereinbaren, um die Raumhöhe und die Möglichkeiten für Pole‑Fitness zu prüfen. Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:55:47+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -1603,7 +1614,7 @@
    "contact_message_de": "Hallo Bianca, ich interessiere mich für den Kursraum in der 10115. Könnten Sie mir bitte weitere Details zur Deckenhöhe, zum Stockwerk und zu den sanitären Einrichtungen mitteilen? Ich würde gern einen Besichtigungstermin vereinbaren. Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:56:30+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -1701,7 +1712,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Ladenfläche in der Schröderstraße 10115. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:59:43+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -1748,7 +1759,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Ladenfläche in Mitte (10117) mit 107 m². Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:00:04+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -1797,7 +1808,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für den Flexspace in Friedrichshain. Könnten Sie mir bitte weitere Details zu Deckenhöhe, Mietpreis und möglichen Nutzungsänderungen zukommen lassen? Ich würde gern einen Besichtigungstermin vereinbaren.\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:04:38+00:00",
-   "last_seen": "2026-12-01T07:45:44+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -1846,7 +1857,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Praxisfläche in der Friedenstraße 10249. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:05:43+00:00",
-   "last_seen": "2026-12-01T07:45:44+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -1894,7 +1905,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\n\nich interessiere mich für die von Ihnen angebotene Büro- & Praxisfläche (ca. 268 m²) im 2. Obergeschoss, 10117 Berlin. Könnten Sie mir bitte weitere Details zur Deckenhöhe, Tragfähigkeit für Pole und zur Möglichkeit einer Nutzungsänderung zum Sport/Freizeit geben? Ich würde die Fläche gern besichtigen.\n\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:06:26+00:00",
-   "last_seen": "2026-12-01T07:45:44+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -1942,7 +1953,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für Ihr Büro in der Greifswalder Straße 33a. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:07:52+00:00",
-   "last_seen": "2026-12-01T07:45:44+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -1990,7 +2001,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Gewerbeimmobilie in der 10439. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:08:35+00:00",
-   "last_seen": "2026-12-01T07:45:44+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -2043,140 +2054,6 @@
    "active": true
   },
   {
-   "id": "ka-3471991042",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/ladenlokal-in-gefragter-kiezlage/3471991042-277-3491",
-   "source": "Kleinanzeigen",
-   "title": "Ladenlokal in gefragter Kiezlage",
-   "profile": "pole",
-   "postal_code": "10437",
-   "district": "Prenzlauer Berg",
-   "address": null,
-   "area_m2": 60,
-   "rent_eur": 2970,
-   "rent_type": null,
-   "price_per_m2": 49.5,
-   "available_from": null,
-   "floor": null,
-   "ceiling_height_m": null,
-   "commission": null,
-   "image": null,
-   "description": "Ladenlokal in gefragter Kiezlage | Ladenlokal 60 m² in gefragter Kiezlage, 2.970 €.",
-   "lat": 52.545914062499996,
-   "lng": 13.4145078125,
-   "location_precise": false,
-   "score": 29,
-   "verdict": "no",
-   "summary": null,
-   "pros": [],
-   "cons": [
-    "Piccolo: 60 m²",
-    "Caro: 49,5 €/m²",
-    "Altezza del soffitto da verificare"
-   ],
-   "questions_de": [
-    "Wie hoch ist die Decke (lichte Raumhöhe)?",
-    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
-    "Wie hoch sind die Nebenkosten?",
-    "Ab wann ist die Fläche verfügbar?"
-   ],
-   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
-   "analyzed_by": "regole",
-   "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-11-30T15:37:26+00:00",
-   "active": true
-  },
-  {
-   "id": "ka-3583181931",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/765-m-ab-23-50-m-flaeche-fuer-praxis-oder-studio-in-berlin/3583181931-277-3354",
-   "source": "Kleinanzeigen",
-   "title": "765 m² ab 23,50 €/m² | Fläche für Praxis oder Studio in Berlin",
-   "profile": "pole",
-   "postal_code": "10243",
-   "district": "Friedrichshain",
-   "address": "10243 Friedrichshain-Kreuzberg - Friedrichshain",
-   "area_m2": 330.0,
-   "rent_eur": 7755,
-   "rent_type": null,
-   "price_per_m2": 23.5,
-   "available_from": null,
-   "floor": null,
-   "ceiling_height_m": null,
-   "commission": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d2/d2349481-ba3f-499f-b623-3d4ea9e23b08?rule=$_59.AUTO",
-   "description": "765 m² ab 23,50 €/m² | Fläche für Praxis oder Studio in Berlin | Weitere Angaben: - Verfügbar ab: Kurzfristig - Bürofläche: ca. 765 m² Lagebeschreibung: Entfernungen: Flughafen 23,7 km Fernbahnhof 0,3 km Bus 1,4 km |  Weitere Angaben: - Verfügbar ab: Kurzfristig - Bürofläche: ca. 765... 5.330 m² · 23,50 €/m² VB J+J Struktur GmbH | VB | Art Mieten | Fläche 5.330 m² | Objektart Büros & Praxen | Etage 5 | Etagen 7 | Quadratmeterpreis 23,50 €/m² | Nebenkosten 6 € | Provision Provisionsfrei | Beschreibung # Weitere Angaben - Verfügbar ab: Kurzfristig - Bürofläche: ca. 765 m² # Lagebeschreibung Entfernungen: Flughafen 23,7 km Fernbahnhof 0,3 km Bus 1,4 km Anbieter-Objekt-ID: 2 * window.adMarkdownViewer.render({ markdownSourceElementId: \"viewad-description-text\", postProcessParagraphs: false });",
-   "lat": 52.51499609375,
-   "lng": 13.437730468749999,
-   "location_precise": false,
-   "score": 28,
-   "verdict": "no",
-   "summary": null,
-   "pros": [
-    "Studio/atelier: spazio aperto",
-    "Senza provvigione"
-   ],
-   "cons": [
-    "Molto grande: 330 m²",
-    "Sopra il budget: 7.755 €",
-    "Altezza del soffitto da verificare"
-   ],
-   "questions_de": [
-    "Wie hoch ist die Decke (lichte Raumhöhe)?",
-    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
-    "Wie hoch sind die Nebenkosten?",
-    "Ab wann ist die Fläche verfügbar?"
-   ],
-   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
-   "analyzed_by": "regole",
-   "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-01T07:45:44+00:00",
-   "active": true
-  },
-  {
-   "id": "ka-3534256804",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/buero-loft-mit-besonderem-flair/3534256804-277-3521",
-   "source": "Kleinanzeigen",
-   "title": "Büro-Loft mit besonderem Flair",
-   "profile": "pole",
-   "postal_code": "10179",
-   "district": "Mitte",
-   "address": "10179 Berlin - Mitte",
-   "area_m2": 364.73,
-   "rent_eur": 8024,
-   "rent_type": null,
-   "price_per_m2": 22.0,
-   "available_from": null,
-   "floor": null,
-   "ceiling_height_m": null,
-   "commission": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c5/c5d4664d-6135-402f-85ed-1d073b66a20b?rule=$_59.AUTO",
-   "description": "Büro-Loft mit besonderem Flair | Weitere Angaben: - Verfügbar ab: Sofort - Bürofläche: ca. 1364,73 m² Lagebeschreibung: Das Objekt befindet sich im Berliner Stadtteil Mitte, an der Grenze zu Kreuzberg, nahe der Köpenicker Straße und der Spree. Dienstleistungsunternehmen, Einkaufs... |  Weitere Angaben: - Verfügbar ab: Sofort - Bürofläche: ca. 1364,73 m² Lagebeschreibung: Das Objekt... 1.364,73 m² · 22 €/m² VB Jones Lang LaSalle SE | VB | Beschreibung # Weitere Angaben - Verfügbar ab: Sofort - Bürofläche: ca. 1364,73 m² # Lagebeschreibung Das Objekt befindet sich im Berliner Stadtteil Mitte, an der Grenze zu Kreuzberg, nahe der Köpenicker Straße und der Spree. Dienstleistungsunternehmen, Einkaufsmöglichkeiten und Hotels sind fußläufig erreichbar. Anbieter-Objekt-ID: 4@of34918@14@0 (function(){const displayAdBackwardsCompatible = false; const opts = {}; opts.markdownSourceElementId = \"viewad-description-text\"; opts.postProcessParagraphs = displayAdBackwardsCompatible; window.adMarkdownViewer?.render(opts); })();",
-   "lat": 52.51213671875,
-   "lng": 13.41417578125,
-   "location_precise": false,
-   "score": 28,
-   "verdict": "no",
-   "summary": null,
-   "pros": [
-    "Loft: spazi aperti e soffitti alti"
-   ],
-   "cons": [
-    "Molto grande: 365 m²",
-    "Sopra il budget: 8.024 €",
-    "Altezza del soffitto da verificare"
-   ],
-   "questions_de": [
-    "Wie hoch ist die Decke (lichte Raumhöhe)?",
-    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
-    "Wie hoch sind die Nebenkosten?",
-    "Ab wann ist die Fläche verfügbar?"
-   ],
-   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
-   "analyzed_by": "regole",
-   "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
-   "active": true
-  },
-  {
    "id": "ka-3420207993",
    "url": "https://www.kleinanzeigen.de/s-anzeige/nur-noch-eine-praxisflaeche-verfuegbar-teilbar-ab-ca-180m2/3420207993-277-9662",
    "source": "Kleinanzeigen",
@@ -2222,54 +2099,102 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Praxisfläche in der Mühsamstraße/Ebertystraße, 10249 Berlin. Könnten Sie mir bitte weitere Details zusenden und einen Besichtigungstermin vereinbaren?\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:56:52+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
-   "id": "ka-3580113736",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/4er-bueroinsel-im-loft-berlin-mitte-24-7-zugang-kaffee-flatrate/3580113736-277-3504",
+   "id": "ka-3583181931",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/765-m-ab-23-50-m-flaeche-fuer-praxis-oder-studio-in-berlin/3583181931-277-3354",
    "source": "Kleinanzeigen",
-   "title": "4er-Büroinsel im Loft Berlin-Mitte: 24/7 Zugang, Kaffee-Flatrate",
+   "title": "Studio/Studio per pratica 765 m² a 23,50 €/m²",
    "profile": "pole",
-   "postal_code": "10115",
-   "district": "Mitte",
-   "address": "Chausseestraße, 10115 Mitte - Wedding",
-   "area_m2": null,
-   "rent_eur": 1980.0,
+   "postal_code": "10243",
+   "district": "Friedrichshain",
+   "address": "10243 Friedrichshain-Kreuzberg - Friedrichshain",
+   "area_m2": 330.0,
+   "rent_eur": 7755,
+   "rent_type": "kalt",
+   "price_per_m2": 23.5,
+   "available_from": "Kurzfristig",
+   "floor": "5. Etage",
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d2/d2349481-ba3f-499f-b623-3d4ea9e23b08?rule=$_59.AUTO",
+   "description": "765 m² ab 23,50 €/m² | Fläche für Praxis oder Studio in Berlin | Weitere Angaben: - Verfügbar ab: Kurzfristig - Bürofläche: ca. 765 m² Lagebeschreibung: Entfernungen: Flughafen 23,7 km Fernbahnhof 0,3 km Bus 1,4 km |  Weitere Angaben: - Verfügbar ab: Kurzfristig - Bürofläche: ca. 765... 5.330 m² · 23,50 €/m² VB J+J Struktur GmbH | VB | Art Mieten | Fläche 5.330 m² | Objektart Büros & Praxen | Etage 5 | Etagen 7 | Quadratmeterpreis 23,50 €/m² | Nebenkosten 6 € | Provision Provisionsfrei | Beschreibung # Weitere Angaben - Verfügbar ab: Kurzfristig - Bürofläche: ca. 765 m² # Lagebeschreibung Entfernungen: Flughafen 23,7 km Fernbahnhof 0,3 km Bus 1,4 km Anbieter-Objekt-ID: 2 * window.adMarkdownViewer.render({ markdownSourceElementId: \"viewad-description-text\", postProcessParagraphs: false });",
+   "lat": 52.51499609375,
+   "lng": 13.437730468749999,
+   "location_precise": false,
+   "score": 25,
+   "verdict": "no",
+   "summary": "Spazio molto grande (330 m²) e affitto ben oltre il budget (7.755 €/mese); mancano informazioni sull'altezza del soffitto e sulla destinazione d'uso sportiva.",
+   "pros": [
+    "Posizione in Friedrichshain",
+    "Disponibilità immediata"
+   ],
+   "cons": [
+    "Superficie e prezzo troppo alti",
+    "Altezza soffitto non specificata",
+    "Piano 5, probabilmente con rumore da altri uffici",
+    "Possibile uso non compatibile con sport"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im gesamten Raum?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness möglich?",
+    "Gibt es vorhandene Sanitäranlagen und Umkleideräume?",
+    "Wie hoch sind die Nebenkosten und ist die Kaltmiete vertraglich festgelegt?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für Ihr Angebot und würde gern einen Besichtigungstermin vereinbaren. Mit freundlichen Grüßen, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "first_seen": "2026-11-30T16:12:33+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3580575989",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/lounge-yogaraum-teambueros-berlin-prenzlauer-berg-flexible-groessen-provisionsfrei/3580575989-277-3492",
+   "source": "Kleinanzeigen",
+   "title": "Lounge, Yoga e Uffici condivisi a Prenzlauer Berg",
+   "profile": "pole",
+   "postal_code": "10405",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": 770.0,
+   "rent_eur": null,
    "rent_type": null,
    "price_per_m2": null,
    "available_from": null,
    "floor": null,
    "ceiling_height_m": null,
-   "commission": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/32/32c1c542-c0ef-4f25-9a6b-9ee825097584?rule=$_59.AUTO",
-   "description": "4er-Büroinsel im Loft Berlin-Mitte: 24/7 Zugang, Kaffee-Flatrate | (Objekt-Nr.: 219196 EV) Objektkategorie: Schreibtischplatz Titel des Angebots: BÜROINSEL (4 Arbeitsplätze) Beschreibung: Schreibtischinsel mit 4 voll ausgestatteten Arbeitsplätzen (Maße ca. 4,20 x 1,10), Container, ergo. Stuhl (VITRA), 2 abschließ... |  (Objekt-Nr.: 219196 EV) Objektkategorie: Schreibtischplatz Titel des Angebots: BÜROINSEL (4... 4 m² 1.980 € Bürosuche sharednc.com | 1.980 € | Beschreibung (Objekt-Nr.: 219196 EV) Objektkategorie: Schreibtischplatz Titel des Angebots: BÜROINSEL (4 Arbeitsplätze) Beschreibung: Schreibtischinsel mit 4 voll ausgestatteten Arbeitsplätzen (Maße ca. 4,20 x 1,10), Container, ergo. Stuhl (VITRA), 2 abschließbare Schränke, Telefon auf Anfrage, Drucker-Nutzung, WLAN/LAN, Besprechungsraum zur Mitbenutzung, Küche (Mikrowelle), Getränke (Kaffee, Tee, Wasser) **Flexible Konditionen** Mindestlaufzeit: 6 Monate Kündigungsfrist: 3 Monate zum Monatsende Verfügbar ab: Sofort Achtung: Die hier angegebene Fläche von 4qm entspricht der rein theoretischen Fläche, die ein einzelner Arbeitsplatz in etwa in Anspruch nimmt. Super Gelegenheit: Wir haben wieder eine Schreibtischinsel mit vier Arbeitsplätzen in unserem schönen Co-Workingspace in einem ruhigen Loftgebäude im Hinterhof in Berlin-Mitte frei! Insgesamt verfügt der offene Co-Workingspace über acht Arbeitsplätze, einen gemütlichen Besprechungs- bzw. Workshopraum mit 6 Plätzen (Whiteboard, Flipchart, Monitor, Apple-TV/Airplay) sowie eine kleine Kaffee-/Tee-Küche. Top Lage: - U-Bahnhof Schwartzkopffstraße (U6) direkt vor der Tür, - 10 Minuten zu Fuß zum Hauptbahnhof, - Sehr ruhig im 3. Hinterhof, - Einkaufsmöglichkeiten und zahlreiche Restaurants. Ideal für: - Kleine Beratungsfirmen, - Kommunikations- oder Marketingagenturen, - Unternehmensberatung, - Steuerkanzlei. Ihr bekommt: - nette Co-WorkerInnen aus der Kommunikations- und Berater-Branche, - Arbeitsplatz jeweils mit Schreibtischcontainer, - ergonomischer Schreibtischstuhl (Vitra), - Regalfläche und abschließbare Schränke, - Farblaser-Drucker im Netzwerk, - Besprechungsraum zur Nutzung nach Absprache/Reservierung, - Kaffee-/Teeküche mit Kühlschrank, Mikrowelle, Siebträger-Espressomaschine, Wasserkocher, Geschirrspülmaschine - Getränkeflatrate inklusive (Wasser, Kaffee, Tee) - Reinigung inkl. - Schlüssel für flexiblen Zugang (24/7) Leider ist die Vermietung nur an vorsteuerabzugsberechtigte Unternehmen bzw. Selbständige möglich. Einen Termin zur Besichtigung",
-   "lat": 52.532136718749996,
-   "lng": 13.383153125,
+   "commission": false,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ce/ce90d89c-bfe4-4267-ad44-7bd58cf57104?rule=$_59.AUTO",
+   "description": "Lounge, Yogaraum & Teambüros | Berlin-Prenzlauer Berg | flexible Größen | PROVISIONSFREI | Flexspace in Berlin-Prenzlauer Berg: rund 1.770 m² im Erstbezug, mit Aufzug. Lounge-Bereiche mit Holzfußboden, viel Grün und Sitznischen sowie ein Meetingraum mit Screen ergänzen die Teambüros mit Schreibtischen und ergonomischen Drehstühlen. Bode... |  Flexspace in Berlin-Prenzlauer Berg: rund 1.770 m² im Erstbezug, mit Aufzug. Lounge-Bereiche mit... 1.770 m² VB My Office - Mein Büro",
+   "lat": 52.53248046875,
+   "lng": 13.426589843750001,
    "location_precise": false,
    "score": 25,
    "verdict": "no",
-   "summary": null,
+   "summary": "Spazio molto ampio (770 m²) con uso misto lounge, yoga e uffici, ma troppo grande e non specifica affitto né altezza soffitto, quindi non adatto per uno studio di pole dance.",
    "pros": [
-    "Loft: spazi aperti e soffitti alti",
-    "Nel cortile, più tranquillo",
-    "Senza provvigione"
+    "Posizione in Prenzlauer Berg",
+    "Elevatore presente",
+    "Pavimento in legno"
    ],
    "cons": [
-    "Posto in coworking, non un locale",
-    "Metratura non indicata",
-    "Altezza del soffitto da verificare"
+    "Superficie molto superiore al massimo richiesto (770 m²)",
+    "Nessuna informazione su affitto mensile",
+    "Altezza soffitto non indicata, probabile insufficiente per pole",
+    "Uso misto non specifico per sport/fitness"
    ],
    "questions_de": [
-    "Wie hoch ist die Decke (lichte Raumhöhe)?",
-    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
-    "Wie hoch sind die Nebenkosten?",
-    "Ab wann ist die Fläche verfügbar?"
+    "Wie hoch ist die Deckenhöhe im Raum?",
+    "Wie hoch ist die monatliche Kaltmiete?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness möglich?",
+    "Gibt es separate Umkleideräume und Duschen?"
    ],
-   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
-   "analyzed_by": "regole",
+   "contact_message_de": "Guten Tag, ich interessiere mich für die Lösung. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -2318,7 +2243,7 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Gewerbefläche in der Strelitzer Straße 10115. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:59:01+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -2367,7 +2292,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für die Gewerbefläche im Winsviertel (Referenz 3477251698). Könnten wir einen Besichtigungstermin vereinbaren? Mit freundlichen Grüßen, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:04:16+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -2414,55 +2339,154 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Büro‑ & Praxisfläche in 10117 Berlin. Könnten Sie mir bitte weitere Details zur Deckenhöhe, vorhandenen Sanitäranlagen und Möglichkeiten einer Nutzungsänderung zum Sport/Freizeit‑Bereich mitteilen? Ich würde die Fläche gern besichtigen.\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:06:04+00:00",
-   "last_seen": "2026-12-01T07:45:44+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3588170417",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/schoenes-studio-atelier-mit-58qm-zu-vermieten-erdgeschoss/3588170417-277-3493",
+   "source": "Kleinanzeigen",
+   "title": "Studio/Atelier 58 m² al piano terra, Prenzlauer Berg",
+   "profile": "pole",
+   "postal_code": "10407",
+   "district": "Prenzlauer Berg",
+   "address": "10407 Pankow - Prenzlauer Berg",
+   "area_m2": 58.0,
+   "rent_eur": 875,
+   "rent_type": "kalt",
+   "price_per_m2": 15.1,
+   "available_from": "dicembre 2026",
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/37/370406ca-48ab-49cd-a03f-d7500faebb0e?rule=$_59.AUTO",
+   "description": "Schönes Studio/Atelier mit 58qm zu vermieten, Erdgeschoss | Schönes Atelier/Studio/Büro, Erdgeschoss, mit 58 qm (40qm großer Raum zur Straße, hohe Decken, Lager und WC/Kücheraum 18qm hinten) in einem ehemaligen Ladengeschäft (Altbau) in einer ruhigen Nebenstraße zur Danziger Straße, frei ab sofort, Prenzla... |  Schönes Atelier/Studio/Büro, Erdgeschoss, mit 58 qm (40qm großer Raum zur Straße, hohe... 58 m² · 14,50 €/m² 875 € Von Privat | 875 € | Art Mieten | Fläche 58 m² | Objektart Weitere Gewerbeeinheiten | Verfügbar ab Dezember 2026 | Quadratmeterpreis 14,50 €/m² | Nebenkosten 40 € | Monatsmiete für Gesamtfläche 875 € | Kaution 2.500 € | Provision Provisionsfrei | Beschreibung Schönes Atelier/Studio/Büro, Erdgeschoss, mit 58 qm (40qm großer Raum zur Straße, hohe Decken, Lager und WC/Kücheraum 18qm hinten) in einem ehemaligen Ladengeschäft (Altbau) in einer ruhigen Nebenstraße zur Danziger Straße, frei ab sofort, Prenzlauer Berg, zu vermieten. Kein Lärm oder Maschinenlärm möglich, nicht für Bildhauer etc. geeignet, Rollläden, Vorder- und Hintereingang. Sonstiges: unmittelbare Nähe zum Volkspark Friedrichshain, Velodrom, Volkspark Prenzlauber Berg, sehr gute Verkehrsanbindung 4 Gehminuten (S-Bahn Ring, S8, S85, M5, M6, M8 und M10), Parkplätze (kein Anwohnerparken) direkt vor dem Eingang. Gasetagenheizung. Kaltmiete inkl. Nebenkosten 875,00 €, zuzüglich Strom und Heizung verbrauchsabhängig. Bei Interesse bitte ungedingt Angabe der Nutzung! (keine Gastro, Nagestudio)",
+   "lat": 52.53412890625,
+   "lng": 13.447382812499999,
+   "location_precise": false,
+   "score": 22,
+   "verdict": "no",
+   "summary": "Locale di 58 m² al piano terra, con altezza non specificata e prezzo molto inferiore al budget, ma troppo piccolo per le esigenze di un studio di pole dance.",
+   "pros": [
+    "Prezzo molto basso",
+    "Posizione centrale a Prenzlauer Berg",
+    "Disponibile subito",
+    "Presenza di WC e cucina"
+   ],
+   "cons": [
+    "Superficie insufficiente (<70 m²)",
+    "Altezza soffitto non indicata (critica)",
+    "Possibile limitazione di rumore",
+    "Nessuna informazione su capacità di carico per pali"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im großen Raum?",
+    "Ist die Decke tragfähig für Pole‑Fitness‑Stangen oder können selbsttragende Stangen installiert werden?",
+    "Gibt es eine Schallschutzisolierung, die laute Musik und Sprünge zulässt?",
+    "Darf die Fläche für sportliche Aktivitäten wie Pole Dance genutzt werden?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Studio/Atelier in Prenzlauer Berg. Könnten Sie mir bitte die Deckenhöhe und die Tragfähigkeit für Pole‑Stangen mitteilen? Außerdem würde ich gern wissen, ob sportliche Nutzung und laute Musik erlaubt sind. Vielen Dank! [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "first_seen": "2026-12-02T09:03:04+00:00",
+   "last_seen": "2026-12-02T09:03:04+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3587827782",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/musikstudio-zentral-f-hain-teilmoebliert-540-ab-sofort-frei/3587827782-277-3354",
+   "source": "Kleinanzeigen",
+   "title": "Studio musicale ristrutturato a Friedrichshain, 540€/mese",
+   "profile": "pole",
+   "postal_code": "10243",
+   "district": "Friedrichshain",
+   "address": "Warschauer Straße 70, 10243 Friedrichshain-Kreuzberg - Friedrichshain",
+   "area_m2": 28.0,
+   "rent_eur": 540.0,
+   "rent_type": "kalt",
+   "price_per_m2": 19.3,
+   "available_from": "ab sofort",
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d0/d015ce75-ae4e-4ccf-ba75-c379f36dc5ae?rule=$_59.AUTO",
+   "description": "Musikstudio zentral F‘Hain, teilmöbliert, 540€ ab sofort frei | Frisch renoviertes Musikstudio / Tonstudio in Berlin-Friedrichshain zu vermieten Beschreibung: Ab sofort wird ein schöner, frisch renovierter Studioraum in bester Lage von Friedrichshain vermietet. Perfekt für Produzenten, Musiker oder Sounddesign... |  Frisch renoviertes Musikstudio / Tonstudio in Berlin-Friedrichshain zu... 28 m² · Online-Besichtigung 540 € Von Privat | 540 € | Beschreibung Frisch renoviertes Musikstudio / Tonstudio in Berlin-Friedrichshain zu vermieten Beschreibung: Ab sofort wird ein schöner, frisch renovierter Studioraum in bester Lage von Friedrichshain vermietet. Perfekt für Produzenten, Musiker oder Sounddesigner! Ausstattung des Raumes: • Großer Studiotisch + weiterer Tisch & Regal • Bequemer Bürostuhl, Hocker & kleines Sofa für Sessions • Gute Belüftung Gebäude & Lage: • Mitnutzung von Aufenthaltsraum & gepflegten, sauberen Toiletten • Top Anbindung: Tram direkt vor der Tür, S- und U-Bahn in nur 2 Gehminuten erreichbar Bei Interesse oder Fragen melde dich gerne mit einer kurzen Info zu dir und deinem Projekt, um einen Besichtigungstermin zu vereinbaren! Fotos kommen am Donnerstag Abend",
+   "lat": 52.51226171875,
+   "lng": 13.439019531249999,
+   "location_precise": false,
+   "score": 22,
+   "verdict": "no",
+   "summary": "Locale di 28 m², troppo piccolo e senza informazioni sull’altezza del soffitto, non adatto a uno studio di pole dance.",
+   "pros": [
+    "Posizione centrale a Friedrichshain",
+    "Buona ventilazione",
+    "Toilette condivise pulite",
+    "Ottima connessione con tram, S‑U‑Bahn"
+   ],
+   "cons": [
+    "Superficie 28 m² < 70 m² richiesti",
+    "Altezza soffitto non indicata (probabile insufficiente)",
+    "Nessuna informazione su pavimento adatto a pole",
+    "Possibile presenza di colonne o strutture non note"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Raum?",
+    "Gibt es tragende Decken oder kann man freistehende Pole installieren?",
+    "Wie ist der Bodenbelag (z. B. Holz/Parquet) besch Beschichtet?",
+    "Ist der Raum frei von Stützen/​Säulen im mittleren Bereich?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Musikstudio in Friedrichshain. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "first_seen": "2026-12-02T09:03:25+00:00",
+   "last_seen": "2026-12-02T09:03:25+00:00",
    "active": true
   },
   {
    "id": "ka-3407813965",
    "url": "https://www.kleinanzeigen.de/s-anzeige/hackescher-markt-loft-buero-240-350-m-13-31-ap-dachstuhl-glasfaser-provisionsfrei/3407813965-277-3522",
    "source": "Kleinanzeigen",
-   "title": "HACKESCHER MARKT | LOFT-BÜRO | 240-350 m² | 13-31 AP | Dachstuhl | Glasfaser | PROVISIONSFREI",
+   "title": "Loft ufficio storico a Hackescher Markt, 300 m²",
    "profile": "pole",
    "postal_code": "10178",
    "district": "Mitte",
-   "address": "10178 Berlin - Mitte",
+   "address": "Rosenthaler Straße 36",
    "area_m2": 300.0,
    "rent_eur": null,
    "rent_type": null,
    "price_per_m2": null,
    "available_from": null,
-   "floor": null,
+   "floor": "piano terra",
    "ceiling_height_m": null,
-   "commission": null,
+   "commission": false,
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a39d92af-37d2-4040-81fe-1a5586ae1008?rule=$_59.AUTO",
    "description": "HACKESCHER MARKT | LOFT-BÜRO | 240-350 m² | 13-31 AP | Dachstuhl | Glasfaser | PROVISIONSFREI | OBJEKTBESCHREIBUNG Willkommen im einzigartigen Front Courtyard Space – einem der außergewöhnlichsten Bürolofts in Berlin-Mitte. Im historischen Altbau der Rosenhöfe, Rosenthaler Straße 36, gelegen, vereint dieser Space architektonische Schönheit... |  OBJEKTBESCHREIBUNG Willkommen im einzigartigen Front Courtyard Space – einem der... VB | VB | Beschreibung **OBJEKTBESCHREIBUNG** Willkommen im einzigartigen Front Courtyard Space – einem der außergewöhnlichsten Bürolofts in Berlin-Mitte. Im historischen Altbau der Rosenhöfe, Rosenthaler Straße 36, gelegen, vereint dieser Space architektonische Schönheit mit luxuriöser Büroausstattung: ein freistehendes Dachstuhl-Loft mit offenen Holzbalken, großen Dachfenstern und durchflutenden Räumen – mitten im Herzen der Stadt. Die Innenfläche umfasst 300 m² und bietet Platz für 13 bis 31 Arbeitsplätze – flexibel konfigurierbar nach den Bedürfnissen Ihres Teams. Die aktuelle Konfiguration umfasst ergonomische Arbeitsplätze, mehrere Focus-Booths für konzentriertes Arbeiten, so wie großzügige Collaborations-, Social-, und Meeting-Bereiche. Diese Fläche gehört zu 100 % Ihrem Team – 24 Stunden am Tag, 7 Tage die Woche. Kein Coworking, keine geteilten Büros mit Fremden. Nur Ihr Team, Ihr Space, Ihre Regeln. Zusätzlich erhalten Sie Zugang zu unserem exklusiven Eventspace im Herzen der Rosenhöfe und einem weiteren separaten Meetingbereich mit 115 m² und 3 Meeting-Räumen (2x Konferenzraum, 1x größerer Saal) sowie weiteren Focus-Booths und Social-Flächen – exklusiv für die Mieter der Rosenhöfe. **LAGE** Rosenthaler Straße 36, 10178 Berlin-Mitte. Das Gebäude liegt im lebhaften Herzen von Berlin – einem der kreativsten und begehrtesten Kieze der Hauptstadt. Umgeben von Galerien, Concept-Stores, renommierten Restaurants und dem urbanen Flair von Mitte: Diese Adresse ist kein gewöhnlicher Bürostandort – sie ist ein Statement. Öffentliche Verkehrsmittel in unmittelbarer Nähe: * S-Bahn Hackescher Markt (ca. 5 Gehminuten) * U-Bahn Weinmeisterstraße, U8 (ca. 3 Gehminuten) * U-Bahn Rosenthaler Platz, U8 (ca. 4 Gehminuten) Fahrrad-freundliche Lage mit direkten Verbindungen in alle Berliner Bezirke. **AUSSTATTUNG** * Ab 13 AP, erweiterbar auf bis zu 31 AP * 44 Gesamtplätze (Arbeit, Collaboration, Focus, Social) * Voll möbliert – ergonomische Stühle (Herman Miller o. Ä.), höhenverstellbare Schreibtische * Glasfaser-Internet 1 Gbit/s symmetrisch, s",
-   "lat": 52.52016796875,
-   "lng": 13.4055078125,
-   "location_precise": false,
-   "score": 17,
+   "lat": 52.5246061,
+   "lng": 13.4028501,
+   "location_precise": true,
+   "score": 20,
    "verdict": "no",
-   "summary": null,
+   "summary": "Spazio loft di 300 m² in edificio storico, ma troppo grande, senza indicazioni di altezza soffitto né di adeguate condizioni per pole dance.",
    "pros": [
-    "Loft: spazi aperti e soffitti alti",
-    "Altbau: soffitti di solito alti",
-    "Senza provvigione"
+    "Posizione centrale in Mitte",
+    "Ottimo accesso ai trasporti pubblici",
+    "Struttura storica con ampie finestre",
+    "Spazio completamente privato"
    ],
    "cons": [
-    "Posto in coworking, non un locale",
-    "Molto grande: 300 m²",
-    "Affitto non indicato",
-    "Altezza del soffitto da verificare"
+    "Superficie 300 m² supera il limite massimo di 250 m²",
+    "Altezza soffitto non specificata (probabile insufficiente)",
+    "Nessuna informazione su WC, doccia o spogliatoi",
+    "Destinazione d'uso indicata per ufficio, non per sport"
    ],
    "questions_de": [
-    "Wie hoch ist die Decke (lichte Raumhöhe)?",
-    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
-    "Wie hoch sind die Nebenkosten?",
-    "Ab wann ist die Fläche verfügbar?"
+    "Wie hoch ist die Deckenhöhe im Loft?",
+    "Gibt es vorhandene Sanitäranlagen (WC, Dusche) oder die Möglichkeit, diese nachträglich zu installieren?",
+    "Ist eine Nutzungsänderung zu Sport/Freizeit genehmigt oder realisierbar?",
+    "Wie hoch ist die monatliche Kaltmiete?"
    ],
-   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
-   "analyzed_by": "regole",
+   "contact_message_de": "Guten Tag, ich interessiere mich für mein Pole-Dance-Studio für die Miete dieses Lofts. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -2511,7 +2535,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für die Gewerbefläche in der Gertraudenstraße und würde gerne einen Besichtigungstermin vereinbaren. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zur Möglichkeit einer Nutzungsänderung für ein Pole‑Dance‑Studio mitteilen? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:58:39+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -2559,54 +2583,56 @@
    "contact_message_de": "Guten Tag, ich interessiere mich für die Bürofläche am Alexanderplatz und würde gern einen Besichtigungstermin vereinbaren. Mit freundlichen Grüßen, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T22:07:09+00:00",
-   "last_seen": "2026-12-01T07:45:44+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
-   "id": "ka-3580575989",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/lounge-yogaraum-teambueros-berlin-prenzlauer-berg-flexible-groessen-provisionsfrei/3580575989-277-3492",
+   "id": "ka-3443844075",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/triple-aaa-lage-grossflaechiges-eck-ladengeschaeft-19m-fensterfront-in-aaa-kundenlauflage-in-mitte/3443844075-277-3520",
    "source": "Kleinanzeigen",
-   "title": "Lounge, Yogaraum & Teambüros | Berlin-Prenzlauer Berg | flexible Größen | PROVISIONSFREI",
+   "title": "Grande negozio al piano terra in zona Mitte, 310 m²",
    "profile": "pole",
-   "postal_code": "10405",
-   "district": "Prenzlauer Berg",
-   "address": null,
-   "area_m2": 770.0,
-   "rent_eur": null,
-   "rent_type": null,
-   "price_per_m2": null,
+   "postal_code": "10117",
+   "district": "Mitte",
+   "address": "10117 Berlin - Mitte",
+   "area_m2": 310.87,
+   "rent_eur": 20050.0,
+   "rent_type": "warm",
+   "price_per_m2": 64.5,
    "available_from": null,
-   "floor": null,
-   "ceiling_height_m": null,
+   "floor": "piano terra",
+   "ceiling_height_m": 4.0,
    "commission": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ce/ce90d89c-bfe4-4267-ad44-7bd58cf57104?rule=$_59.AUTO",
-   "description": "Lounge, Yogaraum & Teambüros | Berlin-Prenzlauer Berg | flexible Größen | PROVISIONSFREI | Flexspace in Berlin-Prenzlauer Berg: rund 1.770 m² im Erstbezug, mit Aufzug. Lounge-Bereiche mit Holzfußboden, viel Grün und Sitznischen sowie ein Meetingraum mit Screen ergänzen die Teambüros mit Schreibtischen und ergonomischen Drehstühlen. Bode... |  Flexspace in Berlin-Prenzlauer Berg: rund 1.770 m² im Erstbezug, mit Aufzug. Lounge-Bereiche mit... 1.770 m² VB My Office - Mein Büro",
-   "lat": 52.53248046875,
-   "lng": 13.426589843750001,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48beffcc-7ce8-4dc4-ada4-fa5eef0f03c5?rule=$_59.AUTO",
+   "description": "Triple AAA Lage - Großflächiges Eck-Ladengeschäft, 19m Fensterfront in AAA Kundenlauflage in Mitte | Exklusiver Standort , Shopping- und Einkaufsmeile mit extrem hoher Kundenfrequenz im erweiterten Umfeld S-Bahn Friedrichstraße. Dieses gepflegte Ladenlokal im Erdgeschoss überzeugt durch seine hochwertige Ausstattung und bietet eine erstklassige G... |  Exklusiver Standort , Shopping- und Einkaufsmeile mit extrem hoher Kundenfrequenz im erweiterten... 310,87 m² 20.050 € QUINZZ. GmbH | 20.050 € | Beschreibung Exklusiver Standort , Shopping- und Einkaufsmeile mit extrem hoher Kundenfrequenz im erweiterten Umfeld S-Bahn Friedrichstraße. Dieses gepflegte Ladenlokal im Erdgeschoss überzeugt durch seine hochwertige Ausstattung und bietet eine erstklassige Grundlage für Ihr Geschäftskonzept in einer der dynamischsten Städte Europas. Die Räumlichkeiten haben eine Fensterfront von 19m über Eck. Sie befinden sich in einem sehr guten Zustand und sind sofort bezugsfertig. Die gehobene Ausstattung des Ladenlokals setzt klare Maßstäbe: Eine durchdachte Raumaufteilung schaffen ein ansprechendes Ambiente, das sowohl Kunden als auch Mitarbeiter begeistert. Große Schaufensterflächen sorgen für optimale Präsentationsmöglichkeiten und eine einladende Außenwirkung. Die Beheizung erfolgt über das zuverlässige und umweltbewusste Fernwärmenetz Berlins, was nicht nur für angenehme Temperaturen das ganze Jahr über sorgt, sondern auch den Betrieb besonders komfortabel und planungssicher macht. Lästige Wartungsarbeiten an einer eigenen Heizungsanlage entfallen damit vollständig. Die Erdgeschosslage bietet barrierefreien Zugang und eine hervorragende Sichtbarkeit für Laufkundschaft – ideale Voraussetzungen für eine Vielzahl von Nutzungskonzepten, ob Einzelhandel oder Dienstleistung. Berlin als Standort verspricht dabei ein starkes und vielfältiges Kundenpotenzial in einem lebendigen städtischen Umfeld. Kommen Sie vorbei und verschaffen Sie sich einen persönlichen Eindruck von dieser spannenden Fläche. # Ausstattung Highlights: Ca. 310,87 m² Gesamtfläche Erdgeschoss ca.137,66 m² Großzügige Schaufensterfronten mit hoher Werbewirkung. Ca. 4 Meter Deckenhöhe im Erdgeschoss. Obergeschoss ca.173 m² Von dieser Fläche können ca. 100qm als Verkaufsfläche genutzt werden, welche über eine Treppe zu erreichen ist. Die Treppe ist zurzeit mit Rigips verkleidet und muss durch den Mieter selbst gestaltet werden. Im 1.OG gibt es des Weiteren ein Büro und Platz für eine mögliche Teeküche und ein WC. Est",
+   "lat": 52.51784375,
+   "lng": 13.392468749999999,
    "location_precise": false,
-   "score": 13,
+   "score": 12,
    "verdict": "no",
-   "summary": null,
+   "summary": "Locale commerciale di 310 m² al piano terra in zona centrale, ma l'affitto è molto al di sopra del budget e la superficie supera i limiti richiesti per uno studio di pole dance.",
    "pros": [
-    "Già usato o pensato per sport/danza",
-    "Senza provvigione"
+    "Altezza soffitto 4 m, ottima per pali",
+    "Posizione centrale con alta affluenza di clienti",
+    "Accesso al piano terra, senza scale interne",
+    "Impianto di riscaldamento centralizzato"
    ],
    "cons": [
-    "Posto in coworking, non un locale",
-    "Molto grande: 770 m²",
-    "Affitto non indicato",
-    "Altezza del soffitto da verificare"
+    "Affitto 20.050 €/mese, ben oltre il budget di 3.800 €/mese",
+    "Superficie 310 m², superiore al massimo richiesto (250 m²)",
+    "Uso principale indicato per retail, non per sport/fitness",
+    "Nessuna informazione su servizi igienici o spogliatoi"
    ],
    "questions_de": [
-    "Wie hoch ist die Decke (lichte Raumhöhe)?",
-    "Ist eine Nutzung als Sport-/Tanzstudio mit Musik möglich?",
-    "Wie hoch sind die Nebenkosten?",
-    "Ab wann ist die Fläche verfügbar?"
+    "Ist die Nutzung als Sport- bzw. Fitnessstudio zulässig oder ist eine Nutzungsänderung erforderlich?",
+    "Gibt es vorhandene WC und Umkleidemöglichkeiten oder muss dies nachgerüstet werden?",
+    "Wie hoch ist die Kaltmiete und welche Nebenkosten sind in den 20.050 € enthalten?",
+    "Fällt eine Provision für den Mieter an?"
    ],
-   "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
-   "analyzed_by": "regole",
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Ladenlokal in der Mitte (10117). Könnten Sie mir bitte weitere Details zur Nutzung als Pole‑Dance‑Studio, zu den Nebenkosten und zu einer möglichen Besichtigung mitteilen? Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -2655,7 +2681,7 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -2704,7 +2730,7 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -2748,6 +2774,91 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Anmietung des Tanzstudios in der Immanuelkirchstraße. Könnten Sie mir bitte mitteilen, ob das gesamte Objekt oder nur ein Teil davon vermietet wird, welche monatliche Miete zu erwarten ist und wie hoch die Deckenhöhe ist?\nVielen Dank und freundliche Grüße,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3534256804",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/buero-loft-mit-besonderem-flair/3534256804-277-3521",
+   "source": "Kleinanzeigen",
+   "title": "Büro-Loft mit besonderem Flair",
+   "profile": "pole",
+   "postal_code": "10179",
+   "district": "Mitte",
+   "address": "10179 Berlin - Mitte",
+   "area_m2": 364.73,
+   "rent_eur": 8024,
+   "rent_type": null,
+   "price_per_m2": 22.0,
+   "available_from": "Sofort",
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c5/c5d4664d-6135-402f-85ed-1d073b66a20b?rule=$_59.AUTO",
+   "description": "Büro-Loft mit besonderem Flair | Weitere Angaben: - Verfügbar ab: Sofort - Bürofläche: ca. 1364,73 m² Lagebeschreibung: Das Objekt befindet sich im Berliner Stadtteil Mitte, an der Grenze zu Kreuzberg, nahe der Köpenicker Straße und der Spree. Dienstleistungsunternehmen, Einkaufs... |  Weitere Angaben: - Verfügbar ab: Sofort - Bürofläche: ca. 1364,73 m² Lagebeschreibung: Das Objekt... 1.364,73 m² · 22 €/m² VB Jones Lang LaSalle SE | VB | Beschreibung # Weitere Angaben - Verfügbar ab: Sofort - Bürofläche: ca. 1364,73 m² # Lagebeschreibung Das Objekt befindet sich im Berliner Stadtteil Mitte, an der Grenze zu Kreuzberg, nahe der Köpenicker Straße und der Spree. Dienstleistungsunternehmen, Einkaufsmöglichkeiten und Hotels sind fußläufig erreichbar. Anbieter-Objekt-ID: 4@of34918@14@0 (function(){const displayAdBackwardsCompatible = false; const opts = {}; opts.markdownSourceElementId = \"viewad-description-text\"; opts.postProcessParagraphs = displayAdBackwardsCompatible; window.adMarkdownViewer?.render(opts); })();",
+   "lat": 52.51213671875,
+   "lng": 13.41417578125,
+   "location_precise": false,
+   "score": 0,
+   "verdict": "no",
+   "summary": "L'immobile è un loft ufficio di 364 m² con affitto di 8 024 €, ben oltre il budget e le dimensioni richieste per uno studio di pole dance.",
+   "pros": [
+    "Posizione centrale a Mitte"
+   ],
+   "cons": [
+    "Affitto troppo alto",
+    "Superficie e layout non adatti per pole dance",
+    "Altezza soffitto non specificata",
+    "Possibili restrizioni d'uso sportivo"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Loft?",
+    "Ist eine Nutzungsänderung zu Sport/Freizeit möglich?",
+    "Gibt es eine Provision für den Mieter?",
+    "Sind sanitäre Einrichtungen und Umkleideräume vorhanden?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für das Loft in der Nähe der Köpenicker Straße. Könnten Sie mir bitte weitere Details zusenden und einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "first_seen": "2026-11-30T16:12:33+00:00",
+   "last_seen": "2026-12-02T09:04:28+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3580113736",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/4er-bueroinsel-im-loft-berlin-mitte-24-7-zugang-kaffee-flatrate/3580113736-277-3504",
+   "source": "Kleinanzeigen",
+   "title": "4er-Büroinsel im Loft Berlin-Mitte: 24/7 Zugang, Kaffee-Flatrate",
+   "profile": "pole",
+   "postal_code": "10115",
+   "district": "Mitte",
+   "address": "Chausseestraße, 10115 Mitte - Wedding",
+   "area_m2": null,
+   "rent_eur": 1980.0,
+   "rent_type": "kalt",
+   "price_per_m2": null,
+   "available_from": "Sofort",
+   "floor": "Hinterhof",
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/32/32c1c542-c0ef-4f25-9a6b-9ee825097584?rule=$_59.AUTO",
+   "description": "4er-Büroinsel im Loft Berlin-Mitte: 24/7 Zugang, Kaffee-Flatrate | (Objekt-Nr.: 219196 EV) Objektkategorie: Schreibtischplatz Titel des Angebots: BÜROINSEL (4 Arbeitsplätze) Beschreibung: Schreibtischinsel mit 4 voll ausgestatteten Arbeitsplätzen (Maße ca. 4,20 x 1,10), Container, ergo. Stuhl (VITRA), 2 abschließ... |  (Objekt-Nr.: 219196 EV) Objektkategorie: Schreibtischplatz Titel des Angebots: BÜROINSEL (4... 4 m² 1.980 € Bürosuche sharednc.com | 1.980 € | Beschreibung (Objekt-Nr.: 219196 EV) Objektkategorie: Schreibtischplatz Titel des Angebots: BÜROINSEL (4 Arbeitsplätze) Beschreibung: Schreibtischinsel mit 4 voll ausgestatteten Arbeitsplätzen (Maße ca. 4,20 x 1,10), Container, ergo. Stuhl (VITRA), 2 abschließbare Schränke, Telefon auf Anfrage, Drucker-Nutzung, WLAN/LAN, Besprechungsraum zur Mitbenutzung, Küche (Mikrowelle), Getränke (Kaffee, Tee, Wasser) **Flexible Konditionen** Mindestlaufzeit: 6 Monate Kündigungsfrist: 3 Monate zum Monatsende Verfügbar ab: Sofort Achtung: Die hier angegebene Fläche von 4qm entspricht der rein theoretischen Fläche, die ein einzelner Arbeitsplatz in etwa in Anspruch nimmt. Super Gelegenheit: Wir haben wieder eine Schreibtischinsel mit vier Arbeitsplätzen in unserem schönen Co-Workingspace in einem ruhigen Loftgebäude im Hinterhof in Berlin-Mitte frei! Insgesamt verfügt der offene Co-Workingspace über acht Arbeitsplätze, einen gemütlichen Besprechungs- bzw. Workshopraum mit 6 Plätzen (Whiteboard, Flipchart, Monitor, Apple-TV/Airplay) sowie eine kleine Kaffee-/Tee-Küche. Top Lage: - U-Bahnhof Schwartzkopffstraße (U6) direkt vor der Tür, - 10 Minuten zu Fuß zum Hauptbahnhof, - Sehr ruhig im 3. Hinterhof, - Einkaufsmöglichkeiten und zahlreiche Restaurants. Ideal für: - Kleine Beratungsfirmen, - Kommunikations- oder Marketingagenturen, - Unternehmensberatung, - Steuerkanzlei. Ihr bekommt: - nette Co-WorkerInnen aus der Kommunikations- und Berater-Branche, - Arbeitsplatz jeweils mit Schreibtischcontainer, - ergonomischer Schreibtischstuhl (Vitra), - Regalfläche und abschließbare Schränke, - Farblaser-Drucker im Netzwerk, - Besprechungsraum zur Nutzung nach Absprache/Reservierung, - Kaffee-/Teeküche mit Kühlschrank, Mikrowelle, Siebträger-Espressomaschine, Wasserkocher, Geschirrspülmaschine - Getränkeflatrate inklusive (Wasser, Kaffee, Tee) - Reinigung inkl. - Schlüssel für flexiblen Zugang (24/7) Leider ist die Vermietung nur an vorsteuerabzugsberechtigte Unternehmen bzw. Selbständige möglich. Einen Termin zur Besichtigung",
+   "lat": 52.532136718749996,
+   "lng": 13.383153125,
+   "location_precise": false,
+   "score": 0,
+   "verdict": "no",
+   "summary": "L'annuncio propone una postazione di coworking in un loft, non un locale commerciale da affittare per uno studio di pole dance.",
+   "pros": [],
+   "cons": [
+    "Spazio troppo piccolo (4 m²)",
+    "Non è un locale intero ma postazioni condivise",
+    "Mancano informazioni su altezza soffitto e servizi richiesti",
+    "Uso consentito solo per attività di consulenza, non sportiva"
+   ],
+   "questions_de": [],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für das angebotene Loft in Berlin-Mitte. Könnten Sie mir bitte weitere Details zum verfügbaren Raum, zur Mietdauer und zu den Konditionen zusenden?\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "first_seen": "2026-11-30T16:12:33+00:00",
    "last_seen": "2026-12-01T07:45:22+00:00",
    "active": true
   },
@@ -2784,7 +2895,7 @@
    "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für Ihr Tanzstudio in der Samariterstr. 34. Könnten Sie mir bitte mitteilen, ob eine längerfristige Anmietung möglich ist und welche Konditionen gelten?\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -2875,7 +2986,7 @@
    "contact_message_de": "Guten Tag,\n\nich interessiere mich für Ihre Gewerbefläche und suche Räume für ein kleines Pole-Dance- und Fitnessstudio (Kurse mit Musik, tagsüber und abends). Wäre eine Besichtigung möglich? Mich interessieren besonders die Deckenhöhe und ob eine Nutzung als Sportstudio möglich ist.\n\nViele Grüße\n[Name]",
    "analyzed_by": "regole",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:28+00:00",
    "active": true
   },
   {
@@ -2912,7 +3023,7 @@
    "contact_message_de": "[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:55:26+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   },
   {
@@ -2961,7 +3072,180 @@
    "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für die flexible Gewerbefläche mit ca. 207 m² in der Fischerinsel. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "first_seen": "2026-11-30T21:58:18+00:00",
-   "last_seen": "2026-12-01T07:45:22+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3587620526",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/helles-studio-fuer-2-3-kreative-im-daz-an-der-spree-berlin-mitte/3587620526-277-3521",
+   "source": "Kleinanzeigen",
+   "title": "Helles Studio für 2-3 Kreative im DAZ an der Spree, Berlin-Mitte",
+   "profile": "pole",
+   "postal_code": "10179",
+   "district": "Mitte",
+   "address": "Wilhelmine-Gemberg-Weg, 10179 Berlin - Mitte",
+   "area_m2": null,
+   "rent_eur": 299.0,
+   "rent_type": null,
+   "price_per_m2": null,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/84/840756f6-2bfe-402b-a170-348a2715dd7d?rule=$_59.AUTO",
+   "description": "Helles Studio für 2-3 Kreative im DAZ an der Spree, Berlin-Mitte | (Objekt-Nr.: 227512 X) Objektkategorie: Schreibtischplatz Titel des Angebots: studio space for 2-3 creatives Beschreibung: we are offering space in our open creative studio. currently we are graphic designers, architects, photographer and publishe... |  (Objekt-Nr.: 227512 X) Objektkategorie: Schreibtischplatz Titel des Angebots: studio space for 2-3... 4 m² 299 € Bürosuche sharednc.com | 299 € | Beschreibung (Objekt-Nr.: 227512 X) Objektkategorie: Schreibtischplatz Titel des Angebots: studio space for 2-3 creatives Beschreibung: we are offering space in our open creative studio. currently we are graphic designers, architects, photographer and publisher of a magazine. a beautiful office at DAZ at river spree. we are on the second floor with 210 sqm total. **Flexible Konditionen** Mindestlaufzeit: 2 Monate Kündigungsfrist: 2 Monate zum Monatsende Verfügbar ab: Sofort Achtung: Die hier angegebene Fläche von 4qm entspricht der rein theoretischen Fläche, die ein einzelner Arbeitsplatz in etwa in Anspruch nimmt. very comfortable. no background noise, no boring hinterhof. very lightful. Einen Termin zur Besichtigung vereinbaren Sie am einfachsten direkt über unsere Online-Plattform https://www.shareDnC.com. Folgen Sie einfach dem unten stehenden Link, um weitere Informationen zum Angebot zu erhalten. Über den gelben Button \"Anbieter kontaktieren\" können Sie mit dem Vermieter in Kontakt treten. Link zum Angebot: https://www.sharednc.com/de/berlin/mitte-arbeitsplatz-227512 shareDnC ist Deutschlands führende Plattform für flexible Büros, Coworking und Shared Offices. Auf https://www.sharednc.com findest du das passende Büro für dein Business. Die größte Auswahl an flexiblen Büros, Coworking Spaces oder Bürogemeinschaften - vom einzelnen Schreibtischplatz bis zum kompletten Büro. Alle Büros 100% provisionsfrei, mit All-in-Mieten, sofort verfügbar und mit flexiblen Vertragslaufzeiten! # Ausstattung Ausstattungsmerkmale: - W-LAN - Reinigung - Drucker/Kopierer - Firmenschild - Postadresse - Möbliert - Barrierefrei - Küche - Parkplatz - Warmmiete: 299,00 € - Bürofläche: ca. 4 m² # Lagebeschreibung noch nicht ausgefüllt Anbieter-Objekt-ID: 227512 X (function(){const displayAdBackwardsCompatible = false; const opts = {}; opts.markdownSourceElementId = \"viewad-description-text\"; opts.postProcessParagraphs = displayAdBackwardsCompatible; window.adMarkdownViewer?.render(opts); })();",
+   "lat": 52.5115078125,
+   "lng": 13.416281249999999,
+   "location_precise": false,
+   "score": 0,
+   "verdict": "no",
+   "summary": "",
+   "pros": [],
+   "cons": [],
+   "questions_de": [],
+   "contact_message_de": "[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "first_seen": "2026-12-02T09:03:46+00:00",
+   "last_seen": "2026-12-02T09:03:46+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3587618587",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/high-end-songwriting-und-recording-studio-in-berlin-abgeschlossener-bueroraum/3587618587-277-3519",
+   "source": "Kleinanzeigen",
+   "title": "Studio di registrazione high‑end, ufficio chiuso a Berlino",
+   "profile": "pole",
+   "postal_code": "10119",
+   "district": "Mitte",
+   "address": "Brunnenstraße",
+   "area_m2": 15.0,
+   "rent_eur": 800.0,
+   "rent_type": "warm",
+   "price_per_m2": 53.3,
+   "available_from": "Sofort",
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/46/469f0f87-3dd0-4e09-832c-bf0035077a61?rule=$_59.AUTO",
+   "description": "High-End Songwriting und Recording Studio in Berlin: abgeschlossener Büroraum | (Objekt-Nr.: 226300 BI) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: kleines Studio Flexible Konditionen Mindestlaufzeit: Keine Kündigungsfrist: 2 Wochen zum Monatsende Verfügbar ab: Sofort Möbliert: Ja Unsere Studios sind Hi... |  (Objekt-Nr.: 226300 BI) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: kleines... 15 m² 800 € Bürosuche sharednc.com | 800 € | Beschreibung (Objekt-Nr.: 226300 BI) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: kleines Studio **Flexible Konditionen** Mindestlaufzeit: Keine Kündigungsfrist: 2 Wochen zum Monatsende Verfügbar ab: Sofort Möbliert: Ja Unsere Studios sind High End Songwriting und Recording Studios, die sich auch wunderbar zum produzieren und mischen eignen. Gelegen in der Brunnenstraße, fußläufig von der Rosenthaler und der Torstraße entfernt und mit einem wunderschönen Blick auf den idyllischen Weinbergspark, versprühen die Studios einen einzigartigen Vibe, der alle Kreativen sofort in seinen Bann zieht. Es erwarten Euch ein Studio, zwei Bäder mit Dusche, eine Küche und auf Wunsch ein extra Meetingraum. Das Ganze verteilt auf zwei Etagen, mit Café, Tee und Wasser inklusive. Egal ob Mac oder PC: wir sind auf alle Anschlüsse vorbereitet. Einfach Rechner mitbringen, anschließen und gib ihm! Das Studio kostet 150€ pro Tag. Der Meetingraum kann bei Bedarf für 50€ dazugebucht werden. Wir freuen uns auf Euch! Einen Termin zur Besichtigung vereinbaren Sie am einfachsten direkt über unsere Online-Plattform https://www.shareDnC.com. Folgen Sie einfach dem unten stehenden Link, um weitere Informationen zum Angebot zu erhalten. Über den gelben Button \"Anbieter kontaktieren\" können Sie mit dem Vermieter in Kontakt treten. Link zum Angebot: https://www.sharednc.com/de/berlin/High-End-Songwriting-und-Recording-Studio shareDnC ist Deutschlands führende Plattform für flexible Büros, Coworking und Shared Offices. Auf https://www.sharednc.com findest du das passende Büro für dein Business. Die größte Auswahl an flexiblen Büros, Coworking Spaces oder Bürogemeinschaften - vom einzelnen Schreibtischplatz bis zum kompletten Büro. Alle Büros 100% provisionsfrei, mit All-in-Mieten, sofort verfügbar und mit flexiblen Vertragslaufzeiten! # Ausstattung Es erwarten Euch ein Studio, zwei Bäder mit Dusche, eine Küche und auf Wunsch ein extra Meetingraum. Das Ganze verteilt auf zwei Etagen, mit Café, Tee und Wasser inklusiv",
+   "lat": 52.52674609375,
+   "lng": 13.410554687500001,
+   "location_precise": false,
+   "score": 0,
+   "verdict": "no",
+   "summary": "Offerta di un piccolo ufficio/studio di 15 m², non adatto per un pole‑dance studio per le dimensioni e la destinazione d'uso.",
+   "pros": [
+    "Posizione centrale vicino al Weinbergspark",
+    "Arredato e pronto all'uso",
+    "Inclusi servizi di cucina e bagno"
+   ],
+   "cons": [
+    "Superficie troppo piccola (15 m²)",
+    "Altezza soffitto non indicata, probabilmente insufficiente",
+    "Destinazione d'uso ufficio, non sport/fitness",
+    "Prezzo giornaliero, non canone mensile"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe?",
+    "Ist eine Umnutzung zu Sport/Freizeit möglich?",
+    "Gibt es eine Möglichkeit, den Mietpreis auf monatlicher Basis zu vereinbaren?",
+    "Sind die Räumlichkeiten barrierefrei erreichbar?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das angebotene Büro in der Brunnenstraße und würde gern einen Besichtigungstermin vereinbaren. Mit freundlichen Grüßen, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "first_seen": "2026-12-02T09:04:07+00:00",
+   "last_seen": "2026-12-02T09:04:07+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3587617751",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kreative-schreibtischplaetze-im-studio-prenzlauer-berg-24-7-zugriff/3587617751-277-3490",
+   "source": "Kleinanzeigen",
+   "title": "Spazi di lavoro condivisi a Prenzlauer Berg – 24/7",
+   "profile": "pole",
+   "postal_code": "10439",
+   "district": "Prenzlauer Berg",
+   "address": "Kanzowstraße, 10439 Pankow - Prenzlauer Berg",
+   "area_m2": null,
+   "rent_eur": 196.0,
+   "rent_type": "warm",
+   "price_per_m2": null,
+   "available_from": "Sofort",
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b0/b08771b4-f7e5-4898-96da-a534c9a5ee29?rule=$_59.AUTO",
+   "description": "Kreative Schreibtischplätze im Studio Prenzlauer Berg – 24/7 Zugriff | (Objekt-Nr.: 219763 DG) Objektkategorie: Schreibtischplatz Titel des Angebots: Schreibtischplätze Flexible Konditionen Mindestlaufzeit: 3 Monate Kündigungsfrist: 30 Tage zum Monatsende Verfügbar ab: Sofort Achtung: Die hier angegebene Fläche von 4... |  (Objekt-Nr.: 219763 DG) Objektkategorie: Schreibtischplatz Titel des Angebots:... 4 m² 196 € Bürosuche sharednc.com | 196 € | Beschreibung (Objekt-Nr.: 219763 DG) Objektkategorie: Schreibtischplatz Titel des Angebots: Schreibtischplätze **Flexible Konditionen** Mindestlaufzeit: 3 Monate Kündigungsfrist: 30 Tage zum Monatsende Verfügbar ab: Sofort Achtung: Die hier angegebene Fläche von 4qm entspricht der rein theoretischen Fläche, die ein einzelner Arbeitsplatz in etwa in Anspruch nimmt. We offer a single space desk to join our creative studio. Currently we are 3 german Freelancers-Writers working in the film- and ad-industry, plus a back-office with a super-soundproof sound-studio. The rent incl. your desk and super fast wifi. The studio offers a fridge, coffee-machine and a relaxed environment, set in the heart of P-Berg between Helmholzplatz and S-Bahn Prenzlauer Allee. It's a place you can use 24/7. If you also work freelance and creatively, looking for a designated space to work and would like to join us, please reach out and get in touch. Minimum rent is 3 months. Einen Termin zur Besichtigung vereinbaren Sie am einfachsten direkt über unsere Online-Plattform https://www.shareDnC.com. Folgen Sie einfach dem unten stehenden Link, um weitere Informationen zum Angebot zu erhalten. Über den gelben Button \"Anbieter kontaktieren\" können Sie mit dem Vermieter in Kontakt treten. Link zum Angebot: https://www.sharednc.com/de/berlin/WRITERS-DESK-IN-STUDIO-PRENZLAUER-BERG-KANZOWSTRASSE%29 shareDnC ist Deutschlands führende Plattform für flexible Büros, Coworking und Shared Offices. Auf https://www.sharednc.com findest du das passende Büro für dein Business. Die größte Auswahl an flexiblen Büros, Coworking Spaces oder Bürogemeinschaften - vom einzelnen Schreibtischplatz bis zum kompletten Büro. Alle Büros 100% provisionsfrei, mit All-in-Mieten, sofort verfügbar und mit flexiblen Vertragslaufzeiten! # Ausstattung KÜHLSCHRANK & TEEKÜCHE VORHANDEN Ausstattungsmerkmale: - W-LAN - 24/7 - Postadresse - Möbliert - Warmmiete: 196,00 € - Bürofläche: ca. 4 m² # Lagebeschreibung noch nicht ausgefüllt Anbieter-Objekt-ID: 219763 DG (function(){const displa",
+   "lat": 52.5522578125,
+   "lng": 13.41,
+   "location_precise": false,
+   "score": 0,
+   "verdict": "no",
+   "summary": "Offerta di scrivanie condivise di 4 m² a Prenzlauer Berg, non adatta per uno studio di pole dance.",
+   "pros": [
+    "Posizione centrale a Prenzlauer Berg",
+    "Accesso 24/7",
+    "Inclusi Wi‑Fi e cucina"
+   ],
+   "cons": [
+    "Superficie troppo piccola (4 m²)",
+    "Nessuna informazione su altezza soffitto",
+    "Non è uno spazio per attività sportive",
+    "Non è un locale commerciale tradizionale"
+   ],
+   "questions_de": [],
+   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für das Angebot und würde gern einen Besichtigungstermin vereinbaren. Mit freundlichen Grüßen, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "first_seen": "2026-12-02T09:04:28+00:00",
+   "last_seen": "2026-12-02T09:04:28+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3587613332",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/4er-bueroinsel-im-loft-berlin-mitte-24-7-zugang-kaffee-flatrate/3587613332-277-3504",
+   "source": "Kleinanzeigen",
+   "title": "Co‑Working Desk Island in Loft Berlin-Mitte",
+   "profile": "pole",
+   "postal_code": "10115",
+   "district": "Mitte",
+   "address": "Chausseestraße, 10115 Mitte - Wedding",
+   "area_m2": null,
+   "rent_eur": 1980.0,
+   "rent_type": "warm",
+   "price_per_m2": null,
+   "available_from": "Sofort",
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c3/c3299426-5404-4c5c-9980-1579206cf9f9?rule=$_59.AUTO",
+   "description": "4er-Büroinsel im Loft Berlin-Mitte: 24/7 Zugang, Kaffee-Flatrate | (Objekt-Nr.: 219196 EW) Objektkategorie: Schreibtischplatz Titel des Angebots: BÜROINSEL (4 Arbeitsplätze) Beschreibung: Schreibtischinsel mit 4 voll ausgestatteten Arbeitsplätzen (Maße ca. 4,20 x 1,10), Container, ergo. Stuhl (VITRA), 2 abschließ... |  (Objekt-Nr.: 219196 EW) Objektkategorie: Schreibtischplatz Titel des Angebots: BÜROINSEL (4... 4 m² 1.980 € Bürosuche sharednc.com | 1.980 € | Beschreibung (Objekt-Nr.: 219196 EW) Objektkategorie: Schreibtischplatz Titel des Angebots: BÜROINSEL (4 Arbeitsplätze) Beschreibung: Schreibtischinsel mit 4 voll ausgestatteten Arbeitsplätzen (Maße ca. 4,20 x 1,10), Container, ergo. Stuhl (VITRA), 2 abschließbare Schränke, Telefon auf Anfrage, Drucker-Nutzung, WLAN/LAN, Besprechungsraum zur Mitbenutzung, Küche (Mikrowelle), Getränke (Kaffee, Tee, Wasser) **Flexible Konditionen** Mindestlaufzeit: 6 Monate Kündigungsfrist: 3 Monate zum Monatsende Verfügbar ab: Sofort Achtung: Die hier angegebene Fläche von 4qm entspricht der rein theoretischen Fläche, die ein einzelner Arbeitsplatz in etwa in Anspruch nimmt. Super Gelegenheit: Wir haben wieder eine Schreibtischinsel mit vier Arbeitsplätzen in unserem schönen Co-Workingspace in einem ruhigen Loftgebäude im Hinterhof in Berlin-Mitte frei! Insgesamt verfügt der offene Co-Workingspace über acht Arbeitsplätze, einen gemütlichen Besprechungs- bzw. Workshopraum mit 6 Plätzen (Whiteboard, Flipchart, Monitor, Apple-TV/Airplay) sowie eine kleine Kaffee-/Tee-Küche. Top Lage: - U-Bahnhof Schwartzkopffstraße (U6) direkt vor der Tür, - 10 Minuten zu Fuß zum Hauptbahnhof, - Sehr ruhig im 3. Hinterhof, - Einkaufsmöglichkeiten und zahlreiche Restaurants. Ideal für: - Kleine Beratungsfirmen, - Kommunikations- oder Marketingagenturen, - Unternehmensberatung, - Steuerkanzlei. Ihr bekommt: - nette Co-WorkerInnen aus der Kommunikations- und Berater-Branche, - Arbeitsplatz jeweils mit Schreibtischcontainer, - ergonomischer Schreibtischstuhl (Vitra), - Regalfläche und abschließbare Schränke, - Farblaser-Drucker im Netzwerk, - Besprechungsraum zur Nutzung nach Absprache/Reservierung, - Kaffee-/Teeküche mit Kühlschrank, Mikrowelle, Siebträger-Espressomaschine, Wasserkocher, Geschirrspülmaschine - Getränkeflatrate inklusive (Wasser, Kaffee, Tee) - Reinigung inkl. - Schlüssel für flexiblen Zugang (24/7) Leider ist die Vermietung nur an vorsteuerabzugsberechtigte Unternehmen bzw. Selbständige möglich. Einen Termin zur Besichtigung",
+   "lat": 52.53169921875,
+   "lng": 13.381563281250001,
+   "location_precise": false,
+   "score": 0,
+   "verdict": "no",
+   "summary": "L'annuncio propone una postazione di coworking in un loft, non un locale commerciale da affittare per uno studio di pole dance.",
+   "pros": [
+    "Posizione centrale a Mitte",
+    "Accesso 24/7",
+    "Cucina e caffè inclusi"
+   ],
+   "cons": [
+    "Spazio molto piccolo (4 m²)",
+    "Non è un locale indipendente, ma una postazione condivisa",
+    "Mancano altezza soffitto e area adeguata per pole dance",
+    "Uso limitato a attività di coworking"
+   ],
+   "questions_de": [
+    "Ist die Fläche frei nutzbar oder nur als Schreibtischplatz?",
+    "Gibt es die Möglichkeit, den Raum für sportliche Aktivitäten umzubauen?",
+    "Wie hoch ist die Deckenhöhe im Loft?",
+    "Ist eine Genehmigung für Sport/Fitness‑Nutzung möglich?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für das angebotene Loft in Berlin-Mitte und würde gern einen Besichtigungstermin vereinbaren, um zu prüfen, ob es für unser Pole‑Dance‑Studio geeignet ist.\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "first_seen": "2026-12-02T09:04:50+00:00",
+   "last_seen": "2026-12-02T09:04:50+00:00",
    "active": true
   }
  ]
