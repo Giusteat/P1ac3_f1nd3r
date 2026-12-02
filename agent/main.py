@@ -144,6 +144,7 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
         [x for x in store.listings.values() if x.profile == profile.id],
         seen_ids | {x.id for x in new},
         limit=settings.liveness_checks,
+        apply=settings.liveness_apply,
     )
 
     return {"profile": profile.id, "found": len(raws), "new": len(new), "seen_again": seen,

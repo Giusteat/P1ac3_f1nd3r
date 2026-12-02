@@ -7,7 +7,7 @@ import re
 from selectolax.lexbor import LexborHTMLParser
 
 from .models import Listing
-from .net import probe
+from .net import note, probe
 
 log = logging.getLogger(__name__)
 
@@ -39,7 +39,12 @@ def is_gone(status: int | str, final_url: str, text: str, listing: Listing) -> b
     return bool(GONE_TEXT.search(head))
 
 
-def check(listings: list[Listing], seen_ids: set[str], limit: int) -> dict:
+def _title(text: str) -> str:
+    n = LexborHTMLParser(text or "").css_first("title")
+    return (n.text() if n else "")[:90]
+
+
+def check(listings: list[Listing], seen_ids: set[str], limit: int, apply: bool = True) -> dict:
     """Apre la pagina degli annunci attivi non rivisti in questo giro (i più vecchi prima)."""
     todo = [l for l in listings if l.active and l.id not in seen_ids]
     todo.sort(key=lambda l: l.last_seen or "")
@@ -49,9 +54,11 @@ def check(listings: list[Listing], seen_ids: set[str], limit: int) -> dict:
         verdict = is_gone(status, final_url, text, listing)
         checked += 1
         if verdict is True:
-            listing.active = False
             closed += 1
-            log.info("Chiuso: %s (%s)", listing.title, listing.url)
+            note(f"Chiuso? {listing.id}: stato {status}, url finale {final_url[:110]}, titolo {_title(text)!r}")
+            if apply:
+                listing.active = False
+                log.info("Chiuso: %s (%s)", listing.title, listing.url)
         elif verdict is None:
             unknown += 1
     return {"checked": checked, "closed": closed, "unknown": unknown}

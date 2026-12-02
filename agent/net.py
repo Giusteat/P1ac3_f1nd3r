@@ -21,7 +21,7 @@ def record(url: str, status: int | str) -> None:
 
 
 def note(msg: str) -> None:
-    if len(DIAG["notes"]) < 30:
+    if len(DIAG["notes"]) < 60:
         DIAG["notes"].append(msg[:300])
 
 HEADERS = {
