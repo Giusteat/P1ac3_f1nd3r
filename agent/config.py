@@ -91,8 +91,8 @@ class Settings:
     kleinanzeigen_pages: int = _env_int("KIEZ_KA_PAGES", 2)
     # Pagine di annunci da ricontrollare a ogni giro per sapere se sono stati chiusi
     liveness_checks: int = _env_int("KIEZ_LIVENESS_CHECKS", 40)
-    # Finché il controllo non è verificato, registra soltanto (KIEZ_LIVENESS_APPLY=1 per chiudere davvero)
-    liveness_apply: bool = field(default_factory=lambda: os.getenv("KIEZ_LIVENESS_APPLY") == "1")
+    # Segna davvero come chiusi gli annunci tolti (KIEZ_LIVENESS_APPLY=0 per registrare soltanto)
+    liveness_apply: bool = field(default_factory=lambda: os.getenv("KIEZ_LIVENESS_APPLY", "1") == "1")
     web_discovery: bool = field(default_factory=lambda: os.getenv("KIEZ_WEB_DISCOVERY", "1") == "1")
     telegram_token: str | None = _env("TELEGRAM_BOT_TOKEN")
     telegram_chat_id: str | None = _env("TELEGRAM_CHAT_ID")
