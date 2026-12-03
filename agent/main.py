@@ -19,7 +19,7 @@ from .kind import kind_of
 from .rents import resolve as resolve_rents
 from .models import Listing, RawListing
 from .net import DIAG
-from .sources import immobilo, immowelt, kleinanzeigen, web
+from .sources import immobilo, immoscout_apify, immowelt, kleinanzeigen, web
 from .store import Store, now_iso
 
 log = logging.getLogger("place-finder")
@@ -92,6 +92,7 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
             log.warning("Fonte %s non riuscita: %s", source.__name__, e)
             from .net import note
             note(f"Fonte {source.__name__.rsplit('.', 1)[-1]}: errore {type(e).__name__}: {e}"[:200])
+    raws += immoscout_apify.collect(profile, settings.apify_token, settings.apify_every_hours, settings.apify_max_usd)
     if use_web and settings.web_discovery:
         raws += web.collect(profile, known, max_new=10)
 

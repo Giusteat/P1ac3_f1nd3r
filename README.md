@@ -45,6 +45,15 @@ Per provare modifiche all'app senza toccare quella vera: lavora sul branch `ante
 
 Senza chiave l'agente funziona lo stesso, ma usa solo il punteggio a regole.
 
+### ImmoScout24 tramite Apify (facoltativo, gratis fino a 5 $ al mese)
+
+ImmoScout24 blocca i server di GitHub, quindi passa da Apify (lettore `clearpath/immoscout24-api-pro`, circa 1,19 $ ogni 1.000 annunci).
+
+1. Su [console.apify.com](https://console.apify.com) apri *Settings → API & Integrations* e copia il *Personal API token*.
+2. Nel repository aggiungi il secret `APIFY_TOKEN` con quel valore.
+
+L'agente lo usa **una volta al giorno**, chiede solo gli annunci nuovi rispetto al giro precedente e ha un tetto di 0,15 $ a giro: al massimo circa 4,50 $ al mese, dentro il piano gratuito. Le ricerche sono in `immoscout_urls` nel profilo: puoi sostituirle con l'indirizzo di una tua ricerca filtrata su immobilienscout24.de.
+
 ### Notifiche Telegram (facoltative)
 
 1. Su Telegram scrivi a **@BotFather**, manda `/newbot` e segui le istruzioni. Ti dà un *token*.

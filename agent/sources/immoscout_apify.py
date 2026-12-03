@@ -1,0 +1,118 @@
+"""ImmoScout24 tramite Apify (lettore "clearpath/immoscout24-api-pro").
+
+ImmoScout24 blocca i server di GitHub, Apify no. Piano gratuito Apify: 5 $ al mese.
+Per restarci dentro: un giro al giorno, solo annunci nuovi (monitorMode), tetto di spesa per giro.
+"""
+from __future__ import annotations
+
+import json
+import logging
+from datetime import datetime, timedelta, timezone
+
+import httpx
+
+from .. import config
+from ..config import Profile
+from ..models import RawListing
+from ..net import note
+
+log = logging.getLogger(__name__)
+
+ACTOR = "clearpath~immoscout24-api-pro"
+STATE = "apify_state.json"
+
+
+def _due(every_hours: int) -> bool:
+    path = config.DATA_DIR / STATE
+    if not path.exists():
+        return True
+    last = json.loads(path.read_text()).get("last_run")
+    if not last:
+        return True
+    return datetime.now(timezone.utc) - datetime.fromisoformat(last) >= timedelta(hours=every_hours) - timedelta(minutes=30)
+
+
+def _mark_run(count: int) -> None:
+    path = config.DATA_DIR / STATE
+    path.write_text(json.dumps({"last_run": datetime.now(timezone.utc).isoformat(), "last_count": count}))
+
+
+def _num(v):
+    try:
+        f = float(v)
+        return f if f > 0 else None
+    except (TypeError, ValueError):
+        return None
+
+
+def to_raw(item: dict) -> RawListing | None:
+    expose = item.get("expose_id") or item.get("id")
+    url = item.get("listing_url") or (f"https://www.immobilienscout24.de/expose/{expose}" if expose else None)
+    if not expose or not url:
+        return None
+    cold, total = _num(item.get("rent_cold")), _num(item.get("rent_total"))
+    charges = _num(item.get("ancillary_costs"))
+    area = next((_num(item.get(k)) for k in ("size", "usable_area", "total_area", "main_floor_space") if _num(item.get(k))), None)
+    parts = [str(item.get("title") or "")]
+    if cold:
+        parts.append(f"Kaltmiete {cold:.0f} €")
+    if charges:
+        parts.append(f"Nebenkosten {charges:.0f} €")
+    if total:
+        parts.append(f"Warmmiete {total:.0f} €")
+    if item.get("floor") not in (None, ""):
+        parts.append(f"Etage {item.get('floor')}")
+    for key in ("description", "description_note", "furnishing_note", "location_note", "other_note"):
+        if item.get(key):
+            parts.append(str(item[key]))
+    pics = item.get("pictures") or []
+    image = None
+    if pics and isinstance(pics[0], dict):
+        image = pics[0].get("web_url") or pics[0].get("full_url") or pics[0].get("preview_url")
+    address = item.get("address_line_1")
+    zip_code = str(item.get("zip_code") or "") or None
+    return RawListing(
+        id=f"is24-{expose}",
+        url=url,
+        source="ImmoScout24",
+        title=str(item.get("title") or "Annuncio ImmoScout24"),
+        text=" | ".join(p for p in parts if p)[:4000],
+        postal_code=zip_code,
+        area_m2=area,
+        rent_eur=cold or total,
+        address=f"{address}, {zip_code} Berlin" if address and zip_code else None,
+        image=image,
+    )
+
+
+def collect(profile: Profile, token: str | None, every_hours: int, max_usd: float) -> list[RawListing]:
+    if not token:
+        return []
+    urls = profile.immoscout_urls
+    if not urls or not _due(every_hours):
+        return []
+    try:
+        r = httpx.post(
+            f"https://api.apify.com/v2/acts/{ACTOR}/run-sync-get-dataset-items",
+            params={"token": token, "timeout": 300, "maxTotalChargeUsd": max_usd},
+            json={"startUrls": urls, "monitorMode": True, "pageLimit": 2},
+            timeout=330,
+        )
+    except httpx.HTTPError as e:
+        note(f"Apify/ImmoScout24: {type(e).__name__}")
+        return []
+    if r.status_code not in (200, 201):
+        note(f"Apify/ImmoScout24: HTTP {r.status_code} {r.text[:160]}")
+        return []
+    try:
+        items = r.json()
+    except ValueError:
+        note("Apify/ImmoScout24: risposta non leggibile")
+        return []
+    _mark_run(len(items))
+    out = [x for x in (to_raw(i) for i in items if isinstance(i, dict)) if x]
+    allowed = profile.all_postal_codes
+    kept = [x for x in out if x.postal_code in allowed]
+    log.info("ImmoScout24 (Apify): %d annunci nuovi, %d nei CAP", len(out), len(kept))
+    note(f"ImmoScout24 (Apify): {len(out)} annunci nuovi, {len(kept)} nei CAP")
+    return kept

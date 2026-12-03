@@ -26,6 +26,7 @@ class Profile:
     kleinanzeigen_queries: list[str]
     web_search_queries: list[str]
     requirements: str
+    immoscout_urls: list[str] = field(default_factory=list)
     active: bool = True
     _plz_to_district: dict[str, str] = field(default_factory=dict, repr=False)
 
@@ -56,6 +57,7 @@ def load_profile(path: Path) -> Profile:
         kleinanzeigen_queries=raw.get("kleinanzeigen_queries", []),
         web_search_queries=raw.get("web_search_queries", []),
         requirements=raw.get("requirements", ""),
+        immoscout_urls=raw.get("immoscout_urls", []),
         active=raw.get("active", True),
     )
 
@@ -95,6 +97,9 @@ class Settings:
     liveness_checks: int = _env_int("KIEZ_LIVENESS_CHECKS", 40)
     # Segna davvero come chiusi gli annunci tolti (KIEZ_LIVENESS_APPLY=0 per registrare soltanto)
     liveness_apply: bool = field(default_factory=lambda: os.getenv("KIEZ_LIVENESS_APPLY", "1") == "1")
+    apify_token: str | None = _env("APIFY_TOKEN")
+    apify_every_hours: int = _env_int("KIEZ_APIFY_EVERY_HOURS", 24)
+    apify_max_usd: float = field(default_factory=lambda: float(os.getenv("KIEZ_APIFY_MAX_USD") or 0.15))
     web_discovery: bool = field(default_factory=lambda: os.getenv("KIEZ_WEB_DISCOVERY", "1") == "1")
     telegram_token: str | None = _env("TELEGRAM_BOT_TOKEN")
     telegram_chat_id: str | None = _env("TELEGRAM_CHAT_ID")

@@ -36,6 +36,12 @@ kleinanzeigen_queries:
   - büro erdgeschoss
   - halle
 
+# ImmoScout24 via Apify (serve il secret APIFY_TOKEN). Puoi sostituirle con le tue ricerche:
+# imposta i filtri su immobilienscout24.de e copia qui l'indirizzo della pagina dei risultati.
+immoscout_urls:
+  - https://www.immobilienscout24.de/Suche/de/berlin/berlin/einzelhandel-mieten?price=-3500.0&sorting=2
+  - https://www.immobilienscout24.de/Suche/de/berlin/berlin/buero-mieten?price=-3500.0&sorting=2
+
 # Ricerche sul web fatte dall'agente (Claude + web search)
 web_search_queries:
   - Gewerbefläche mieten Prenzlauer Berg Loft Studio hohe Decken

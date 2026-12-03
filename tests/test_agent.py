@@ -227,3 +227,24 @@ def test_immowelt_and_immobilo():
     assert (b.postal_code, b.area_m2, b.rent_eur, b.address) == ("10961", 79.0, 1900.0, "Gneisenaustr. 2, 10961 Berlin")
     assert b.source == "ohne-makler.net (via immobilo)"
     assert b.url.startswith("https://www.immobilo.de/immobilien/")
+
+
+def test_immoscout_apify_mapping(tmp_path, monkeypatch):
+    from agent.rents import resolve
+    from agent.sources import immoscout_apify as is24
+    item = {"expose_id": "123456", "listing_url": "https://www.immobilienscout24.de/expose/123456",
+            "title": "Loft im Hinterhof", "rent_cold": 2400, "rent_total": 2850, "ancillary_costs": 450,
+            "usable_area": 140, "zip_code": "10437", "address_line_1": "Kastanienallee 12", "floor": 0,
+            "pictures": [{"web_url": "https://pictures.immobilienscout24.de/x.jpg"}]}
+    raw = is24.to_raw(item)
+    assert (raw.id, raw.postal_code, raw.area_m2, raw.rent_eur) == ("is24-123456", "10437", 140, 2400)
+    assert raw.address == "Kastanienallee 12, 10437 Berlin"
+    r = resolve({}, raw.text, raw.area_m2, raw.rent_eur, None)
+    assert (r.cold, r.charges, r.warm) == (2400, 450, 2850)
+    # senza token non chiama niente
+    assert is24.collect(PROFILE, None, 24, 0.15) == []
+    # una volta al giorno
+    monkeypatch.setattr("agent.config.DATA_DIR", tmp_path)
+    assert is24._due(24) is True
+    is24._mark_run(3)
+    assert is24._due(24) is False
