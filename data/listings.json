@@ -1,31 +1,36 @@
 {
  "meta": {
-  "updated_at": "2026-12-03T11:29:01+00:00",
+  "updated_at": "2026-12-03T11:56:41+00:00",
   "last_run": {
-   "at": "2026-12-03T11:29:01+00:00",
+   "at": "2026-12-03T11:56:41+00:00",
    "profiles": [
     {
      "profile": "pole",
-     "found": 52,
-     "new": 0,
-     "seen_again": 46,
+     "found": 145,
+     "new": 15,
+     "seen_again": 38,
      "upgraded_by_ai": 0,
      "liveness": {
-      "checked": 15,
+      "checked": 23,
       "closed": 2,
       "unknown": 1
      }
     }
    ],
    "expired": 0,
-   "ai_calls": 0,
-   "ai_model": null,
+   "ai_calls": 15,
+   "ai_model": "openai/gpt-oss-120b",
    "ai_configured": true,
    "http": {
-    "www.kleinanzeigen.de 200": 43,
+    "www.kleinanzeigen.de 200": 47,
+    "www.kleinanzeigen.de 403": 2,
+    "www.immowelt.de 200": 12,
+    "www.immowelt.de 410": 2,
+    "www.immobilo.de 200": 13,
+    "www.immobilo.de 404": 9,
     "html.duckduckgo.com 202": 5,
-    "www.immonet.de 200": 1,
-    "www.immobilienscout24.de 401": 1
+    "www.immobilienscout24.de 401": 1,
+    "www.immonet.de 200": 1
    },
    "notes": [
     "Chiuso? ka-3580098018: stato 200, url finale https://www.kleinanzeigen.de/s-gewerbeimmobilien/mitte/c277l3518, titolo 'Gewerbeimmobilien mieten in Mitte - Berlin | kleinanzeigen.de'",
@@ -121,7 +126,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-12-03T11:54:18+00:00",
    "active": true
   },
   {
@@ -177,7 +182,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -289,7 +294,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:57:35+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:51:45+00:00",
    "active": true
   },
   {
@@ -345,7 +350,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:03:55+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:53:35+00:00",
    "active": true
   },
   {
@@ -457,7 +462,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:09:13+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -513,7 +518,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -569,7 +574,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:09+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -625,7 +630,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:05:21+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -681,7 +686,119 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:08:14+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:54:40+00:00",
+   "active": true
+  },
+  {
+   "id": "iw-7e5ebd61-9edd-4c73-a1b2-07dfbaffd1e4",
+   "url": "https://www.immowelt.de/expose/7e5ebd61-9edd-4c73-a1b2-07dfbaffd1e4",
+   "source": "Immowelt",
+   "title": "Spazio commerciale 96 m² in Mitte, 2.366 €/mese netto",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Ladenfläche zur Miete - Berlin - 2.366 € - 96 m² Verkaufsfläche",
+   "postal_code": "10178",
+   "district": "Mitte",
+   "address": "Sophienstraße 8",
+   "area_m2": 96.0,
+   "rent_eur": 2366.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 2366.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": false,
+   "price_per_m2": 24.6,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://mms.immowelt.de/a/e/1/4/ae14e852-ed3b-4880-bc71-29f1eca0ae3a.jpg?w=525&h=394",
+   "description": "1 / 8 Neu 2.366 € Nettomiete zzgl. Nebenkosten Ladenfläche zur Miete 96 m² Verkaufsfläche Sophienstraße 8, Mitte, Berlin (10178) Whisky & Cigars - eine Institution in Berlin-Mitte - sucht nach über 30 Jahren nun einen Nachfolger. Anfang des Jahres wurde Whisky & Cigars in den Innenräumen für eine Bar ausgestattet. So hat es 2 ...",
+   "lat": 52.5251538,
+   "lng": 13.4021472,
+   "location_precise": true,
+   "score": 65,
+   "verdict": "buono",
+   "summary": "Locale di 96 m² in zona centrale di Mitte, prezzo entro il budget e buona metratura, ma mancano informazioni chiave come altezza soffitto e servizi igienici.",
+   "pros": [
+    "Posizione centrale (10178)",
+    "Affitto netto ben sotto il limite di 3500 €",
+    "Superficie adeguata (96 m²)",
+    "Spazio attuale per vendita, quindi ampio e aperto"
+   ],
+   "cons": [
+    "Altezza soffitto non specificata (critica per pole dance)",
+    "Assenza di informazioni su WC/doccia",
+    "Tipo di piano non indicato (potrebbe non essere al piano terra)",
+    "Spese condominiali non indicate"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Raum?",
+    "In welchem Stockwerk befindet sich die Fläche (Erdgeschoss, Untergeschoss etc.)?",
+    "Sind WC und ggf. eine Dusche vorhanden oder nachrüstbar?",
+    "Wie hoch sind die Nebenkosten bzw. die Betriebskosten pro Monat?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich sehr für die Ladenfläche in der Sophienstraße 8, 10178 Berlin. Könnten Sie mir bitte weitere Details zur Deckenhöhe, zu den vorhandenen Sanitäranlagen und zu den Nebenkosten mitteilen? Ich würde die Räumlichkeiten gern besichtigen. Vielen Dank! Mit freundlichen Grüßen, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T11:53:56+00:00",
+   "last_seen": "2026-12-03T11:53:56+00:00",
+   "active": true
+  },
+  {
+   "id": "iw-a1fee48a-f786-4d99-8751-4c9fb2e2e704",
+   "url": "https://www.immowelt.de/expose/a1fee48a-f786-4d99-8751-4c9fb2e2e704",
+   "source": "Immowelt",
+   "title": "Locale commerciale 127 m² a Prenzlauer Berg, 1.800 €/mese",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Ladenfläche zur Miete - Berlin - 1.800 € - 5 Zimmer, 127,7 m² Verkaufsfläche",
+   "postal_code": "10439",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": 127.7,
+   "rent_eur": 1800.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 1800.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 14.1,
+   "available_from": null,
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://mms.immowelt.de/b/f/d/4/bfd4a1a2-244a-44d5-805c-a11ffcbb9f6e.jpg?w=525&h=394",
+   "description": "1 / 7 1.800 € Nettomiete Ladenfläche zur Miete 5 Zimmer · 127,7 m² Verkaufsfläche · C Prenzlauer Berg, Berlin (10439) - Gewerbefläche im Erdgeschoss eines gepflegten Altbau - optimaler Standort für Praxis / Büro / Atelier oder Einzelhandel - 4 helle, separate Zimmer (eines hiervon mit direktem Straßenzugang - Ausric...",
+   "lat": 52.55419921875,
+   "lng": 13.40828125,
+   "location_precise": false,
+   "score": 65,
+   "verdict": "buono",
+   "summary": "Locale di 127 m² in un Altbau al piano terra, affitto 1.800 €/mese, ma mancano dati su altezza soffitto, colonne e isolamento acustico.",
+   "pros": [
+    "Superficie adeguata (127 m²)",
+    "Prezzo ben al di sotto del budget",
+    "Piano terra in edificio storico (Altbau)",
+    "Possibilità di suddividere in più stanze"
+   ],
+   "cons": [
+    "Altezza soffitto non indicata (rischio < 2,80 m)",
+    "Nessuna informazione su colonne o spazi liberi",
+    "Assenza di dettagli su servizi igienici, doccia o spogliatoio",
+    "Nessuna indicazione su isolamento acustico"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im gesamten Raum?",
+    "Gibt es tragende Decken oder können freistehende Pole installiert werden?",
+    "Sind im Raum Säulen oder andere bauliche Hindernisse vorhanden?",
+    "Sind Sanitäranlagen (WC, Dusche) oder ein Umkleideraum vorhanden?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für die Ladenfläche im Erdgeschoss (127,7 m²) in Prenzlauer Berg. Könnten Sie mir bitte weitere Details zur Deckenhöhe, den vorhandenen Sanitäranlagen und den baulichen Gegebenheiten mitteilen? Ich würde die Räumlichkeiten gern besichtigen. Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T11:54:40+00:00",
+   "last_seen": "2026-12-03T11:54:40+00:00",
    "active": true
   },
   {
@@ -848,7 +965,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:05:06+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -908,6 +1025,285 @@
    "active": true
   },
   {
+   "id": "iw-31d7556e-bc8c-431f-ac44-55813eba7b71",
+   "url": "https://www.immowelt.de/expose/31d7556e-bc8c-431f-ac44-55813eba7b71",
+   "source": "Immowelt",
+   "title": "Locale commerciale 93 m² al piano terra a Friedrichshain",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Laden zur Miete - Berlin - 20 € - 93 m² Verkaufsfläche",
+   "postal_code": "10245",
+   "district": "Friedrichshain",
+   "address": null,
+   "area_m2": 93.0,
+   "rent_eur": 1860.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 1860.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 20.0,
+   "available_from": null,
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://mms.immowelt.de/8/3/9/d/839d3f91-ded1-49a4-b555-62c52d7ba314.jpg?w=525&h=394",
+   "description": "1 / 6 20 €/m² Laden zur Miete · provisionsfrei 93 m² Verkaufsfläche Friedrichshain, Berlin (10245) Der Laden befindet sich im Erdgeschoss eines historischen Bürohauses, in Ecklage als Abschluss einer Ladenzeile neben weiteren Läden mit Gastronomieangebot. Benachbart gibt es bereits Pizza, Bäcker, ...",
+   "lat": 52.5012890625,
+   "lng": 13.4624296875,
+   "location_precise": false,
+   "score": 55,
+   "verdict": "forse",
+   "summary": "Locale di 93 m² al piano terra in un edificio storico di Friedrichshain, affitto 1.860 €/mese, ma mancano dati cruciali come l’altezza del soffitto e la possibilità di installare pali.",
+   "pros": [
+    "Superficie adeguata (93 m²)",
+    "Piano terra, buona visibilità",
+    "Posizione centrale in Friedrichshain",
+    "Provisionsfrei (senza provvigione)"
+   ],
+   "cons": [
+    "Altezza soffitto non specificata (rischio <2,80 m)",
+    "Nessuna informazione su servizi igienici o spogliatoi",
+    "Possibili limitazioni d'uso per sport/aerial",
+    "Spese condominiali non indicate"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Laden?",
+    "Sind Umbaumaßnahmen für Sport- bzw. Pole‑Fitness‑Nutzung genehmigt?",
+    "Gibt es vorhandene Sanitäranlagen (WC, Dusche) im Objekt?",
+    "Wie hoch sind die monatlichen Nebenkosten (Betriebskosten)?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Ladenlokal in Friedrichshain (10245). Könnten Sie mir bitte weitere Details zur Deckenhöhe, den Nebenkosten und den vorhandenen Sanitäranlagen mitteilen? Ich würde das Objekt gern besichtigen. Vielen Dank! [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T11:52:29+00:00",
+   "last_seen": "2026-12-03T11:52:29+00:00",
+   "active": true
+  },
+  {
+   "id": "iw-a818ae16-4225-4c25-9598-a63c4576a120",
+   "url": "https://www.immowelt.de/expose/a818ae16-4225-4c25-9598-a63c4576a120",
+   "source": "Immowelt",
+   "title": "Locale commerciale 135 m² a Prenzlauer Berg",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Laden zur Miete - Berlin - 2.750 € - 7 Zimmer, 135,8 m² Verkaufsfläche",
+   "postal_code": "10437",
+   "district": "Prenzlauer Berg",
+   "address": "Cantianstraße 18",
+   "area_m2": 135.8,
+   "rent_eur": 2750.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 2750.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": false,
+   "price_per_m2": 20.3,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://mms.immowelt.de/6/a/0/2/6a02cc08-25c5-4045-9401-71d8655e5934.jpg?w=525&h=394",
+   "description": "1 / 9 Neu 2.750 € Nettomiete zzgl. Nebenkosten Laden zur Miete 7 Zimmer · 135,8 m² Verkaufsfläche · E Cantianstraße 18, Prenzlauer Berg, Berlin (10437) Zur Vermietung steht eine attraktive Gewerbefläche mit einer Gesamtgröße von ca. 135,80 m² in gefragter Lage der Berliner Cantianstraße. Die Einheit überzeugt durch ihre vielseitigen Nutzungsmöglichk...",
+   "lat": 52.5467752,
+   "lng": 13.4101163,
+   "location_precise": true,
+   "score": 55,
+   "verdict": "forse",
+   "summary": "Locale di 135 m² in zona centrale, affitto entro il budget, ma mancano dati cruciali (altezza soffitto, struttura portante, servizi igienici).",
+   "pros": [
+    "Superficie adeguata (135 m²)",
+    "Affitto netto 2.750 € sotto il limite di 3.500 €",
+    "Posizione molto richiesta a Prenzlauer Berg"
+   ],
+   "cons": [
+    "Altezza soffitto non indicata (rischio <2,80 m)",
+    "Nessuna informazione su WC/doccia",
+    "Ignoto se l'immobile è portante o consente pali autoportanti",
+    "Uso sportivo non specificato"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im gesamten Raum?",
+    "Ist die Decke tragfähig bzw. können freistehende Pole installiert werden?",
+    "Gibt es vorhandene Sanitäranlagen (WC, Dusche) oder ist ein Ausbau möglich?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness (Pole‑Dance) genehmigungsfähig?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für die Gewerbefläche in der Cantianstraße 18. Könnten Sie mir bitte weitere Details zur Deckenhöhe, Tragfähigkeit und den sanitären Einrichtungen mitteilen? Ich würde die Räumlichkeiten gern besichtigen. Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T11:55:02+00:00",
+   "last_seen": "2026-12-03T11:55:02+00:00",
+   "active": true
+  },
+  {
+   "id": "iw-01ec7b82-b756-42c7-8d0d-391429a6534c",
+   "url": "https://www.immowelt.de/expose/01ec7b82-b756-42c7-8d0d-391429a6534c",
+   "source": "Immowelt",
+   "title": "Locale commerciale 247 m² a Mitte, 3.494 €/mese netti",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Laden zur Miete - Berlin - 3.494 € - 8 Zimmer, 247,1 m² Verkaufsfläche",
+   "postal_code": "10179",
+   "district": "Mitte",
+   "address": "Wassergasse 1",
+   "area_m2": 247.1,
+   "rent_eur": 3494.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 3494.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": true,
+   "price_per_m2": 14.1,
+   "available_from": null,
+   "floor": "piano terra e seminterrato",
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://mms.immowelt.de/7/1/8/1/71818fe1-3af0-45b5-ae4e-7bd8e4f8224c.jpg?w=525&h=394",
+   "description": "IMRECON Ingo Meye Real Estate Consulting 1 / 7 3.494 € Nettomiete zzgl. Nebenkosten Laden zur Miete · provisionsfrei 8 Zimmer · 247,1 m² Verkaufsfläche Wassergasse 1, Mitte, Berlin (10179) Die Einheit eignet sich sowohl als Laden-, wie auch Gastronomiefläche. Von der Gesamtfläche von 247 m² befinden sich rd. 128 m² im EG und 119 m² im KG (Gewölbekeller).",
+   "lat": 52.5119357,
+   "lng": 13.4133758,
+   "location_precise": true,
+   "score": 45,
+   "verdict": "forse",
+   "summary": "Locale ampio di 247 m² in zona Mitte, affitto entro il budget ma con altezza soffitto non specificata e parte in seminterrato, poco adatto per pole dance.",
+   "pros": [
+    "Superficie ampia (247 m²)",
+    "Prezzo entro il limite massimo",
+    "Posizione centrale (10179)",
+    "Proprietà senza provvigione"
+   ],
+   "cons": [
+    "Altezza soffitto non indicata, probabile insufficiente per pole dance",
+    "Parte del locale è seminterrato (cella), non ideale per rumore e luce",
+    "Mancano servizi come spogliatoi o docce",
+    "Destinazione d'uso indicata per negozio/gastronomia, potrebbe richiedere cambio uso"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Erdgeschoss und im Keller?",
+    "Sind die Räume bereits für sportliche Nutzung (z.B. Sport/Freizeit) zugelassen oder ist eine Nutzungsänderung nötig?",
+    "Wie hoch sind die monatlichen Nebenkosten (Betriebskosten) und sind diese pro m² angegeben?",
+    "Gibt es vorhandene Sanitäranlagen, Umkleideräume oder die Möglichkeit, eine Dusche zu installieren?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für das Ladenlokal in der Wassergasse 1, 10179 Berlin. Könnten Sie mir bitte weitere Details zur Deckenhöhe, den Nebenkosten und den vorhandenen Sanitäranlagen mitteilen? Ich würde das Objekt gern besichtigen. Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T11:50:19+00:00",
+   "last_seen": "2026-12-03T11:50:19+00:00",
+   "active": true
+  },
+  {
+   "id": "iw-0dc1699f-a4a7-481e-8de0-1fc37b715dc3",
+   "url": "https://www.immowelt.de/expose/0dc1699f-a4a7-481e-8de0-1fc37b715dc3",
+   "source": "Immowelt",
+   "title": "Spazio commerciale 210 m² in Mitte, affitto 5.065 €/mese",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Verkaufsfläche zur Miete - Berlin - 24,12 € - 210 m² Verkaufsfläche, teilbar ab 210 m²",
+   "postal_code": "10119",
+   "district": "Mitte",
+   "address": "Neu 24, 10119 Berlin",
+   "area_m2": 210,
+   "rent_eur": 5065.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 5065.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 24.1,
+   "available_from": null,
+   "floor": "piano terra / primo piano (due livelli con scala interna)",
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://mms.immowelt.de/5/0/8/f/508fb1ad-579e-459e-aec8-838052b38840.jpg?w=525&h=394",
+   "description": "1 / 8 Neu 24,12 €/m² Verkaufsfläche zur Miete 210 m² Verkaufsfläche · teilbar ab 210 m² Mitte, Berlin (10119) Die Gewerbefläche befindet sich in einem modernen Wohn- und Geschäftshaus, erstreckt sich auf zwei Etagen mit einer innenliegenden Treppe und verfügt über eine eigene Terrassenfläche mit Zugang zum G...",
+   "lat": 52.53328125,
+   "lng": 13.41085546875,
+   "location_precise": false,
+   "score": 45,
+   "verdict": "forse",
+   "summary": "Locale di 210 m² su due livelli in un edificio misto, ma l'affitto supera di molto il budget e mancano dati cruciali come l'altezza del soffitto.",
+   "pros": [
+    "Superficie ampia (210 m²)",
+    "Possibilità di suddivisione",
+    "Terrassa privata",
+    "Posizione centrale (Mitte, 10119)"
+   ],
+   "cons": [
+    "Affitto 5.065 € > 3.500 € budget",
+    "Altezza soffitto non indicata",
+    "Due piani con scala interna, non unico spazio aperto",
+    "Possibili limitazioni d'uso per sport/fitness"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe in den jeweiligen Etagen?",
+    "Ist die Nutzung als Sport- bzw. Pole‑Fitnessstudio genehmigt oder umbaubar?",
+    "Wie hoch sind die Nebenkosten pro Monat bzw. pro Quadratmeter?",
+    "Gibt es eine Kaltmiete und eine Warmmiete oder ist die genannte Miete inkl. Nebenkosten?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für die Gewerbefläche in der Mitte (10119). Könnten Sie mir bitte weitere Details zur Deckenhöhe, den Nebenkosten und einer möglichen Nutzung als Pole‑Fitnessstudio mitteilen? Ich würde die Fläche gern besichtigen. Vielen Dank! [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T11:51:02+00:00",
+   "last_seen": "2026-12-03T11:51:02+00:00",
+   "active": true
+  },
+  {
+   "id": "iw-99de1555-e968-4ecd-9b40-1c7be27f8c17",
+   "url": "https://www.immowelt.de/expose/99de1555-e968-4ecd-9b40-1c7be27f8c17",
+   "source": "Immowelt",
+   "title": "Locale commerciale 200 m² a Prenzlauer Berg",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Laden zur Miete - Berlin - 2.848 € - 5 Zimmer, 200,3 m² Verkaufsfläche, teilbar ab 97 m²",
+   "postal_code": "10405",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": 200.3,
+   "rent_eur": 2848.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 2848.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 14.2,
+   "available_from": null,
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://mms.immowelt.de/d/2/f/1/d2f1b73a-b5a9-474a-aa35-988ef57e3d0b.jpg?w=525&h=394",
+   "description": "Rachid Dib 1 / 16 2.848 € Nettomiete Laden zur Miete 5 Zimmer · 200,3 m² Verkaufsfläche · teilbar ab 97 m² Prenzlauer Berg, Berlin (10405) Die vielseitig nutzbare Gewerbeeinheit überzeugt durch eine durchdachte Raumaufteilung und flexible Nutzungsmöglichkeiten. Insgesamt stehen fünf gut geschnittene Räume zur Verfügung, die je nach Beda...",
+   "lat": 52.53494140625,
+   "lng": 13.4256875,
+   "location_precise": false,
+   "score": 45,
+   "verdict": "forse",
+   "summary": "Locale di 200 m² in Prenzlauer Berg, affitto 2.848 €/mese (cold). Spazio suddiviso in 5 stanze, ma mancano dati su altezza soffitto, apertura e isolamento acustico, fondamentali per uno studio di pole dance.",
+   "pros": [
+    "Superficie adeguata (200 m²)",
+    "Affitto entro il budget",
+    "Posizione consentita (10405)",
+    "Possibile suddivisione flessibile"
+   ],
+   "cons": [
+    "Altezza soffitto non indicata (critica)",
+    "Spazio suddiviso in più stanze, non open‑space",
+    "Nessuna informazione su isolamento acustico",
+    "Assenza di dettagli su servizi (doccia, spogliatoio)"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im gesamten Laden?",
+    "Gibt es tragende Decken oder kann man freistehende Pole installieren?",
+    "Wie ist die Raumaufteilung – gibt es offene Flächen ohne Stützen?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness ohne Auflagen möglich?"
+   ],
+   "contact_message_de": "Sehr geehrter Herr Dib,\nich interessiere mich für die Gewerbeeinheit in Prenzlauer Berg (10405). Könnten Sie mir bitte weitere Details zur Deckenhöhe, Raumaufteilung und Möglichkeiten einer Nutzungsänderung zum Sport/Fitness mitteilen? Ich würde die Räumlichkeiten gern besichtigen.\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T11:55:23+00:00",
+   "last_seen": "2026-12-03T11:55:23+00:00",
+   "active": true
+  },
+  {
    "id": "ka-3407813965",
    "url": "https://www.kleinanzeigen.de/s-anzeige/hackescher-markt-loft-buero-240-350-m-13-31-ap-dachstuhl-glasfaser-provisionsfrei/3407813965-277-3522",
    "source": "Kleinanzeigen",
@@ -960,7 +1356,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -1016,7 +1412,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:04:16+00:00",
-   "last_seen": "2026-12-02T09:04:50+00:00",
+   "last_seen": "2026-12-03T11:55:02+00:00",
    "active": true
   },
   {
@@ -1072,7 +1468,63 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:03:04+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
+   "active": true
+  },
+  {
+   "id": "iw-84995c1f-059f-412e-8c1b-9d7b834e977a",
+   "url": "https://www.immowelt.de/expose/84995c1f-059f-412e-8c1b-9d7b834e977a",
+   "source": "Immowelt",
+   "title": "Spazio commerciale 200 m² a Mitte, 7.500 €/mese",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Laden zur Miete - Berlin - 7.500 € - 1 Zimmer, 200 m² Verkaufsfläche",
+   "postal_code": "10119",
+   "district": "Mitte",
+   "address": "Rosenthaler Platz",
+   "area_m2": 200.0,
+   "rent_eur": 7500.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 7500.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 37.5,
+   "available_from": null,
+   "floor": "piano terra/maisonette",
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://mms.immowelt.de/d/f/d/f/dfdfe8a4-acc8-413a-8504-df040a47a9fb.jpg?w=525&h=394",
+   "description": "Herr Heiko Rudolph 1 / 5 Neu 7.500 € Nettomiete Laden zur Miete 1 Zimmer · 200 m² Verkaufsfläche Mitte, Berlin (10119) Am belebten Rosenthaler Platz steht eine repräsentative Maisonette-Gewerbefläche mit rund 211,54 m² im Erstbezug zur Vermietung. Die Immobilie verteilt sich auf zwei Etagen eines Neubaus aus dem Jahr...",
+   "lat": 52.53128515625,
+   "lng": 13.407546875000001,
+   "location_precise": false,
+   "score": 35,
+   "verdict": "no",
+   "summary": "Locale ampio di 200 m² in zona centrale, ma l'affitto è più del doppio del budget e mancano informazioni cruciali come l'altezza del soffitto.",
+   "pros": [
+    "Posizione centrale a Mitte",
+    "Ampia superficie (200 m²)",
+    "Distribuzione su due livelli (maisonette)",
+    "Visibilità su Rosenthaler Platz"
+   ],
+   "cons": [
+    "Affitto 7.500 €/mese supera di gran lunga il budget di 3.500 €/mese",
+    "Altezza soffitto non indicata (probabile insufficiente)",
+    "Possibile presenza di scale interne, non ideale per pole dance",
+    "Nessuna informazione su servizi igienici o docce"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe in den beiden Etagen?",
+    "Entfallen die Nebenkosten von der angegebenen Nettomiete?",
+    "Gibt es sanitäre Einrichtungen (WC, Dusche) im Objekt?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness ohne großen Aufwand möglich?"
+   ],
+   "contact_message_de": "Sehr geehrter Herr Rudolph, ich interessiere mich für die Maisonette-Gewerbefläche am Rosenthaler Platz. Könnten Sie mir bitte weitere Details, insbesondere zur Deckenhöhe und zu den Nebenkosten, zukommen lassen? Ich würde die Räumlichkeiten gern besichtigen. Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T11:50:40+00:00",
+   "last_seen": "2026-12-03T11:50:40+00:00",
    "active": true
   },
   {
@@ -1182,7 +1634,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -1238,7 +1690,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -1294,7 +1746,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -1349,7 +1801,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -1405,7 +1857,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -1461,7 +1913,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:55:05+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -1516,7 +1968,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:55:47+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -1572,7 +2024,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:30+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -1628,7 +2080,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:52+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -1796,7 +2248,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:59:43+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -1852,7 +2304,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:00:04+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -1908,7 +2360,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:04:59+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -1963,7 +2415,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:05:43+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -2018,7 +2470,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:04+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -2074,7 +2526,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:26+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -2129,7 +2581,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:47+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -2351,7 +2803,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:03:25+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -2411,6 +2863,336 @@
    "active": true
   },
   {
+   "id": "iw-702b573b-61e5-4bfb-91e9-a5f5ef4d4e37",
+   "url": "https://www.immowelt.de/expose/702b573b-61e5-4bfb-91e9-a5f5ef4d4e37",
+   "source": "Immowelt",
+   "title": "Spazio commerciale 61,7 m² in Friedrichshain",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Verkaufsfläche zur Miete - Berlin - 19,50 € - 61,7 m² Verkaufsfläche, teilbar ab 61,7 m²",
+   "postal_code": "10249",
+   "district": "Friedrichshain",
+   "address": null,
+   "area_m2": 61.7,
+   "rent_eur": 1203.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 1203.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 19.5,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://mms.immowelt.de/5/0/8/f/508fb1ad-579e-459e-aec8-838052b38840.jpg?w=525&h=394",
+   "description": "1 / 1 Neu 19,50 €/m² Verkaufsfläche zur Miete · provisionsfrei 61,7 m² Verkaufsfläche · teilbar ab 61,7 m² Friedrichshain, Berlin (10249) Diese vielseitig nutzbare Gewerbeeinheit besticht durch eine funktionale Aufteilung in drei großzügige Haupträume, die sich ideal als Büro-, Praxis- oder Atelierflächen eignen. Ergänzt wird das Rauma...",
+   "lat": 52.52590234375,
+   "lng": 13.45025390625,
+   "location_precise": false,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Locale di 61,7 m² in Friedrichshain, affitto 1.203 €/mese, ma troppo piccolo e senza informazioni sull’altezza del soffitto o sui servizi richiesti per uno studio di pole dance.",
+   "pros": [
+    "Prezzo di affitto molto inferiore al budget",
+    "Posizione centrale in Friedrichshain",
+    "Provisionsfrei (senza provvigione)",
+    "Spazio suddivisibile"
+   ],
+   "cons": [
+    "Superficie inferiore ai 70 m² minimi richiesti",
+    "Altezza del soffitto non indicata (probabile insufficiente)",
+    "Nessuna informazione su WC, spogliatoio o doccia",
+    "Uso previsto non specificato per attività sportiva"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe in diesem Objekt?",
+    "Gibt es sanitäre Einrichtungen (WC, Umkleide, Dusche) im Raum?",
+    "Ist eine Nutzung als Sport-/Freizeiteinrichtung (Pole Dance) genehmigt oder lässt sich eine Nutzungsänderung beantragen?",
+    "In welchem Stockwerk befindet sich die Einheit und gibt es einen direkten Zugang zum Innenhof oder zur Straße?"
+   ],
+   "contact_message_de": "Guten Tag,\nich interessiere mich für die Gewerbeeinheit mit 61,7 m² in Friedrichshain (Referenz 702b573b-61e5-4bfb-91e9-a5f5ef4d4e37). Könnten Sie mir bitte weitere Details zur Deckenhöhe, den sanitären Einrichtungen und der möglichen Nutzung als Pole‑Dance‑Studio mitteilen? Ich würde die Räumlichkeiten gern besichtigen.\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T11:51:24+00:00",
+   "last_seen": "2026-12-03T11:51:24+00:00",
+   "active": true
+  },
+  {
+   "id": "iw-a67cc26e-628a-4136-842f-c31423176e8f",
+   "url": "https://www.immowelt.de/expose/a67cc26e-628a-4136-842f-c31423176e8f",
+   "source": "Immowelt",
+   "title": "Locale commerciale 81,5 m² in Mitte, affitto 6.959 €/mese",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Laden zur Miete - Berlin - 85,39 € - 1 Zimmer, 81,5 m² Verkaufsfläche",
+   "postal_code": "10117",
+   "district": "Mitte",
+   "address": "Friedrichstraße 189",
+   "area_m2": 81.5,
+   "rent_eur": 6959,
+   "rent_type": null,
+   "rent_cold_eur": 6959,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 85.4,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://mms.immowelt.de/f/3/6/4/f364700a-9f1a-44ff-a259-b1ec88c1a06e.jpg?w=525&h=394",
+   "description": "1 / 18 85,39 €/m² Laden zur Miete 1 Zimmer · 81,5 m² Verkaufsfläche Friedrichstraße 189, Mitte, Berlin (10117) Das Ladenfläche liegt direkt am Ausgang des U- Bhf Stadtmitte. Die Friedrichstr. ist für Ihre Vielfallt an Ladengeschäften bekannt. Geschäfte des täglichen Bedarfs sind in unmittelbarer Nähe. Zum Che...",
+   "lat": 52.5113887,
+   "lng": 13.3890462,
+   "location_precise": true,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Locale di 81,5 m² in zona centrale, ma l'affitto supera di molto il budget e mancano informazioni cruciali come l'altezza del soffitto e la struttura portante.",
+   "pros": [
+    "Buona dimensione (81,5 m²)",
+    "Posizione centrale in Mitte",
+    "Ottimo collegamento con i mezzi pubblici",
+    "Area di vendita già attiva"
+   ],
+   "cons": [
+    "Affitto 6.959 €/mese > budget di 3.500 €/mese",
+    "Altezza soffitto non indicata (probabile insufficiente)",
+    "Possibili colonne o controsoffitti non adatti ai pali",
+    "Uso commerciale tradizionale, rumore e vibrazioni potrebbero essere limitati"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Laden?",
+    "Ist die Decke tragfähig bzw. können freistehende Pole installiert werden?",
+    "Gibt es zusätzliche Nebenkosten oder Servicegebühren?",
+    "Ist eine Nutzungsänderung zu Sport/Freizeit möglich?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Ladenlokal in der Friedrichstraße 189, 10117 Berlin. Könnten Sie mir bitte weitere Details zur Deckenhöhe, Tragfähigkeit und den Nebenkosten mitteilen? Ich würde das Objekt gern besichtigen. Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T11:52:07+00:00",
+   "last_seen": "2026-12-03T11:52:07+00:00",
+   "active": true
+  },
+  {
+   "id": "iw-15e46bd8-6dd3-4aea-a83a-875a2c2c56f1",
+   "url": "https://www.immowelt.de/expose/15e46bd8-6dd3-4aea-a83a-875a2c2c56f1",
+   "source": "Immowelt",
+   "title": "Locale commerciale 82 m² a Prenzlauer Berg",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Laden zur Miete - Berlin - 4.300 € - 82 m² Verkaufsfläche",
+   "postal_code": "10437",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": 82.0,
+   "rent_eur": 4300.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 4300.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 52.4,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://mms.immowelt.de/8/b/2/e/8b2e1f85-2dc4-49ed-a213-6a8d4797a287.jpg?w=525&h=394",
+   "description": "1 / 0 4.300 € Nettomiete zzgl. Nebenkosten Laden zur Miete 82 m² Verkaufsfläche Prenzlauer Berg, Berlin (10437)",
+   "lat": 52.5406640625,
+   "lng": 13.413046875,
+   "location_precise": false,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Locale di 82 m² in Prenzlauer Berg, ma l'affitto supera il budget e mancano dati cruciali come altezza del soffitto e servizi.",
+   "pros": [
+    "Buona posizione centrale",
+    "Superficie adeguata per 6‑10 pali"
+   ],
+   "cons": [
+    "Affitto 4.300 € > 3.500 € budget",
+    "Altezza soffitto non indicata",
+    "Nessuna informazione su WC/vestiario",
+    "Possibile necessità di cambio destinazione d'uso"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe?",
+    "In welchem Stockwerk befindet sich das Objekt?",
+    "Gibt es sanitäre Einrichtungen wie WC und Dusche?",
+    "Ist eine Nutzungsänderung zu Sport/Freizeit möglich?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Ladenlokal in Prenzlauer Berg (10437). Könnten Sie mir bitte weitere Details zu Deckenhöhe, Etage, sanitären Einrichtungen und einer möglichen Nutzungsänderung zum Sportbereich mitteilen? Vielen Dank!\\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T11:52:51+00:00",
+   "last_seen": "2026-12-03T11:52:51+00:00",
+   "active": true
+  },
+  {
+   "id": "iw-f2434a57-4017-44a6-887d-5ca0e74f0614",
+   "url": "https://www.immowelt.de/expose/f2434a57-4017-44a6-887d-5ca0e74f0614",
+   "source": "Immowelt",
+   "title": "Locale commerciale 145 m² in Friedrichshain - 4.352 €/mese",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Laden zur Miete - Berlin - 4.352 € - 145,1 m² Verkaufsfläche",
+   "postal_code": "10245",
+   "district": "Friedrichshain",
+   "address": "Boxhagener Straße 62 A",
+   "area_m2": 145.1,
+   "rent_eur": 4352.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 4352.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 30.0,
+   "available_from": null,
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://mms.immowelt.de/3/e/3/9/3e395784-cf81-4504-9986-df9b03588067.webp?w=525&h=394",
+   "description": "Frau Dana Zakai 1 / 9 Neu 4.352 € Nettomiete Laden zur Miete 145,1 m² Verkaufsfläche Boxhagener Straße 62 A, Friedrichshain, Berlin (10245) Mitten im lebendigen und beliebten Berliner Stadtteil Friedrichshain befindet sich diese großzügige Gewerbeeinheit mit einer Gesamtfläche von ca. 145 m². Die Immobilie liegt im Erdgeschoss eines char...",
+   "lat": 52.5057664,
+   "lng": 13.4704745,
+   "location_precise": true,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Locale ampio al piano terra, ma l'affitto supera il budget e mancano dati cruciali come l'altezza del soffitto.",
+   "pros": [
+    "145 m² di superficie",
+    "piano terra, facile accesso",
+    "situato in zona vivace di Friedrichshain"
+   ],
+   "cons": [
+    "Affitto 4.352 € > 3.500 € budget",
+    "Altezza soffitto non specificata",
+    "Nessuna informazione su servizi igienici o doccia",
+    "Possibile destinazione d'uso non sportiva"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe in diesem Laden?",
+    "Sind Sanitäranlagen (WC, Dusche) vorhanden?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness zulässig?",
+    "Wie hoch sind die Nebenkosten pro Monat?"
+   ],
+   "contact_message_de": "Guten Tag Frau Zakai,\nich interessiere mich für das Ladenlokal in der Boxhagener Straße 62 A. Könnten wir bitte einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T11:53:12+00:00",
+   "last_seen": "2026-12-03T11:53:12+00:00",
+   "active": true
+  },
+  {
+   "id": "iw-131cd852-c5ed-47bb-940e-2efdf8a7a90d",
+   "url": "https://www.immowelt.de/expose/131cd852-c5ed-47bb-940e-2efdf8a7a90d",
+   "source": "Immowelt",
+   "title": "Locale commerciale 53,9 m² in Friedrichshain – 3.250 €",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Laden zur Miete - Berlin - 3.250 € - 2 Zimmer, 53,9 m² Verkaufsfläche",
+   "postal_code": "10247",
+   "district": "Friedrichshain",
+   "address": "Frankfurter Allee 52",
+   "area_m2": 53.9,
+   "rent_eur": 3250.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 3250.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": false,
+   "price_per_m2": 60.3,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://mms.immowelt.de/3/e/3/9/3e395784-cf81-4504-9986-df9b03588067.webp?w=525&h=394",
+   "description": "Dana Zakai 1 / 8 3.250 € Nettomiete Laden zur Miete 2 Zimmer · 53,9 m² Verkaufsfläche Frankfurter Allee 52, Friedrichshain, Berlin (10247) Diese attraktive Immobilie bietet eine vielseitig nutzbare Fläche von 54m2, ideal für Einzelhandel, Restaurant oder Büronutzung. Das Objekt präsentiert sich in renoviertem Zustand und überzeugt durch...",
+   "lat": 52.5144752,
+   "lng": 13.4648596,
+   "location_precise": true,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Locale di 53,9 m² in Friedrichshain, ristrutturato e versatile, ma troppo piccolo e senza informazioni sull’altezza del soffitto per uno studio di pole dance.",
+   "pros": [
+    "Posizione centrale a Friedrichshain",
+    "Spazio ristrutturato e pronto all’uso",
+    "Uso versatile (retail, ristorante, ufficio)",
+    "Affitto entro il budget"
+   ],
+   "cons": [
+    "Superficie insufficiente (<70 m²)",
+    "Altezza soffitto non indicata",
+    "Possibili limitazioni per attività sportiva (rumore, carico)",
+    "Mancano dettagli su servizi igienici e spogliatoi"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Laden?",
+    "Ist die Decke tragfähig bzw. können dort Pole-Ständer installiert werden?",
+    "Wie ist der Bodenbelag (z. B. Holz/Parquet) und ist er für Sport geeignet?",
+    "Gibt es separate WC/Umkleideräume und sind Nebenkosten im Mietpreis enthalten?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Ladenlokal in der Frankfurter Allee 52. Könnten Sie mir bitte weitere Details (Deckenhöhe, Boden, WC/Umkleideräume) zusenden und einen Besichtigungstermin vereinbaren? Vielen Dank!\\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T11:53:34+00:00",
+   "last_seen": "2026-12-03T11:53:34+00:00",
+   "active": true
+  },
+  {
+   "id": "iw-4795c732-47b1-43ea-8261-4eac450e2b07",
+   "url": "https://www.immowelt.de/expose/4795c732-47b1-43ea-8261-4eac450e2b07",
+   "source": "Immowelt",
+   "title": "Locale commerciale 130 m² in Prenzlauer Berg",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Laden zur Miete - Berlin - 6.513 € - 130,3 m² Verkaufsfläche",
+   "postal_code": "10437",
+   "district": "Prenzlauer Berg",
+   "address": "Stargarder Straße 13",
+   "area_m2": 130.3,
+   "rent_eur": 6513.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 6513.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 50.0,
+   "available_from": null,
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://mms.immowelt.de/3/e/3/9/3e395784-cf81-4504-9986-df9b03588067.webp?w=525&h=394",
+   "description": "Dana Zakai 1 / 10 6.513 € Nettomiete Laden zur Miete 130,3 m² Verkaufsfläche Stargarder Straße 13, Prenzlauer Berg, Berlin (10437) Die angebotene Gewerbeeinheit befindet sich in der Stargarder Straße 13, mitten im beliebten Berliner Stadtteil Prenzlauer Berg. Die Einheit liegt im Erdgeschoss eines gepflegten Altbaus und verfügt ...",
+   "lat": 52.546647,
+   "lng": 13.4174738,
+   "location_precise": true,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Locale di 130 m² al piano terra in un Altbau di Prenzlauer Berg, ma l'affitto di 6.513 €/mese supera di molto il budget previsto (3.500 €/mese).",
+   "pros": [
+    "Posizione centrale in Prenzlauer Berg",
+    "Altbau con possibile alto soffitto\",\"Piano terra, facile accesso"
+   ],
+   "cons": [
+    "Affitto troppo alto per il budget",
+    "Altezza soffitto non specificata\",\"Nessuna informazione su servizi igienici o doccia",
+    "Possibili restrizioni d'uso per attività sportiva"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe in diesem Laden?",
+    "Wie hoch sind die Nebenkosten (Betriebskosten) pro Monat?",
+    "Ist eine Nutzung als Sport-/Freizeiteinrichtung (Pole Dance) genehmigt oder umsetzbar?",
+    "Gibt es WC und ggf. eine Dusche im Objekt?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Gewerbeeinheit in der Stargarder Straße 13. Könnten Sie mir bitte weitere Details zur Deckenhöhe, den Nebenkosten und den vorhandenen Sanitäranlagen mitteilen? Außerdem würde ich gerne wissen, ob eine Nutzung als Pole‑Dance‑Studio möglich ist.\nVielen Dank und freundliche Grüße,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T11:54:18+00:00",
+   "last_seen": "2026-12-03T11:54:18+00:00",
+   "active": true
+  },
+  {
    "id": "ka-3443844075",
    "url": "https://www.kleinanzeigen.de/s-anzeige/triple-aaa-lage-grossflaechiges-eck-ladengeschaeft-19m-fensterfront-in-aaa-kundenlauflage-in-mitte/3443844075-277-3520",
    "source": "Kleinanzeigen",
@@ -2463,7 +3245,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -2579,6 +3361,61 @@
    "active": true
   },
   {
+   "id": "iw-ad18a1fb-3726-43e4-9f73-31043f168f48",
+   "url": "https://www.immowelt.de/expose/ad18a1fb-3726-43e4-9f73-31043f168f48",
+   "source": "Immowelt",
+   "title": "Spazio commerciale 301 m² in Mitte, 10117",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Ladenfläche zur Miete - Berlin - 60,25 € - 301,3 m² Verkaufsfläche, teilbar ab 301,3 m²",
+   "postal_code": "10117",
+   "district": "Mitte",
+   "address": null,
+   "area_m2": 301.3,
+   "rent_eur": 18153.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 18153.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 60.2,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://mms.immowelt.de/5/0/8/f/508fb1ad-579e-459e-aec8-838052b38840.jpg?w=525&h=394",
+   "description": "1 / 1 60,25 €/m² Ladenfläche zur Miete 301,3 m² Verkaufsfläche · teilbar ab 301,3 m² Mitte, Berlin (10117) Die Ladenfläche mit bodentiefen Schaufensterfron-ten befindet sich in einem modernen Gebäude. Sie ist ideal für die Nutzung als Einzelhandelsflä-che, Flagshipstore oder als Showroom. Die Groß-zügigen...",
+   "lat": 52.512375,
+   "lng": 13.38632421875,
+   "location_precise": false,
+   "score": 22,
+   "verdict": "no",
+   "summary": "Locale molto grande (301 m²) e costoso (18.153 €/mese), ben oltre i limiti di superficie e budget del progetto di pole dance.",
+   "pros": [
+    "Posizione centrale in Mitte",
+    "Vetrine a tutta altezza",
+    "Spazio aperto e divisibile"
+   ],
+   "cons": [
+    "Superficie 301 m², superiore al massimo richiesto",
+    "Affitto 18.153 €/mese, molto oltre il budget di 3.500 €/mese",
+    "Altezza soffitto non specificata (rischio <2,80 m)",
+    "Nessuna informazione su servizi igienici, doccia o cambio destinazione d'uso"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Raum?",
+    "Gibt es vorhandene Sanitäranlagen bzw. Umkleideräume mit Dusche?",
+    "Sind Nebenkosten (Betriebskosten) separat ausgewiesen?",
+    "Ist eine Nutzungsänderung zu Sport/Freizeit (Pole Dance) genehmigungsfähig?"
+   ],
+   "contact_message_de": "Guten Tag,\nich interessiere mich für die Ladenfläche in der Mitte (10117). Könnten wir bitte einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T11:51:45+00:00",
+   "last_seen": "2026-12-03T11:51:45+00:00",
+   "active": true
+  },
+  {
    "id": "ka-3577298125",
    "url": "https://www.kleinanzeigen.de/s-anzeige/geraeumige-gewerbeflaeche-mit-ca-753-m-in-innenstadtlage/3577298125-277-3522",
    "source": "Kleinanzeigen",
@@ -2686,7 +3523,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:07:09+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -2742,7 +3579,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:04:07+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -2796,7 +3633,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T10:24:40+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -2850,7 +3687,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -2896,7 +3733,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -2937,7 +3774,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -3034,7 +3871,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:55:26+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -3080,7 +3917,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:04:38+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -3135,7 +3972,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:03:46+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -3189,7 +4026,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:04:28+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -3244,7 +4081,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:04:50+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -3300,7 +4137,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T22:07:51+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": true
   },
   {
@@ -3857,7 +4694,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": false
   },
   {
@@ -3913,7 +4750,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T11:28:11+00:00",
+   "last_seen": "2026-12-03T11:49:57+00:00",
    "active": false
   },
   {
