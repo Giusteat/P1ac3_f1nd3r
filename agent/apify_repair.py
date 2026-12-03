@@ -33,6 +33,13 @@ if s.apify_token:
         l.lat, l.lng, l.location_precise = geo.locate(l.id, l.address, l.postal_code)
         l.analysis_version = 1  # così l'AI lo rilegge con i dati completi
         fixed += 1
+    missing = [i for i in items if isinstance(i, dict) and (to_raw(i) and not to_raw(i).rent_eur)]
+    if missing:
+        import json as _json
+        keep = ("expose_id", "title", "costs", "attributes", "additional_attributes", "rent_cold", "rent_total")
+        dump = config.DATA_DIR / "debug" / "is24_senza_affitto.json"
+        dump.parent.mkdir(parents=True, exist_ok=True)
+        dump.write_text(_json.dumps([{k: i.get(k) for k in keep} for i in missing[:4]], ensure_ascii=False, indent=1, default=str))
     store.save(store.meta.get("last_run", {}))
     geo.save()
     print("annunci completati:", fixed)

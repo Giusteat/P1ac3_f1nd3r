@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 from datetime import datetime, timedelta, timezone
 
 import httpx
@@ -54,6 +55,50 @@ def _num(v):
         return None
 
 
+def _euro(text) -> float | None:
+    """'€2,200' / '2.200 €' / '€18.50/m²' -> numero (formato inglese o tedesco)."""
+    if text in (None, ""):
+        return None
+    t = str(text).replace("\xa0", " ")
+    m = re.search(r"\d[\d.,]*", t)
+    if not m:
+        return None
+    n = m.group(0)
+    if re.fullmatch(r"\d{1,3}(,\d{3})+(\.\d+)?", n):      # 2,200 o 2,200.50
+        n = n.replace(",", "")
+    elif re.fullmatch(r"\d{1,3}(\.\d{3})+(,\d+)?", n):    # 2.200 o 2.200,50
+        n = n.replace(".", "").replace(",", ".")
+    else:
+        n = n.replace(",", ".")
+    try:
+        return float(n)
+    except ValueError:
+        return None
+
+
+def _costs(item: dict, area: float | None) -> tuple[float | None, float | None]:
+    """Affitto e spese mensili dalla lista "costs" (etichette in inglese o tedesco)."""
+    rent = charges = None
+    for c in item.get("costs") or []:
+        if not isinstance(c, dict):
+            continue
+        label = str(c.get("label") or "").lower()
+        text = str(c.get("text") or "")
+        value = _euro(text)
+        if value is None:
+            continue
+        per_sqm = "m²" in text or "/m2" in text or "per m" in label or "pro m" in label
+        if per_sqm:
+            value = round(value * area) if area else None
+        if value is None:
+            continue
+        if any(w in label for w in ("additional", "nebenkosten", "service", "ancillary")):
+            charges = charges or value
+        elif any(w in label for w in ("rent", "miete", "price", "preis")) and "deposit" not in label:
+            rent = rent or value
+    return rent, charges
+
+
 def to_raw(item: dict) -> RawListing | None:
     expose = item.get("expose_id") or item.get("id")
     url = item.get("listing_url") or (f"https://www.immobilienscout24.de/expose/{expose}" if expose else None)
@@ -62,14 +107,18 @@ def to_raw(item: dict) -> RawListing | None:
     attrs = item.get("attributes") or {}
     extra = item.get("additional_attributes") or {}
     # Per i locali commerciali l'affitto sta in "obj_rentPerMonth" (rent_cold vale 0)
-    cold = _num(item.get("rent_cold")) or _num(attrs.get("obj_rentPerMonth"))
-    total = _num(item.get("rent_total"))
-    charges = _num(item.get("ancillary_costs")) or _num(attrs.get("obj_serviceCharge"))
     area = next(
         (v for v in (_num(item.get(k)) for k in ("size", "usable_area", "main_floor_space", "total_area"))
          if v),
         None,
     ) or next((v for v in (_num(attrs.get(k)) for k in ("obj_salesArea", "obj_mainFloorSpace", "obj_totalArea")) if v), None)
+    cost_rent, cost_charges = _costs(item, area)
+    cold = _num(item.get("rent_cold")) or _num(attrs.get("obj_rentPerMonth")) or _euro(extra.get("rent_m")) or cost_rent
+    total = _num(item.get("rent_total"))
+    charges = _num(item.get("ancillary_costs")) or _num(attrs.get("obj_serviceCharge"))
+    if charges and charges < 30 and area:  # spese indicate al m²
+        charges = round(charges * area)
+    charges = charges or cost_charges
     floor = item.get("floor") or item.get("number_of_floors") or attrs.get("obj_numberOfFloors")
     commission = extra.get("commission_for_the_tenant") or ("No" if attrs.get("obj_courtage") == "n" else None)
     parts = [str(item.get("title") or "")]
