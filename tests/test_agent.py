@@ -208,3 +208,17 @@ def test_liveness(monkeypatch):
     out = liveness.check([gone404, redirected, alive, blocked, seen], seen_ids={"ka-5"}, limit=10)
     assert out == {"checked": 4, "closed": 2, "unknown": 1}
     assert (gone404.active, redirected.active, alive.active, blocked.active, seen.active) == (False, False, True, True, True)
+
+
+def test_immowelt_and_immobilo():
+    from agent.sources import immobilo, immowelt
+    iw = {i.id: i for i in immowelt.parse_results((FIX / "immowelt_2026.html").read_text())}
+    a = iw["iw-33a09ba8-b5d2-4c29-abac-c1e16b5c9431"]
+    assert (a.postal_code, a.area_m2, a.rent_eur, a.address) == ("10405", 112.5, 2362.0, "Winsstraße 42, 10405 Berlin")
+    k = iw["iw-9fd45a4a-d504-4516-b2de-e9474626d686"]  # prezzo al m²: 18 € x 112,7 m²
+    assert k.rent_eur == round(18 * 112.7) and k.address == "Kuglerstraße 9, 10439 Berlin"
+    imo = {i.id: i for i in immobilo.parse_results((FIX / "immobilo_2026.html").read_text())}
+    b = imo["imo-BM3BN7"]
+    assert (b.postal_code, b.area_m2, b.rent_eur, b.address) == ("10961", 79.0, 1900.0, "Gneisenaustr. 2, 10961 Berlin")
+    assert b.source == "ohne-makler.net (via immobilo)"
+    assert b.url.startswith("https://www.immobilo.de/immobilien/")

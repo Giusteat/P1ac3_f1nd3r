@@ -52,10 +52,6 @@ jobs:
           KIEZ_MAX_NEW: ${{ vars.KIEZ_MAX_NEW }}
         run: python -m agent.main
 
-      - name: Prova delle fonti candidate (temporaneo)
-        continue-on-error: true
-        run: python -m agent.probe
-
       - name: Salva i dati
         run: |
           git config user.name "place-finder-bot"
