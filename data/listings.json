@@ -1,45 +1,33 @@
 {
  "meta": {
-  "updated_at": "2026-12-03T10:29:16+00:00",
+  "updated_at": "2026-12-03T11:29:01+00:00",
   "last_run": {
-   "at": "2026-12-03T10:29:16+00:00",
+   "at": "2026-12-03T11:29:01+00:00",
    "profiles": [
     {
      "profile": "pole",
      "found": 52,
-     "new": 2,
-     "seen_again": 44,
-     "upgraded_by_ai": 9,
+     "new": 0,
+     "seen_again": 46,
+     "upgraded_by_ai": 0,
      "liveness": {
-      "checked": 25,
-      "closed": 12,
+      "checked": 15,
+      "closed": 2,
       "unknown": 1
      }
     }
    ],
    "expired": 0,
-   "ai_calls": 11,
-   "ai_model": "openai/gpt-oss-120b",
+   "ai_calls": 0,
+   "ai_model": null,
    "ai_configured": true,
    "http": {
-    "www.kleinanzeigen.de 200": 53,
+    "www.kleinanzeigen.de 200": 43,
     "html.duckduckgo.com 202": 5,
     "www.immonet.de 200": 1,
-    "www.von-poll.com 404": 1,
-    "www.immobilienscout24.de 401": 1,
-    "wohnglueck.de 410": 1
+    "www.immobilienscout24.de 401": 1
    },
    "notes": [
-    "Chiuso? ka-3500523203: stato 200, url finale https://www.kleinanzeigen.de/s-gewerbeimmobilien/prenzlauer-berg/c277l3488, titolo 'Gewerbeimmobilien mieten in Prenzlauer Berg - Pankow | kleinanzeigen.de'",
-    "Chiuso? web-vonpoll: stato 404, url finale https://www.von-poll.com/de/expose/3100065793, titolo '404 - VON POLL IMMOBILIEN'",
-    "Chiuso? ka-3519991360: stato 200, url finale https://www.kleinanzeigen.de/s-gewerbeimmobilien/friedrichshain/c277l3350, titolo 'Gewerbeimmobilien mieten in Friedrichshain - Friedrichshain-Kreuzberg | kleinanzeigen.de'",
-    "Chiuso? ka-3510590223: stato 200, url finale https://www.kleinanzeigen.de/s-gewerbeimmobilien/friedrichshain/c277l3350, titolo 'Gewerbeimmobilien mieten in Friedrichshain - Friedrichshain-Kreuzberg | kleinanzeigen.de'",
-    "Chiuso? ka-3482074937: stato 200, url finale https://www.kleinanzeigen.de/s-gewerbeimmobilien/prenzlauer-berg/c277l3488, titolo 'Gewerbeimmobilien mieten in Prenzlauer Berg - Pankow | kleinanzeigen.de'",
-    "Chiuso? ka-3471991042: stato 200, url finale https://www.kleinanzeigen.de/s-gewerbeimmobilien/prenzlauer-berg/c277l3488, titolo 'Gewerbeimmobilien mieten in Prenzlauer Berg - Pankow | kleinanzeigen.de'",
-    "Chiuso? ka-3477047033: stato 200, url finale https://www.kleinanzeigen.de/s-gewerbeimmobilien/prenzlauer-berg/c277l3488, titolo 'Gewerbeimmobilien mieten in Prenzlauer Berg - Pankow | kleinanzeigen.de'",
-    "Chiuso? web-strelitzer2: stato 410, url finale https://wohnglueck.de/property/1504525, titolo 'Arbeiten, wo Berlin inspiriert – Loft im kreativen Zentrum von Mitte! | Wohnglück.de'",
-    "Chiuso? ka-3580113736: stato 200, url finale https://www.kleinanzeigen.de/s-gewerbeimmobilien/wedding/c277l3503, titolo 'Gewerbeimmobilien mieten in Wedding - Mitte | kleinanzeigen.de'",
-    "Chiuso? ka-3502686998: stato 200, url finale https://www.kleinanzeigen.de/s-gewerbeimmobilien/friedrichshain/c277l3350, titolo 'Gewerbeimmobilien mieten in Friedrichshain - Friedrichshain-Kreuzberg | kleinanzeigen.de'",
     "Chiuso? ka-3580098018: stato 200, url finale https://www.kleinanzeigen.de/s-gewerbeimmobilien/mitte/c277l3518, titolo 'Gewerbeimmobilien mieten in Mitte - Berlin | kleinanzeigen.de'",
     "Chiuso? ka-3580118058: stato 200, url finale https://www.kleinanzeigen.de/s-gewerbeimmobilien/mitte/c277l3518, titolo 'Gewerbeimmobilien mieten in Mitte - Berlin | kleinanzeigen.de'"
    ]
@@ -189,7 +177,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -245,7 +233,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:57:13+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -301,7 +289,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:57:35+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -357,7 +345,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:03:55+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -469,7 +457,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:09:13+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -525,7 +513,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -581,7 +569,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:09+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -637,7 +625,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:05:21+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -693,7 +681,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:08:14+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -860,7 +848,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:05:06+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -916,7 +904,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:57:56+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -972,7 +960,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -1084,7 +1072,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:03:04+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -1194,7 +1182,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -1250,7 +1238,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -1306,7 +1294,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -1361,7 +1349,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -1417,7 +1405,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -1473,7 +1461,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:55:05+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -1528,7 +1516,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:55:47+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -1584,7 +1572,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:30+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -1640,7 +1628,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:52+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -1752,7 +1740,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:59:22+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -1808,7 +1796,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:59:43+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -1864,7 +1852,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:00:04+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -1920,7 +1908,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:04:59+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -1975,7 +1963,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:05:43+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -2030,7 +2018,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:04+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -2086,7 +2074,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:26+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -2141,7 +2129,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:47+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -2363,7 +2351,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:03:25+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -2419,7 +2407,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T10:24:18+00:00",
-   "last_seen": "2026-12-03T10:24:18+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -2475,7 +2463,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -2531,7 +2519,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:58:18+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -2643,7 +2631,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:58:39+00:00",
-   "last_seen": "2026-12-02T23:27:11+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -2698,7 +2686,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:07:09+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -2754,7 +2742,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:04:07+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -2808,7 +2796,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T10:24:40+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -2862,7 +2850,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -2908,7 +2896,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -2949,7 +2937,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -3046,7 +3034,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:55:26+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -3092,7 +3080,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:04:38+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -3147,7 +3135,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:03:46+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -3201,7 +3189,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:04:28+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -3256,7 +3244,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:04:50+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -3312,7 +3300,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T22:07:51+00:00",
-   "last_seen": "2026-12-03T10:24:40+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": true
   },
   {
@@ -3869,7 +3857,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": false
   },
   {
@@ -3925,7 +3913,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-03T10:23:57+00:00",
+   "last_seen": "2026-12-03T11:28:11+00:00",
    "active": false
   },
   {
