@@ -53,11 +53,11 @@ jobs:
           KIEZ_MAX_NEW: ${{ vars.KIEZ_MAX_NEW }}
         run: python -m agent.main
 
-      - name: Campione ImmoScout24 (temporaneo)
+      - name: Completa gli annunci ImmoScout24 già salvati (temporaneo)
         continue-on-error: true
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-        run: python -m agent.apify_sample
+        run: python -m agent.apify_repair
 
       - name: Salva i dati
         run: |

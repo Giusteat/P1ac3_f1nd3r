@@ -59,9 +59,19 @@ def to_raw(item: dict) -> RawListing | None:
     url = item.get("listing_url") or (f"https://www.immobilienscout24.de/expose/{expose}" if expose else None)
     if not expose or not url:
         return None
-    cold, total = _num(item.get("rent_cold")), _num(item.get("rent_total"))
-    charges = _num(item.get("ancillary_costs"))
-    area = next((_num(item.get(k)) for k in ("size", "usable_area", "total_area", "main_floor_space") if _num(item.get(k))), None)
+    attrs = item.get("attributes") or {}
+    extra = item.get("additional_attributes") or {}
+    # Per i locali commerciali l'affitto sta in "obj_rentPerMonth" (rent_cold vale 0)
+    cold = _num(item.get("rent_cold")) or _num(attrs.get("obj_rentPerMonth"))
+    total = _num(item.get("rent_total"))
+    charges = _num(item.get("ancillary_costs")) or _num(attrs.get("obj_serviceCharge"))
+    area = next(
+        (v for v in (_num(item.get(k)) for k in ("size", "usable_area", "main_floor_space", "total_area"))
+         if v),
+        None,
+    ) or next((v for v in (_num(attrs.get(k)) for k in ("obj_salesArea", "obj_mainFloorSpace", "obj_totalArea")) if v), None)
+    floor = item.get("floor") or item.get("number_of_floors") or attrs.get("obj_numberOfFloors")
+    commission = extra.get("commission_for_the_tenant") or ("No" if attrs.get("obj_courtage") == "n" else None)
     parts = [str(item.get("title") or "")]
     if cold:
         parts.append(f"Kaltmiete {cold:.0f} €")
@@ -69,17 +79,24 @@ def to_raw(item: dict) -> RawListing | None:
         parts.append(f"Nebenkosten {charges:.0f} €")
     if total:
         parts.append(f"Warmmiete {total:.0f} €")
-    if item.get("floor") not in (None, ""):
-        parts.append(f"Etage {item.get('floor')}")
-    for key in ("description", "description_note", "furnishing_note", "location_note", "other_note"):
+    if floor not in (None, ""):
+        parts.append(f"Etage {floor}")
+    if item.get("available_from"):
+        parts.append(f"Verfügbar ab {item['available_from']}")
+    if commission:
+        parts.append("provisionsfrei" if str(commission).lower() in ("no", "nein", "n") else "Provision für Mieter")
+    if item.get("deposit_costs"):
+        parts.append(f"Kaution {item['deposit_costs']}")
+    for key in ("description", "furnishing_description", "location_description", "further_notes"):
         if item.get(key):
             parts.append(str(item[key]))
     pics = item.get("pictures") or []
     image = None
     if pics and isinstance(pics[0], dict):
         image = pics[0].get("web_url") or pics[0].get("full_url") or pics[0].get("preview_url")
-    address = item.get("address_line_1")
     zip_code = str(item.get("zip_code") or "") or None
+    street = str(item.get("address_line_1") or "")
+    has_street = bool(street) and any(c.isdigit() for c in street) and not street[:5].isdigit()
     return RawListing(
         id=f"is24-{expose}",
         url=url,
@@ -89,7 +106,7 @@ def to_raw(item: dict) -> RawListing | None:
         postal_code=zip_code,
         area_m2=area,
         rent_eur=cold or total,
-        address=f"{address}, {zip_code} Berlin" if address and zip_code else None,
+        address=f"{street}, {zip_code} Berlin" if has_street and zip_code else None,
         image=image,
     )
 

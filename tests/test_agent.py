@@ -248,3 +248,15 @@ def test_immoscout_apify_mapping(tmp_path, monkeypatch):
     assert is24._due(24) is True
     is24._mark_run(3)
     assert is24._due(24) is False
+
+
+def test_immoscout_commercial_rent():
+    import json as _json
+    from agent.rents import resolve
+    from agent.sources.immoscout_apify import to_raw
+    items = _json.loads((FIX / "is24_apify_2026.json").read_text())
+    raw = to_raw(items[0])  # ufficio Oppelner Straße 30: 785 € + 210 € di spese
+    assert (raw.rent_eur, raw.area_m2, raw.address) == (785, 39.65, "Oppelner Straße 30, 10997 Berlin")
+    r = resolve({}, raw.text, raw.area_m2, raw.rent_eur, None)
+    assert (r.cold, r.charges, r.warm) == (785, 210, 995)
+    assert "provisionsfrei" in raw.text and "Etage EG" in raw.text
