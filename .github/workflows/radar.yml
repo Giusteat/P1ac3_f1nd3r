@@ -13,7 +13,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["web/**", "agent/**", "profiles/**", "requirements.txt", ".github/workflows/radar.yml"]
+    paths: ["web/**", "agent/**", "profiles/**", "tests/**", "requirements.txt", ".github/workflows/radar.yml"]
 
 permissions:
   contents: write    # per salvare data/listings.json
