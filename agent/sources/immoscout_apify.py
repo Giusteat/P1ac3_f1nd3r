@@ -110,6 +110,12 @@ def collect(profile: Profile, token: str | None, every_hours: int, max_usd: floa
         note("Apify/ImmoScout24: risposta non leggibile")
         return []
     _mark_run(len(items))
+    if items and isinstance(items[0], dict):
+        first = items[0]
+        note(f"Apify/ImmoScout24: {len(items)} elementi; chiavi del primo: {sorted(first)[:25]}")
+        for k in ("error", "errorMessage", "message", "#error"):
+            if first.get(k):
+                note(f"Apify/ImmoScout24: {k} = {str(first[k])[:200]}")
     out = [x for x in (to_raw(i) for i in items if isinstance(i, dict)) if x]
     allowed = profile.all_postal_codes
     kept = [x for x in out if x.postal_code in allowed]
