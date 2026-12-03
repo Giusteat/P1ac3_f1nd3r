@@ -104,5 +104,44 @@
  "Cantianstraße 18, 10437 Berlin": [
   52.5467752,
   13.4101163
+ ],
+ "Kuglerstraße 6, 10439 Berlin": [
+  52.5525583,
+  13.4156144
+ ],
+ "Prenzlauer Allee 184, 10405 Berlin": [
+  52.5426441,
+  13.4258656
+ ],
+ "Nettomiete Verkaufsfläche zur Miete 115, 10437 Berlin, 10437 Berlin": null,
+ "Nettomiete zzgl. Nebenkosten Laden zur Miete 111, 10439 Berlin, 10439 Berlin": null,
+ "Frankfurter Allee 60, 10247 Berlin, 10247 Berlin": null,
+ "Nettomiete Verkaufsfläche zur Miete 122, 10245 Berlin, 10245 Berlin": null,
+ "Wühlischstraße 2, 10245 Berlin, 10245 Berlin": null,
+ "Revaler Straße 8, 10245 Berlin, 10245 Berlin": null,
+ "Boxhagener Straße 28, 10245 Berlin, 10245 Berlin": null,
+ "Neue Bahnhofstraße 6, 10245 Berlin, 10245 Berlin": null,
+ "Karl-Liebknecht-Str. 1-5, 10178 Berlin, 10178 Berlin": null,
+ "Behrenstraße 15, 10117 Berlin, 10117 Berlin": null,
+ "Alte Jakobstr. 77, 10179 Berlin, 10179 Berlin": null,
+ "Frankfurter Allee 60, 10247 Berlin": [
+  52.5144153,
+  13.4657945
+ ],
+ "Wühlischstraße 2, 10245 Berlin": [
+  52.5074015,
+  13.4671541
+ ],
+ "Revaler Straße 8, 10245 Berlin": [
+  52.5084697,
+  13.4523242
+ ],
+ "Boxhagener Straße 28, 10245 Berlin": [
+  52.5124921,
+  13.4585466
+ ],
+ "Neue Bahnhofstraße 6, 10245 Berlin": [
+  52.505499,
+  13.4699281
  ]
 }
