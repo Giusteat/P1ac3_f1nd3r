@@ -114,6 +114,8 @@ def to_raw(item: dict) -> RawListing | None:
     ) or next((v for v in (_num(attrs.get(k)) for k in ("obj_salesArea", "obj_mainFloorSpace", "obj_totalArea")) if v), None)
     cost_rent, cost_charges = _costs(item, area)
     cold = _num(item.get("rent_cold")) or _num(attrs.get("obj_rentPerMonth")) or _euro(extra.get("rent_m")) or cost_rent
+    if cold and cold < 100 and area:  # affitto indicato al m² (es. 32 €/m²)
+        cold = round(cold * area)
     total = _num(item.get("rent_total"))
     charges = _num(item.get("ancillary_costs")) or _num(attrs.get("obj_serviceCharge"))
     if charges and charges < 30 and area:  # spese indicate al m²

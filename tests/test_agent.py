@@ -260,3 +260,6 @@ def test_immoscout_commercial_rent():
     r = resolve({}, raw.text, raw.area_m2, raw.rent_eur, None)
     assert (r.cold, r.charges, r.warm) == (785, 210, 995)
     assert "provisionsfrei" in raw.text and "Etage EG" in raw.text
+    per_sqm = to_raw({"expose_id": "1", "listing_url": "u", "rent_cold": 0, "main_floor_space": 127.5,
+                      "attributes": {"obj_rentPerMonth": "32"}, "zip_code": "10117"})
+    assert per_sqm.rent_eur == round(32 * 127.5)
