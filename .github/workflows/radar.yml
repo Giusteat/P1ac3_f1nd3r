@@ -53,6 +53,12 @@ jobs:
           KIEZ_MAX_NEW: ${{ vars.KIEZ_MAX_NEW }}
         run: python -m agent.main
 
+      - name: Campione ImmoScout24 (temporaneo)
+        continue-on-error: true
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python -m agent.apify_sample
+
       - name: Salva i dati
         run: |
           git config user.name "place-finder-bot"
