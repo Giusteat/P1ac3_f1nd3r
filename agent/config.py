@@ -88,6 +88,8 @@ class Settings:
     llm_delay_s: int = _env_int("KIEZ_LLM_DELAY", 20)
     # Annunci nuovi valutati per giro (4 giri al giorno restano nelle quote gratuite)
     max_new_per_run: int = _env_int("KIEZ_MAX_NEW", 15)
+    # Annunci nuovi aggiunti per giro in tutto (quelli oltre la quota AI entrano con i dati della pagina)
+    max_new_total: int = _env_int("KIEZ_MAX_NEW_TOTAL", 150)
     kleinanzeigen_pages: int = _env_int("KIEZ_KA_PAGES", 2)
     # Pagine di annunci da ricontrollare a ogni giro per sapere se sono stati chiusi
     liveness_checks: int = _env_int("KIEZ_LIVENESS_CHECKS", 40)

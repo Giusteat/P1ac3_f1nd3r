@@ -97,6 +97,7 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
 
     new: list[Listing] = []
     seen = 0
+    ai_used = 0
     seen_ids: set[str] = set()
     for raw in raws:
         if raw.id in store.listings:
@@ -106,14 +107,21 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
             continue
         if raw.postal_code not in profile.all_postal_codes:
             continue
-        if len(new) >= settings.max_new_per_run:
+        if len(new) >= settings.max_new_total:
             break
         dup = store.find_duplicate(profile.id, raw.postal_code, raw.area_m2, raw.rent_eur)
         if dup:
             log.info("Doppione di %s: %s", dup.id, raw.url)
             store.touch(dup.id)
+            seen_ids.add(dup.id)
             continue
-        analysis, by = evaluate(raw, profile, ai)
+        # Oltre la quota AI del giro l'annuncio entra subito con i dati letti dalla pagina;
+        # l'AI lo completa nei giri successivi
+        if ai_used < settings.max_new_per_run:
+            analysis, by = evaluate(raw, profile, ai)
+            ai_used += 1
+        else:
+            analysis, by = rule_score(raw, profile), "regole"
         listing = build_listing(raw, profile, analysis, by)
         listing.lat, listing.lng, listing.location_precise = geo.locate(listing.id, listing.address, listing.postal_code)
         store.add(listing)
@@ -123,7 +131,7 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
     # Se l'AI è disponibile, migliora gli annunci valutati solo a regole
     upgraded = 0
     # Almeno 10 rivalutazioni a giro: annunci valutati a regole o con la versione vecchia dell'analisi
-    budget = max(10, settings.max_new_per_run - len(new))
+    budget = max(10, settings.max_new_per_run - ai_used)
     stale = [x for x in store.listings.values()
              if x.profile == profile.id and x.active and (x.analyzed_by == "regole" or x.analysis_version < 2)]
     for listing in stale:
