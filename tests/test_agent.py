@@ -79,6 +79,11 @@ def test_full_run_offline(tmp_path, monkeypatch):
         return Resp(results) if "seite:" not in url else None
 
     monkeypatch.setattr(kleinanzeigen, "polite_get", fake_get)
+    from agent import liveness
+    from agent.sources import immobilo, immowelt
+    monkeypatch.setattr(immowelt, "polite_get", lambda url, **kw: None)
+    monkeypatch.setattr(immobilo, "polite_get", lambda url, **kw: None)
+    monkeypatch.setattr(liveness, "probe", lambda url: (200, url, "<title>ok</title>"))
     monkeypatch.setattr(main_mod.Geocoder, "_nominatim", lambda self, q: [52.53, 13.42])
     monkeypatch.setattr("agent.config.DATA_DIR", tmp_path)
     monkeypatch.setattr("sys.argv", ["x", "--profile", "pole", "--no-web", "--no-notify"])
