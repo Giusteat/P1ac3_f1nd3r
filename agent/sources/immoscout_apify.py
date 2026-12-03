@@ -32,9 +32,18 @@ def _due(every_hours: int) -> bool:
     return datetime.now(timezone.utc) - datetime.fromisoformat(last) >= timedelta(hours=every_hours) - timedelta(minutes=30)
 
 
-def _mark_run(count: int) -> None:
+def _state() -> dict:
     path = config.DATA_DIR / STATE
-    path.write_text(json.dumps({"last_run": datetime.now(timezone.utc).isoformat(), "last_count": count}))
+    return json.loads(path.read_text()) if path.exists() else {}
+
+
+def _mark_run(count: int, baseline_done: bool = True) -> None:
+    path = config.DATA_DIR / STATE
+    path.write_text(json.dumps({
+        "last_run": datetime.now(timezone.utc).isoformat(),
+        "last_count": count,
+        "baseline_done": baseline_done,
+    }))
 
 
 def _num(v):
@@ -91,11 +100,13 @@ def collect(profile: Profile, token: str | None, every_hours: int, max_usd: floa
     urls = profile.immoscout_urls
     if not urls or not _due(every_hours):
         return []
+    # Primo giro: scarica gli annunci già pubblicati (una volta sola). Poi solo le novità.
+    baseline = not _state().get("baseline_done")
     try:
         r = httpx.post(
             f"https://api.apify.com/v2/acts/{ACTOR}/run-sync-get-dataset-items",
-            params={"token": token, "timeout": 300, "maxTotalChargeUsd": max_usd},
-            json={"startUrls": urls, "monitorMode": True, "pageLimit": 2},
+            params={"token": token, "timeout": 300, "maxTotalChargeUsd": max_usd * 2 if baseline else max_usd},
+            json={"startUrls": urls, "monitorMode": not baseline, "pageLimit": 3 if baseline else 2},
             timeout=330,
         )
     except httpx.HTTPError as e:
@@ -109,14 +120,11 @@ def collect(profile: Profile, token: str | None, every_hours: int, max_usd: floa
     except ValueError:
         note("Apify/ImmoScout24: risposta non leggibile")
         return []
-    _mark_run(len(items))
-    if items and isinstance(items[0], dict):
-        first = items[0]
-        note(f"Apify/ImmoScout24: {len(items)} elementi; chiavi del primo: {sorted(first)[:25]}")
-        for k in ("error", "errorMessage", "message", "#error"):
-            if first.get(k):
-                note(f"Apify/ImmoScout24: {k} = {str(first[k])[:200]}")
-    out = [x for x in (to_raw(i) for i in items if isinstance(i, dict)) if x]
+    listings = [i for i in items if isinstance(i, dict) and (i.get("expose_id") or i.get("listing_url"))]
+    _mark_run(len(listings))
+    if items and not listings and isinstance(items[0], dict):
+        note(f"Apify/ImmoScout24: nessun annuncio; chiavi: {sorted(items[0])[:15]}")
+    out = [x for x in (to_raw(i) for i in listings) if x]
     allowed = profile.all_postal_codes
     kept = [x for x in out if x.postal_code in allowed]
     log.info("ImmoScout24 (Apify): %d annunci nuovi, %d nei CAP", len(out), len(kept))
