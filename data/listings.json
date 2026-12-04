@@ -1,37 +1,40 @@
 {
  "meta": {
-  "updated_at": "2026-12-04T09:18:16+00:00",
+  "updated_at": "2026-12-04T19:54:58+00:00",
   "last_run": {
-   "at": "2026-12-04T09:18:16+00:00",
+   "at": "2026-12-04T19:54:58+00:00",
    "profiles": [
     {
      "profile": "pole",
-     "found": 154,
-     "new": 6,
-     "seen_again": 127,
-     "upgraded_by_ai": 0,
+     "found": 169,
+     "new": 16,
+     "seen_again": 131,
+     "upgraded_by_ai": 1,
      "liveness": {
-      "checked": 33,
-      "closed": 0,
-      "unknown": 15
+      "checked": 34,
+      "closed": 1,
+      "unknown": 13
      }
     }
    ],
    "expired": 0,
-   "ai_calls": 6,
+   "ai_calls": 16,
    "ai_model": "openai/gpt-oss-120b",
    "ai_configured": true,
    "http": {
-    "www.kleinanzeigen.de 200": 45,
+    "www.kleinanzeigen.de 200": 46,
     "www.immowelt.de 200": 12,
     "www.immowelt.de 410": 2,
-    "www.immobilo.de 200": 18,
+    "www.immobilo.de 200": 19,
     "www.immobilo.de 404": 9,
     "html.duckduckgo.com 202": 5,
-    "www.immobilienscout24.de 401": 14,
-    "www.immowelt.de 403": 1
+    "www.immobilienscout24.de 401": 13,
+    "www.immobilo.de 410": 1
    },
-   "notes": []
+   "notes": [
+    "ImmoScout24 (Apify): 64 annunci nuovi, 14 nei CAP",
+    "Chiuso? imo-H7MTGY: stato 410, url finale https://www.immobilo.de/immobilien/moderne-bueroetage-mit-heller-fensterfront-H7MTGY, titolo 'Angebot nicht gefunden.'"
+   ]
   }
  },
  "profiles": {
@@ -122,7 +125,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -178,7 +181,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -290,7 +293,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:57:35+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -346,7 +349,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:03:55+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -458,7 +461,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:04:41+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -514,7 +517,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -626,7 +629,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:09:13+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -682,7 +685,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -738,7 +741,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:09+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -794,7 +797,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:05:21+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -850,7 +853,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:08:14+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -906,7 +909,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:53:56+00:00",
-   "last_seen": "2026-12-03T14:46:10+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -962,7 +965,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:54:40+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -1018,7 +1021,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:03:36+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -1074,7 +1077,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:05:28+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -1130,7 +1133,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:29+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -1186,7 +1189,63 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
+   "active": true
+  },
+  {
+   "id": "is24-173317379",
+   "url": "https://www.immobilienscout24.de/expose/173317379",
+   "source": "ImmoScout24",
+   "title": "Loft art office nel tranquillo cortile interno di Kastanienallee",
+   "profile": "pole",
+   "kind": "Loft",
+   "title_original": "***Loftartiges Office im ruhigen Hinterhof der Kastanienallee***",
+   "postal_code": "10435",
+   "district": "Prenzlauer Berg",
+   "address": "Kastanienallee 29-30",
+   "area_m2": 91.75,
+   "rent_eur": 1835.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 1835.0,
+   "service_charges_eur": 640.0,
+   "rent_warm_eur": 2475.0,
+   "vat_extra": true,
+   "price_per_m2": 20.0,
+   "available_from": "01.04.2027",
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": true,
+   "image": "https://pictures.immobilienscout24.de/listings/f906970d-4c92-4def-81ca-bc8794ee7bd2-2142014615.jpg",
+   "description": "***Loftartiges Office im ruhigen Hinterhof der Kastanienallee*** | Kaltmiete 1835 € | Nebenkosten 640 € | Verfügbar ab 01.04.2027 | Provision für Mieter | Zur Anmietung steht eine offen gestaltete, großzügige Bürofläche im ruhigen Hinterhof eines ansprechenden Altbaus. Ihre Kunden erreichen Ihren Gewerberaum nach dem Durchlaufen der Hofeinfahrt. Die Fläche liegt gut sichtbar im Hochparterre des Quergebäudes und verfügt über einen direkten Zugang zum Hof. \n\nNachdem Sie das Büro betreten haben, befinden Sie sich in einem großen Raum, der durch eine Trennwand nicht vollständig geteilt wurde. Sie können die Trennwand linksseitig umlaufen. Ein großes Glaselement ermöglicht rechtsseitig den Blick von einem Flächenteil in der anderen. \n\nDie Einbauküche wurde vom Vormieter eingebracht und kann gegen Abstand von diesem übernommen werden. Dies gilt auch für andere Gegenstände. Möchten Sie die Fläche hingegen leer mieten, ist das kein Problem. \n\nEin kleines WC liegt im hinteren Teil der Fläche. Auch über einen kleinen Serverraum verfügt das Gewerbe. Die angebotenen Räume liegen zwischen dem ersten und zweiten Innenhof, mit großen Fenstern zu beiden Seiten. Somit ist die Fläche außergewöhnlich ruhig und für ihre Lage, relativ hell. \n\nWertsicherung, Laufzeit und Mietbeginn nach Vereinbarung. Die Gesamtmiete versteht sich zzgl. USt. | - großzügiger Raum, sinnvoll und kommunikativ unterteilt\n\n- Ruheoase zwischen zwei Höfen\n\n- einladend gestalteter Innenhof mit großer Skulptur im Zentrum\n\n- separater Zugang über eine breite Treppe\n\n- Schaufenstertür und große Fenster\n\n- attraktive Wohn- und Geschäftslage Kastanienallee\n\n- ideale Infrastruktur und ÖPNV-Anbindung\n\n- zentrumsnah im Prenzlauer Berg nahe Mitte | Die Kastanienallee ist eine sehr lebendige und beliebte Straße, gelegen zwischen dem U-Bahnhof Rosenthaler Platz in Mitte und dem U-Bahnhof Eberswalderstraße im Prenzlauer Berg. Das Haus, in dem die Fläche liegt, befindet sich in der Kastanienallee 29-30 in Sichtweite zur Tram- und Bushaltestelle Schwedter Straße. Die Kastanienallee zeichnet sich besonders aus, durch viele besondere Läden, vor allem aus den Bereichen Mode und Kreativarbeit / Handarbeit. \n\nZusätzlich gibt es zahlreiche Restaurants und Bistros. Die hervorragende Verkehrsanbindung und zentrale Lage ermöglichen kurze Wege in alle Bezirke Berlins. Die Parkplatzsituation unmittelbar vor dem Haus ist angespannt, in den umliegenden Straße wird man jedoch schnell fündig. \n\nEin Supermarkt ist fußläufig erreichba",
+   "lat": 52.5382134,
+   "lng": 13.4093332,
+   "location_precise": true,
+   "score": 65,
+   "verdict": "buono",
+   "summary": "Spazio loft di 91 m² in un tranquillo cortile interno, affitto freddo ben al di sotto del budget e buona visibilità, ma mancano informazioni sull’altezza del soffitto e sulla portata strutturale per i pali.",
+   "pros": [
+    "Affitto molto inferiore al massimo previsto (1835 €)",
+    "Posizione centrale in Prenzlauer Berg con ottimi collegamenti OV",
+    "Cortile interno silenzioso, ideale per attività con rumore",
+    "WC presente e possibilità di cucina"
+   ],
+   "cons": [
+    "Altezza soffitto non specificata (critica per pole dance)",
+    "Nessuna indicazione su struttura portante o possibilità di pali autoportanti",
+    "Uso sportivo non menzionato, potrebbe servire cambio destinazione d'uso",
+    "Spazio suddiviso da parete parziale, riduce area libera"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Raum?",
+    "Ist die Decke tragfähig für feste Pole-Installationen oder nur für freistehende Pole?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness (Pole Dance) genehmigungsfähig?",
+    "Gibt es Schallschutzmaßnahmen, um Lärm nach unten zu dämpfen?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich sehr für das Loft in der Kastanienallee 29-30. Könnten Sie mir bitte Informationen zur Deckenhöhe und zur Tragfähigkeit für Pole‑Installationen geben? Außerdem würde ich gern wissen, ob eine Nutzungsänderung zu einem Pole‑Dance‑Studio möglich ist. Ich würde das Objekt gerne besichtigen. Vielen Dank! Mit freundlichen Grüßen, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:49:34+00:00",
+   "last_seen": "2026-12-04T19:49:34+00:00",
    "active": true
   },
   {
@@ -1353,7 +1412,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:05:06+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -1409,7 +1468,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:57:56+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -1465,7 +1524,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:52:29+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -1520,7 +1579,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:55:02+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -1576,7 +1635,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:06:36+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -1632,7 +1691,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -1688,7 +1747,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -1743,7 +1802,119 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
+   "active": true
+  },
+  {
+   "id": "is24-173304721",
+   "url": "https://www.immobilienscout24.de/expose/173304721",
+   "source": "ImmoScout24",
+   "title": "Loft Space Scheunenviertel",
+   "profile": "pole",
+   "kind": "Loft",
+   "title_original": "Loft Space Scheunenviertel",
+   "postal_code": "10119",
+   "district": "Mitte",
+   "address": "Linienstraße 214, 10119 Berlin",
+   "area_m2": 113.5,
+   "rent_eur": 3292.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 3292.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": true,
+   "price_per_m2": 29.0,
+   "available_from": null,
+   "floor": "2° piano",
+   "ceiling_height_m": null,
+   "commission": true,
+   "image": "https://pictures.immobilienscout24.de/listings/ef02957c-e13f-4b33-8d03-f14e6cfc193a-2141809162.jpg",
+   "description": "Loft Space Scheunenviertel | Kaltmiete 3292 € | Es handelt sich um ein Loft un einer ehemaligen Fabrik am Hackeschen Markt .Die Fläche im 2.Obergeschoss verfügt über 113 qm . \nDie Raumgestaltung erfolgte nach Entwurf eiens renommierten Architekten und bietet neue Dimensionen im Bereich moderner Büroarchitektur.\nEs besteht die Möglichkeit zur Umwidmung in Praxisflächen. \n\n\nThis is a loft in a former factory on Hackescher Markt, with 113 square meters of space on the 2nd floor.\nThe space was designed by a renowned architect and offers new dimensions in the field of modern office architecture.\nThere is the possibility of converting the space into office space. | Urban\nFlexibel\nEffizient\nParkett\nAufzug\nOpenspace\nBeleuchtungssystem\nxxxxxxxxxxx\nUrban\nFlexible\nEfficient\nParquet flooring\nElevator\nOpenspace\nLighting system | Die Lage ist zweifelsfrei eine Brennpunktlage am Hackeschen Markt. Direkt vor dem Office befindet sich der U-Bahnhof Weinmeisterstraße . Diverse Cafe, Restaurants und Geschäfte befinden sich im direkten Umfeld. In wenigen Minuten erreichen sie fussläufig den Alexanderplatz .\n\nThe location is undoubtedly a focal point on Hackescher Markt. The Weinmeisterstraße subway station is directly in front of the office. Various cafés, restaurants and stores are in the immediate vicinity. Alexanderplatz is just a few minutes' walk away. | Wir weisen darauf hin, dass im Falle des Zustandekommnes eines Mietvertrages ,bei den nicht als provisionsfrei gekennzeichneten Objekten gemäß unseren Allgemeinen Geschäftsbedingungen eine Provision zzgl. gesetzlicher Umsatzsteuer fällig wird.\n\nWe would like to point out that in the event of the conclusion of a rental agreement, a commission plus statutory VAT is due for properties not marked as commission-free in accordance with our General Terms and Conditions.",
+   "lat": 52.53328125,
+   "lng": 13.406300781250001,
+   "location_precise": false,
+   "score": 55,
+   "verdict": "forse",
+   "summary": "Loft di 113 m² al 2° piano in ex‑fabbrica, affitto 3292 €/mese, ma al piano superiore e senza indicazioni sull’altezza del soffitto, potrebbe non soddisfare i requisiti di spazio e acustica per uno studio di pole dance.",
+   "pros": [
+    "Superficie adeguata (113 m²)",
+    "Posizione centrale (Hackescher Markt)",
+    "Parquet e open space",
+    "Elevatore disponibile"
+   ],
+   "cons": [
+    "Piano 2°, potenziale problema di rumore verso/da appartamenti",
+    "Altezza soffitto non specificata (minimo 2,80 m richiesto)",
+    "Possibile necessità di cambio destinazione d'uso",
+    "Commissione più IVA da pagare"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Loft?",
+    "Ist eine Umwidmung in eine Sport-/Freizeitnutzung ohne größere Auflagen möglich?",
+    "Gibt es bereits eine tragende Decke bzw. können Stage‑Poles ohne zusätzliche Befestigung installiert werden?",
+    "Wie hoch sind die Nebenkosten bzw. die Warmmiete?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für das Loft Space Scheunenviertel (113 m², 2. Obergeschoss). Könnten Sie mir bitte weitere Details zur Deckenhöhe, den Nebenkosten und den Möglichkeiten einer Umwidmung in ein Pole‑Dance‑Studio mitteilen? Ich würde das Objekt gerne besichtigen.\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:50:19+00:00",
+   "last_seen": "2026-12-04T19:50:19+00:00",
+   "active": true
+  },
+  {
+   "id": "is24-173273001",
+   "url": "https://www.immobilienscout24.de/expose/173273001",
+   "source": "ImmoScout24",
+   "title": "Uffici moderni con cucina e WC, 150 m², 1 200 €/mese",
+   "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": "Moderne Büroräume, arbeiten zwischen Spree und East Side Gallery",
+   "postal_code": "10243",
+   "district": "Friedrichshain",
+   "address": "Stralauer Platz 39, 10243 Berlin",
+   "area_m2": 150.0,
+   "rent_eur": 1200.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 1200.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": 1200.0,
+   "vat_extra": false,
+   "price_per_m2": 8.0,
+   "available_from": "7.12.2026",
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://pictures.immobilienscout24.de/listings/daef4b88-eb6c-47a1-9bc1-a57a561183ae-2141182610.jpg",
+   "description": "Moderne Büroräume, arbeiten zwischen Spree und East Side Gallery | Kaltmiete 1200 € | Etage 0 | Verfügbar ab 7.12.2026 | provisionsfrei | Wir suchen einen Mit-Mieter in unserem 300 qm Büro direkt an der Spree. Es sind 1-4 Räume in verschiedenen Größen vermietbar, siehe Fotos. Bei allen 4 Räumen hat man einen separaten abgetrennten Flügel mit eigener Küche und WC. Der Flügel und auch jeder Raum ist abschließbar und mit einer Fußbodenheizung und Klimaanlage ausgestattet.\n\nDie Miete pro Raum ist pauschal und beinhaltet folgende Inklusivleistungen:\n\n- WLAN\n- Strom\n- Reinigung\n- Kaffe und Getränke (Wasser, Säfte, etc.)\n\nWir sind offen und flexibel für Absprachen oder Änderungswünsche. | Der Standort am Stralauer Platz liegt im lebendigen Berliner Stadtteil Friedrichshain. Die Gegend zeichnet sich durch eine hervorragende Anbindung an den öffentlichen Nahverkehr aus, wobei sowohl die U-Bahn-Linie U5 als auch verschiedene S-Bahn-Linien wie die S3 schnell erreichbar sind. Die zentrale Lage bietet eine exzellente Infrastruktur mit zahlreichen Versorgungsmöglichkeiten in der direkten Umgebung.",
+   "lat": 52.51603515625,
+   "lng": 13.431671875,
+   "location_precise": false,
+   "score": 55,
+   "verdict": "forse",
+   "summary": "Locale di 150 m² a Friedrichshain, molto economico e al piano terra, ma destinato a ufficio; mancano informazioni su altezza soffitto e fattibilità d'uso sportivo.",
+   "pros": [
+    "Superficie ampia (150 m²)",
+    "Affitto molto basso (1 200 €/mese)",
+    "Piano terra con accesso diretto",
+    "Cucina, WC e riscaldamento a pavimento inclusi"
+   ],
+   "cons": [
+    "Altezza soffitto non specificata (critica per pole dance)",
+    "Uso attuale ufficio, potrebbe servire cambio di destinazione d'uso",
+    "Nessuna informazione su spogliatoi o docce",
+    "Possibili restrizioni per rumore in edificio misto"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Raum?",
+    "Ist eine Nutzungsänderung zu Sport/Freizeit (Pole Dance) genehmigt?",
+    "Gibt es bereits Umkleideräume oder die Möglichkeit, Duschen zu installieren?",
+    "Sind die Nebenkosten bereits in der Warmmiete enthalten oder fallen sie extra an?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich sehr für die Bürofläche am Stralauer Platz. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:52:51+00:00",
+   "last_seen": "2026-12-04T19:52:51+00:00",
    "active": true
   },
   {
@@ -1855,7 +2026,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:50:19+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -1911,7 +2082,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:51:02+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -1967,7 +2138,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:55:23+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:48:08+00:00",
    "active": true
   },
   {
@@ -2023,7 +2194,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:03:14+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -2079,7 +2250,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -2135,7 +2306,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -2191,7 +2362,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -2247,7 +2418,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -2302,7 +2473,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:37+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -2358,7 +2529,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:15:15+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -2414,7 +2585,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T13:18:36+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -2525,7 +2696,63 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T09:15:15+00:00",
-   "last_seen": "2026-12-04T09:15:15+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
+   "active": true
+  },
+  {
+   "id": "imo-H4VMGH",
+   "url": "https://www.immobilo.de/immobilien/prenzlauer-berg-3-zi-buero-in-pappelallee-zu-vermieten-ab-sofort-verfuegbar-H4VMGH",
+   "source": "immobilien.de (via immobilo)",
+   "title": "Ufficio 3 locali in Pappelallee, Prenzlauer Berg",
+   "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": "Prenzlauer Berg: 3-Zi. Büro in Pappelallee zu vermieten - ab sofort verfügbar!",
+   "postal_code": "10437",
+   "district": "Prenzlauer Berg",
+   "address": "Pappelallee",
+   "area_m2": 74.01,
+   "rent_eur": 1600.0,
+   "rent_type": "warm",
+   "rent_cold_eur": null,
+   "service_charges_eur": null,
+   "rent_warm_eur": 1600.0,
+   "vat_extra": false,
+   "price_per_m2": 21.6,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://cmcdn.de/img-service/gX6NTKs_7vQoFMqrc_sNFhu_eNY705CHR5t8-qhupWyN8CaCVs78oIuD3IRKwAl3oFH4LmZ1Ekh2zGeLNR1S9tsfod_PFx2epuWaNp-T_wTGPEroYII19zmJgNf3mJIXO_FacZHE9MbGsdTqjO7ZH3A0ypag1S_R7MEJvA3rKBqc;safescale=543x407,crop=543x407",
+   "description": "Top Premium 1/8 Prenzlauer Berg: 3-Zi. Büro in Pappelallee zu vermieten - ab sofort verfügbar! Merken Anzeige melden Quelle: www.immobilien.de 1.600,00 € 3 Zi. 74,01 m 2 Warmmiete 10437 Berlin Immobilientyp: Praxis, Büro/Praxis Zur Vermietung steht eine moderne Gewerbefläche in begehrter Lage von Berlin-Prenzlauer Berg, in einer sehr beliebten Straße, in unmittelbarer Nähe vom Helmholtzplatz. Die Fläche überzeugt durch eine effiziente Raumaufteilung, helle ... Arbeitsbereiche sowie ein modernes und gepflegtes Gesamtbild. Dank der urbanen Umgebung mit zahlreichen Cafés, Restaurants und Einkaufsmöglichkeiten bietet der Standort ideale Bedingungen für Mitarbeiter und Kunden. Die ca. 74 m² große Gewerbefläche eignet sich ideal als Büro, Agenturfläche, Studio oder für kreative Dienstleistungsunternehmen. Die moderne Gestaltung, der gepflegte Zustand sowie die attraktive Kiezlage schaffen ein repräsentatives Arbeitsumfeld mit hoher Aufenthaltsqualität. Die Fläche hat zwei Eingänge, 3 Räume, Küche, ein WC-Bereich und einen ruhigen Innenhof. Das Gewerbe verfügt über einen Kellerabteil im Kellergeschoss mit einer Gesamtfläche von ca. 12 m². Kontaktieren Sie uns für eine kurzfristige Besichtigung oder mehr Information [Mehr anzeigen] [Weniger anzeigen] | Warmmiete",
+   "lat": 52.5414296875,
+   "lng": 13.41867578125,
+   "location_precise": false,
+   "score": 42,
+   "verdict": "forse",
+   "summary": "Spazio commerciale di 74 m² a 1.600 €/mese, ma mancano informazioni cruciali come l'altezza del soffitto e la capacità portante per i pali da pole dance.",
+   "pros": [
+    "Affitto ben al di sotto del budget massimo",
+    "Superficie adeguata al minimo richiesto",
+    "Posizione centrale in Prenzlauer Berg",
+    "Due ingressi e area interna tranquilla"
+   ],
+   "cons": [
+    "Altezza soffitto non specificata (probabile insufficiente)",
+    "Nessuna indicazione su struttura portante per pali",
+    "Possibile presenza di uffici/residenze sopra o sotto (rumore)",
+    "Uso indicato come ufficio, non sport/fitness"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe in den Räumen?",
+    "Sind die Decken tragfähig bzw. können Stage Poles ohne zusätzliche Befestigung installiert werden?",
+    "Gibt es eine Schallschutzisolierung zwischen den Etagen, insbesondere zu Wohnräumen?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness (z.B. Pole Dance) genehmigungsfähig?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Gewerbefläche in der Pappelallee 10437. Könnten Sie mir bitte weitere Details zur Deckenhöhe, Tragfähigkeit für Pole‑Stangen und zur Möglichkeit einer Nutzungsänderung zum Sportbereich mitteilen? Ich würde die Räumlichkeiten gern besichtigen.\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:48:30+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -2581,7 +2808,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -2637,7 +2864,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:04:16+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -2693,7 +2920,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:03:04+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -2749,7 +2976,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:50:40+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -2804,7 +3031,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:05:02+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -2859,7 +3086,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -2914,7 +3141,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -2968,7 +3195,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -3022,7 +3249,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -3077,7 +3304,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:15:15+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -3132,7 +3359,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T13:41:12+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -3187,7 +3414,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T09:15:37+00:00",
-   "last_seen": "2026-12-04T09:15:37+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -3242,7 +3469,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T09:16:40+00:00",
-   "last_seen": "2026-12-04T09:16:40+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -3350,7 +3577,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -3461,7 +3688,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -3573,7 +3800,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -3628,7 +3855,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -3684,7 +3911,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -3740,7 +3967,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -3851,7 +4078,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:55:47+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -3907,7 +4134,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:30+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -3963,7 +4190,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:52+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -4075,7 +4302,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:59:22+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -4131,7 +4358,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:59:43+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -4187,7 +4414,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:00:04+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -4243,7 +4470,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:04:59+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -4298,7 +4525,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:05:43+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -4353,7 +4580,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:04+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -4409,7 +4636,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:26+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -4464,7 +4691,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:47+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -4686,7 +4913,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:03:25+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -4742,7 +4969,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T10:24:18+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -4798,7 +5025,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:51:24+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -4854,7 +5081,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:52:07+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -4908,7 +5135,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:52:51+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -4963,7 +5190,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:53:12+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -5019,7 +5246,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:53:34+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -5072,7 +5299,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:54:18+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -5126,7 +5353,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:03:58+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5181,7 +5408,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:04:19+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5236,7 +5463,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:06:11+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5291,7 +5518,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:06:57+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5346,7 +5573,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:07:19+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5401,7 +5628,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:07:41+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5456,7 +5683,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5511,7 +5738,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5567,7 +5794,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:26+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5623,7 +5850,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:27+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5679,7 +5906,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:31+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5733,7 +5960,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5788,7 +6015,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5842,7 +6069,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5898,7 +6125,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5953,7 +6180,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -5999,7 +6226,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -6054,7 +6281,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -6108,7 +6335,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -6163,7 +6390,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -6218,7 +6445,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -6274,7 +6501,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:35+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -6384,63 +6611,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:14:54+00:00",
-   "active": true
-  },
-  {
-   "id": "imo-H7MTGY",
-   "url": "https://www.immobilo.de/immobilien/moderne-bueroetage-mit-heller-fensterfront-H7MTGY",
-   "source": "immobilien.de (via immobilo)",
-   "title": "Piano ufficio moderno con ampie vetrate",
-   "profile": "pole",
-   "kind": "Ufficio",
-   "title_original": "MODERNE BÜROETAGE MIT HELLER FENSTERFRONT",
-   "postal_code": "10435",
-   "district": "Prenzlauer Berg",
-   "address": null,
-   "area_m2": null,
-   "rent_eur": 2400.0,
-   "rent_type": "warm",
-   "rent_cold_eur": null,
-   "service_charges_eur": null,
-   "rent_warm_eur": 2400.0,
-   "vat_extra": null,
-   "price_per_m2": null,
-   "available_from": null,
-   "floor": null,
-   "ceiling_height_m": null,
-   "commission": null,
-   "image": "https://cmcdn.de/img-service/gX6NTKs_7vQoFMqrc_sNFhu_eNY705CHR5t8-qhupWyPjXiFPmDdh_6xKbb_ksLY1pCeTXzeH2mZNIcA5iISWBdqWGNEVr2cvWDeccKu4twzA7DFWbAuYDCYnZMF3eDQ2t4XtrRNylffzj99Y6iBdIlWWETNeTZJXcBCCjnww5l8;safescale=543x407,crop=543x407",
-   "description": "Top Premium 1/6 MODERNE BÜROETAGE MIT HELLER FENSTERFRONT Merken Anzeige melden Quelle: www.immobilien.de 2.400,00 € 3 Zi. Warmmiete 10435 Berlin-Prenzlauer Berg Immobilientyp: Praxis, Büro/Praxis Diese Bürofläche in Bestlage von Berlin-Prenzlauer Berg bietet auf 3 Zimmern viel Raum für Ideen und konzentriertes Arbeiten. Große Fensterflächen schaffen eine helle, inspirierende Atmosphäre, die flexible offene Raumaufteilung passt sich ... Ihrem Team an. Das repräsentative Gebäude, der warme Holzfußboden und die vorhandene Küche sorgen für Komfort im Alltag. Ideal für Start-ups, Agenturen, Beratungen oder Kreative, die ein ruhiges Umfeld und eine sehr gute Infrastruktur schätzen. Dieses BETTERHOMES-Angebot zeichnet sich durch folgende Vorteile aus: - große Fensterflächen - flexible, offene Raumaufteilung - sehr gute Nachbarschaft und sehr gute Infrastruktur - Bestlage im Prenzlauer Berg - repräsentatives Gebäude - ruhiges Arbeitsumfeld - Küche bereits vorhanden - Holzfußboden - und, und, und ... Interessiert? Kontaktieren Sie uns für eine unverbindliche Besichtigung! Nichts Passendes gefunden? Über 1'800 weitere Angebote finden Sie unter betterhomes.de. Selber eine Immobili [Mehr anzeigen] [Weniger anzeigen] | Warmmiete",
-   "lat": 52.535894531249994,
-   "lng": 13.41382421875,
-   "location_precise": false,
-   "score": 30,
-   "verdict": "no",
-   "summary": "Offerta di ufficio in Prenzlauer Berg, ma senza dati su superficie, altezza soffitto e piano, quindi poco adatta per uno studio di pole dance.",
-   "pros": [
-    "Ottima posizione nel quartiere Prenzlauer Berg",
-    "Ampie finestre luminose",
-    "Pavimento in legno",
-    "Cucina già presente"
-   ],
-   "cons": [
-    "Superficie non indicata (probabile <70 m²)",
-    "Altezza soffitto sconosciuta (probabile <2,80 m)",
-    "Nessuna indicazione di piano terra o cortile interno",
-    "Uso previsto per ufficio, non per attività sportiva"
-   ],
-   "questions_de": [
-    "Wie groß ist die Gesamtfläche in Quadratmetern?",
-    "Wie hoch ist die Deckenhöhe?\",\"Auf welchem Stockwerk befindet sich die Einheit?\",\"Ist eine Nutzung als Sport- bzw. Fitnessstudio (Pole‑Dance) zulässig?\"]",
-    "contact_message_de",
-    ":"
-   ],
-   "contact_message_de": null,
-   "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 2,
-   "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -6496,7 +6667,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -6608,7 +6779,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:16:40+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -6663,7 +6834,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -6717,7 +6888,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:14:54+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -6772,7 +6943,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:15:15+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -6826,7 +6997,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:15:15+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -6881,7 +7052,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:14:54+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -6937,7 +7108,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:14:54+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -7204,7 +7375,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T09:14:54+00:00",
-   "last_seen": "2026-12-04T09:14:54+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -7260,7 +7431,287 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T09:16:19+00:00",
-   "last_seen": "2026-12-04T09:16:19+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
+   "active": true
+  },
+  {
+   "id": "imo-H9CNM9",
+   "url": "https://www.immobilo.de/immobilien/moderne-bueroetage-mit-heller-fensterfront-H9CNM9",
+   "source": "immobilien.de (via immobilo)",
+   "title": "Ufficio moderno al piano con ampie finestre",
+   "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": "MODERNE BÜROETAGE MIT HELLER FENSTERFRONT",
+   "postal_code": "10435",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": null,
+   "rent_eur": 2400.0,
+   "rent_type": "warm",
+   "rent_cold_eur": null,
+   "service_charges_eur": null,
+   "rent_warm_eur": 2400.0,
+   "vat_extra": null,
+   "price_per_m2": null,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://cmcdn.de/img-service/gX6NTKs_7vQoFMqrc_sNFhu_eNY705CHR5t8-qhupWyPjXiFPmDdh_6xKbb_ksLY1pCeTXzeH2mZNIcA5iISWBdqWGNEVr2cvWDeccKu4twwDhqkuS6Ve8VBJopSiVvBy7nRYSxdZaoOSM5BPiCIrYcwpwCAZwjU292VKV3zm14k;safescale=543x407,crop=543x407",
+   "description": "Top Premium Neu 1/6 MODERNE BÜROETAGE MIT HELLER FENSTERFRONT Merken Anzeige melden Quelle: www.immobilien.de 2.400,00 € 3 Zi. Warmmiete 10435 Berlin-Prenzlauer Berg Immobilientyp: Praxis, Büro/Praxis Diese Bürofläche in Bestlage von Berlin-Prenzlauer Berg bietet auf 3 Zimmern viel Raum für Ideen und konzentriertes Arbeiten. Große Fensterflächen schaffen eine helle, inspirierende Atmosphäre, die flexible offene Raumaufteilung passt sich ... Ihrem Team an. Das repräsentative Gebäude, der warme Holzfußboden und die vorhandene Küche sorgen für Komfort im Alltag. Ideal für Start-ups, Agenturen, Beratungen oder Kreative, die ein ruhiges Umfeld und eine sehr gute Infrastruktur schätzen. Dieses BETTERHOMES-Angebot zeichnet sich durch folgende Vorteile aus: - große Fensterflächen - flexible, offene Raumaufteilung - sehr gute Nachbarschaft und sehr gute Infrastruktur - Bestlage im Prenzlauer Berg - repräsentatives Gebäude - ruhiges Arbeitsumfeld - Küche bereits vorhanden - Holzfußboden - und, und, und ... Interessiert? Kontaktieren Sie uns für eine unverbindliche Besichtigung! Nichts Passendes gefunden? Über 1'700 weitere Angebote finden Sie unter betterhomes.de. Selber eine Immobili [Mehr anzeigen] [Weniger anzeigen] | Warmmiete",
+   "lat": 52.537234375,
+   "lng": 13.4088828125,
+   "location_precise": false,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Spazio ufficio moderno in Prenzlauer Berg, 2400 €/mese warm, ma senza informazioni su superficie, altezza soffitto o possibilità di utilizzo sportivo.",
+   "pros": [
+    "Posizione centrale in Prenzlauer Berg",
+    "Ampie finestre e buona luminosità",
+    "Pavimento in legno",
+    "Cucina già presente"
+   ],
+   "cons": [
+    "Superficie non indicata (probabile <70 m²)",
+    "Altezza soffitto sconosciuta (probabile insufficiente)",
+    "Uso previsto per ufficio, non per attività sportiva",
+    "Nessuna informazione su WC, spogliatoio o doccia"
+   ],
+   "questions_de": [
+    "Wie groß ist die Gesamtfläche in Quadratmetern?",
+    "Wie hoch ist die Deckenhöhe?",
+    "Ist das Objekt für eine Nutzungsänderung zu Sport/Freizeit geeignet?",
+    "Gibt es separate WC/Umkleideräume oder eine Dusche?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für Ihr Angebot und würde gern einen Besichtigungstermin vereinbaren. Vielen Dank! [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:48:08+00:00",
+   "last_seen": "2026-12-04T19:48:08+00:00",
+   "active": true
+  },
+  {
+   "id": "is24-173319796",
+   "url": "https://www.immobilienscout24.de/expose/173319796",
+   "source": "ImmoScout24",
+   "title": "Locale commerciale 181 m² in zona 1A di Berlin-Mitte",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Ladenfläche in 1A-Lage Berlin-Mitte mit U-Bahn direkt vor der Tür",
+   "postal_code": "10117",
+   "district": "Mitte",
+   "address": null,
+   "area_m2": 181.0,
+   "rent_eur": 8145.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 8145.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 45.0,
+   "available_from": "SOFORT",
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": true,
+   "image": "https://pictures.immobilienscout24.de/listings/0571a36b-c11d-42f1-ad94-33ff4e5751d8-2142070275.jpg",
+   "description": "Ladenfläche in 1A-Lage Berlin-Mitte mit U-Bahn direkt vor der Tür | Kaltmiete 8145 € | Verfügbar ab SOFORT | Die rund 181 m² große Ladenfläche liegt im Erdgeschoss an einer der bekanntesten Einkaufsstraßen in Berlin-Mitte. Rund 156 m² entfallen auf den Verkaufsraum, etwa 25 m² auf Nebenflächen. Der Zugang erfolgt ebenerdig über die breite Schaufensterfront, die hohe Passantenfrequenz sorgt für beste Sichtbarkeit. Gesucht werden hochwertige Konzepte aus Handel oder Dienstleistung. Die Fläche steht voraussichtlich ab März 2027 zur Verfügung.\n\nHighlights:\n• Rund 156 m² Verkaufsfläche plus etwa 25 m² Nebenfläche\n• 1A-Lage in Berlin-Mitte mit breiter Schaufensterfront\n• U-Bahn-Ausgang direkt vor der Tür, hohe Passantenfrequenz\n• Ebenerdiger, barrierefreier Zugang\n• Tiefgaragenstellplätze im Haus anmietbar, je 130 € netto pro Monat\n• Für Mieter provisionsfrei | • Klimatisierte Fläche\n• Breite Fensterfront zur Einkaufsstraße\n• Hohe Decken\n• Barrierefrei zugänglich\n• Tiefgaragenstellplätze im Haus anmietbar | Die Fläche liegt in 1A-Lage in Berlin-Mitte, umgeben von namhaften Einzelhändlern, Cafés, Restaurants und Büros. Ein U-Bahn-Ausgang befindet sich unmittelbar vor der Tür, entsprechend hoch ist die Passantenfrequenz. Zum Hauptbahnhof sind es rund 15 Minuten, zum Flughafen BER etwa 35 Minuten. Die genaue Adresse nennen wir Ihnen gern auf Anfrage. | Hinweis zu Exposéangaben & Angebot:\nSämtliche Exposéangaben und weitere Informationen basieren ausschließlich auf den Auskünften Dritter. Eine Haftung für deren Richtigkeit oder Vollständigkeit übernehmen wir nicht.\nDer Auftraggeber ist verpflichtet, alle Angaben vor Abschluss eines Vertrages eigenständig zu überprüfen.\nDieses Angebot ist streng vertraulich und darf ohne unsere vorherige schriftliche Zustimmung nicht an Dritte weitergeleitet werden. Bei Zuwiderhandlung behalten wir uns Schadensersatzansprüche ausdrücklich vor.\nEin erfolgreicher Nachweis und/oder eine Vermittlung des Objekts ist gemäß unseren Allgemeinen Geschäftsbedingungen provisionspflichtig, sofern das Objekt nicht ausdrücklich als provisionsfrei gekennzeichnet ist.",
+   "lat": 52.51480859375,
+   "lng": 13.3908359375,
+   "location_precise": false,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Locale ampio al piano terra in zona centrale, ma l'affitto è più del doppio del budget e mancano dati cruciali come l'altezza del soffitto.",
+   "pros": [
+    "Posizione 1A con alta visibilità",
+    "Spazio ampio 181 m²",
+    "Accesso al piano terra e barriere libero",
+    "Possibilità di parcheggio in garage"
+   ],
+   "cons": [
+    "Affitto 8145 € supera di gran lunga il budget di 3500 €",
+    "Altezza soffitto non specificata (rischio <2,80 m)",
+    "Nessuna informazione su servizi igienici o doccia",
+    "Destinazione d'uso indicata per commercio, non per sport/fitness"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Verkaufsraum?",
+    "Gibt es vorhandene Sanitäranlagen bzw. Umkleideräume mit Dusche?",
+    "Ist eine Nutzungsänderung zu Sport/Freizeit möglich?",
+    "Sind die Nebenkosten (Betriebskosten) pro Monat bekannt?"
+   ],
+   "contact_message_de": "Guten Tag,\nich interessiere mich für die Ladenfläche in Berlin-Mitte (10117). Könnten Sie mir bitte weitere Details zur Deckenhöhe, den Sanitäreinrichtungen und den Nebenkosten zusenden? Ich würde gern einen Besichtigungstermin vereinbaren.\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:49:12+00:00",
+   "last_seen": "2026-12-04T19:49:12+00:00",
+   "active": true
+  },
+  {
+   "id": "is24-128124962",
+   "url": "https://www.immobilienscout24.de/expose/128124962",
+   "source": "ImmoScout24",
+   "title": "Ufficio 74 m² al 2° piano con garage sotterraneo",
+   "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": "74 m² Büro I Gewerbe I Tiefgarage I barrierfrei I 3 Räume",
+   "postal_code": "10247",
+   "district": "Friedrichshain",
+   "address": "Gürtelstrasse 30, 10247 Berlin",
+   "area_m2": 74.0,
+   "rent_eur": 1702.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 1702.0,
+   "service_charges_eur": 259.0,
+   "rent_warm_eur": 1961.0,
+   "vat_extra": null,
+   "price_per_m2": 23.0,
+   "available_from": "ab sofort",
+   "floor": "2° piano",
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://pictures.immobilienscout24.de/listings/bba2eaa3-9e68-459a-9d4f-c9ec773bfb14-1447710909.jpg",
+   "description": "74 m² Büro I Gewerbe I Tiefgarage I barrierfrei I 3 Räume | Kaltmiete 1702 € | Nebenkosten 259 € | Etage 2 | Verfügbar ab ab sofort | provisionsfrei | Das geräumige Bürogebäude mit seinen modular erweiterbaren Flächen liegt inmitten des dynamischen und vielfältigen Berlins im Bezirk Friedrichshain-Kreuzberg. \n\nDer 1994 errichtete Bau erstreckt sich über eine Fläche von 9.200 Quadratmeter auf 6 Ebenen und wurde in der Vergangenheit als Schule genutzt.  \n\nDie Lage in der Gürtelstraße ist besonders. 1876 errichtet war die Straße ursprünglich als Ring um die damalige Stadt geplant. Heute verläuft sie inmitten des Zentrums der Stadt durch einen der beliebtesten Kieze. \n\nDie Gegend um den Boxhagener Platz ist voller Kunst und Kultur, Nachtleben, kreativer Geschäfte und Restaurants mit internationaler Küche.\n\nLINK ist der Inbegriff Berlins. Hier treffen sozialistischer Klassizismus aus der jüngeren Stadtgeschichte in einem grünen Umfeld und optimaler Anbindung an den öffentlichen Nahverkehr aufeinander. | - Klimatisierung bzw. Kühlung optional\n- Hochwertige, voll ausgestattete Teeküchen\n- getrennte Sanitärbereiche \n- Bodenbelag nach Mieterwunsch\n- Effiziente Grundrissgestaltung\n- PKW-Stellplätze stehen in der hauseigenen Tiefgarage zur Anmietung zur Verfügung\n- Aufzug | LINK liegt mitten in Friedrichshain-Kreuzberg, einem der beliebtesten Stadtteile Berlins. Der im ehemaligen Ostteil der Stadt liegende Bezirk ist gleichermaßen bei Berlinerinnen und Berlinern wie auch Besuchern beliebt. Diverse Freizeit- und Erholungsmöglichkeiten liegen in unmittelbarer Nachbarschaft. Die kulturellen und gastronomischen Möglichkeiten bieten für jeden Besucher das Richtige. Die Dichte an kreativen Geschäften, Cafés, Hotels und Restaurants auf engem Raum ist hier höher als in jedem anderen Viertel.\n\nZwischen den Bahnhöfen Ostkreuz und Frankfurter Allee liegend ist LINK hervorragend an den öffentlichen Nahverkehr angebunden und bietet die Möglichkeit schnell und unkompliziert aus allen Himmelsrichtungen anreisen zu können. Neben der Ringbahn liegt die Straßenbahn M13 nur wenige Gehminuten entfernt. Der Alexanderplatz liegt nur wenige Minuten mit der Bahn entfernt und in weniger als einer halben Stunde erreicht man ohne Umstieg den Berliner Hauptbahnhof. Der neue Hauptstadtflughafen BER kann in 30 Minuten mit dem Auto, Taxi oder der Regionalbahn vom Ostkreuz erreicht werden. Durch die zentrale Lage ist es auch über die Straße mit dem Fahrrad und dem Auto hervorragend erreichbar. Das ",
+   "lat": 52.516164062499996,
+   "lng": 13.46292578125,
+   "location_precise": false,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Spazio ufficio di 74 m² al 2° piano, con garage sotterraneo, ma senza informazioni su altezza soffitto né struttura portante, poco adatto a uno studio di pole dance.",
+   "pros": [
+    "Affitto molto inferiore al budget (1702 €)",
+    "Disponibile subito",
+    "Parcheggio sotterraneo incluso",
+    "Posizione centrale a Friedrichshain"
+   ],
+   "cons": [
+    "Altezza soffitto non specificata (probabile insufficiente)",
+    "Piano sopraelevato, non ideale per rumore e vibrazioni",
+    "Possibile necessità di cambio destinazione d'uso",
+    "Spazio interno non garantito senza colonne"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Raum?",
+    "Ist die Decke tragfähig bzw. können freistehende Pole installiert werden?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness ohne großen Aufwand möglich?",
+    "Gibt es bereits sanitäre Einrichtungen (WC, Dusche) im Objekt?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das 74 m² Büro in der Gürtelstraße 10247. Könnten Sie mir bitte Informationen zur Deckenhöhe, Tragfähigkeit für Pole und zu den sanitären Einrichtungen geben? Ich würde das Objekt gern besichtigen. Vielen Dank! Mit freundlichen Grüßen, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:49:56+00:00",
+   "last_seen": "2026-12-04T19:49:56+00:00",
+   "active": true
+  },
+  {
+   "id": "is24-170854934",
+   "url": "https://www.immobilienscout24.de/expose/170854934",
+   "source": "ImmoScout24",
+   "title": "Spazio ufficio flessibile CALEO Mitte, 100 m², all inclusive",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "CALEO ¦ Mitte ¦ Berliner Hafen ¦ flexibel + sofort bezugsfertig ¦ all inclusive ¦ PROVISIONSFREI",
+   "postal_code": "10117",
+   "district": "Mitte",
+   "address": null,
+   "area_m2": 100.0,
+   "rent_eur": null,
+   "rent_type": null,
+   "rent_cold_eur": null,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": null,
+   "available_from": "sofort",
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://pictures.immobilienscout24.de/listings/8107cc3d-aaa5-4b38-90a1-705f638ed6dc-2141461041.jpg",
+   "description": "CALEO ¦ Mitte ¦ Berliner Hafen ¦ flexibel + sofort bezugsfertig ¦ all inclusive ¦ PROVISIONSFREI | Verfügbar ab sofort | provisionsfrei | Lassen Sie sich nieder an einer der prominentesten Geschäftsadressen Berlins. \nDie Büros sind voll ausgestattet und mit ihrer modernen Einrichtung schenken Sie viel Inspiration, sodass Sie produktiv arbeiten können. Es gibt eine komplett eingerichtete Gemeinschaftsküche in der Sie sich Tee oder Kaffee zubereiten können. \nIn dem gemütlichen Community Bereich haben Sie die Möglichkeit, sich zu entspannen oder mit anderen Mietern zu unterhalten und neue Kontakte zu knüpfen. \nDie Meeting- und Konferenzräume sind schick eingerichtet, sodass sie eine produktive Arbeitsatmosphäre erschaffen, in der Sie mühelos Meetings, Pressekonferenzen sowie Präsentationen halten können. | Die Räume sind möbliert mit Schreibtischen, Stühlen und ausreichend Stauraum. Alle Nebenkosten sind bereits durch den Basispreis abgedeckt (z.B. 24/7 Zugang, Highspeed-Internet Flatrate LAN/WLAN, Reinigung, Strom, Wasser, Kühlung, Lounge, Außenbereich, Küche mit Geräten, Empfang, Damen- und Herrentoilette). \n\nEbenfalls können Sie Ihren Firmenhauptsitz anmelden. Die Post wird entgegengenommen und nach Ihren Vorgaben bearbeitet.\nIm Sekretariat werden bei Bedarf Ihre Anrufe entgegengenommen und Ihnen wird eine Gesprächsnotiz zu gesendet. Weitere Sekretariatsarbeiten können übernommen werden.\n \nKonferenzräume stehen Ihnen mit kompletter Infrastruktur zur Verfügung, die Sie je nach Bedarf pro Stunde buchen können. | https://caleo-131476.projekte.immobilien | CALEO – Raum für deinen nächsten Schritt.\n\nOb klassische Büro- oder Praxisfläche, flexibles Büro oder Coworking: Wir unterstützen dich bei deiner Flächensuche – mit einem festen Ansprechpartner und dem CALEO Hub als digitaler Begleitung.\n\nUnser Schwerpunkt für Büro- und Praxisflächen liegt im Rhein-Main-Gebiet. Über unser Maklernetzwerk begleiten wir dich auch deutschlandweit. Flex-Office- und Businesscenter-Lösungen bieten wir dir in ganz Deutschland.\n\nWeniger suchen. Passendes finden.\n\nWir klären deinen Bedarf, stellen passende Angebote zusammen und begleiten dich von der Besichtigung bis zum Mietvertragsabschluss. Im CALEO Hub behältst du deine Angebote und Favoriten im Blick.\n\nJe nach Objekt können Aufteilung und Ausstattung in Absprache mit dem Eigentümer an deine Wünsche angepasst werden.\n\nUnterstützung über die Flächensuche hinaus.\n\nMit CALEO Support vermitteln und koordinieren wir passende Partner fü",
+   "lat": 52.51420703125,
+   "lng": 13.39096484375,
+   "location_precise": false,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Spazio di ufficio flessibile già arredato, 100 m², ma destinato a coworking e uso d'ufficio, senza informazioni su altezza soffitto né su servizi sportivi.",
+   "pros": [
+    "All inclusive (tutte le spese incluse)",
+    "Disponibilità immediata",
+    "Posizione centrale Mitte (10117)",
+    "Spazio ampio 100 m²"
+   ],
+   "cons": [
+    "Destinazione d'uso ufficio/coworking, non adatto a pole dance",
+    "Altezza soffitto non indicata (probabile insufficiente)",
+    "Nessuna informazione su WC, doccia o spogliatoi",
+    "Nessun prezzo di affitto indicato, budget incerto"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Raum?",
+    "Ist die Nutzung als Sport- bzw. Tanzstudio genehmigt?",
+    "Gibt es separate Toiletten und ggf. eine Dusche?",
+    "Wie hoch ist die monatliche Kaltmiete bzw. der Gesamtpreis?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für das Objekt CALEO in Mitte (10117) und würde gerne einen Besichtigungstermin vereinbaren, um die Eignung für ein Pole‑Dance‑Studio zu prüfen.\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:51:02+00:00",
+   "last_seen": "2026-12-04T19:51:02+00:00",
+   "active": true
+  },
+  {
+   "id": "is24-173279571",
+   "url": "https://www.immobilienscout24.de/expose/173279571",
+   "source": "ImmoScout24",
+   "title": "Storico edificio commerciale con ampie terrazze",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Historisches Geschäftshaus mit großzügigen Terrassenflächen",
+   "postal_code": "10117",
+   "district": "Mitte",
+   "address": null,
+   "area_m2": 220.0,
+   "rent_eur": 7260.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 7260.0,
+   "service_charges_eur": 1430.0,
+   "rent_warm_eur": 8690.0,
+   "vat_extra": null,
+   "price_per_m2": 33.0,
+   "available_from": null,
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://pictures.immobilienscout24.de/listings/2a6e698a-2129-43ac-9da4-ff05e767938b-2141308032.jpeg",
+   "description": "Historisches Geschäftshaus mit großzügigen Terrassenflächen | Kaltmiete 7260 € | Nebenkosten 1430 € | Etage EG | provisionsfrei | Das eindrucksvolle Geschäftshaus zeichnet sich durch eine markante, fünfachsige Schaufassade aus, deren mittlere Achse durch einen eleganten Erker sowie ein Zwerchhaus mit Uhrengiebel hervorgehoben wird. Die Fassade ist mit Werkstein verkleidet und verleiht dem Gebäude eine repräsentative Erscheinung. Der Gebäudekomplex gruppiert sich um vier großzügige Innenhöfe, die teils mit kunstvoll glasierten Kacheln versehen sind und eine helle, offene Atmosphäre schaffen. Die Liegenschaft war über Jahrzehnte hinweg eine renommierte Adresse für den Textil- und Modehandel in Berlin-Mitte. Auch nach den Kriegsjahren und während der DDR-Zeit blieb der gewerbliche Charakter des Hauses erhalten. Heute verbindet das Gebäude historischen Charme mit modernen Nutzungsmöglichkeiten und bietet flexible Raumlösungen für vielfältige gewerbliche Konzepte – von Büro über Showroom bis Atelier. | Die Liegenschaft befindet sich in bester Innenstadtlage von Berlin – nur wenige Minuten vom Alexanderplatz entfernt. Das Umfeld ist geprägt von einem ausgewogenen Mix aus Büros, Einzelhandel, Gastronomie und kulturellen Angeboten. Die zentrale Lage sorgt nicht nur für hohe Sichtbarkeit, sondern auch für eine exzellente Erreichbarkeit mit öffentlichen Verkehrsmitteln.Dank der gewachsenen Infrastruktur und der urbanen Umgebung eignet sich der Standort ideal für Unternehmen, die Wert auf eine repräsentative Adresse und ein inspirierendes Arbeitsumfeld legen.",
+   "lat": 52.51415234375,
+   "lng": 13.386109375,
+   "location_precise": false,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Spazio ampio e centrale ma troppo costoso e senza informazioni chiave per uno studio di pole dance.",
+   "pros": [
+    "220 m² di superficie",
+    "piano terra",
+    "ubicazione centrale vicino Alexanderplatz",
+    "provisionfrei (senza provvigione)"
+   ],
+   "cons": [
+    "Affitto molto sopra il budget (7260 €)",
+    "Altezza soffitto non indicata (critica)",
+    "Nessuna menzione di isolamento acustico o possibilità di installare pali",
+    "Uso attuale non specificato per sport/fitness"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im EG?",
+    "Ist eine Umnutzung zu Sport/Fitness (z.B. Pole Dance) genehmigungsfähig?",
+    "Gibt es eine Schalldämmung oder Möglichkeiten, Lärmbelastung zu reduzieren?",
+    "Sind tragende Decken oder die Möglichkeit für freistehende Pole vorhanden?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Objekt in der 10117. Könnten Sie mir bitte weitere Details zur Deckenhöhe, zur Möglichkeit einer Nutzung als Pole‑Dance‑Studio und zu eventuellen Schallschutzmaßnahmen mitteilen? Ich würde das Objekt gern besichtigen. Vielen Dank! [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:51:23+00:00",
+   "last_seen": "2026-12-04T19:51:23+00:00",
    "active": true
   },
   {
@@ -7428,7 +7879,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-01T07:45:44+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -7481,7 +7932,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -7537,7 +7988,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:15:15+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -7592,7 +8043,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -7702,7 +8153,63 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:14:54+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
+   "active": true
+  },
+  {
+   "id": "is24-173278875",
+   "url": "https://www.immobilienscout24.de/expose/173278875",
+   "source": "ImmoScout24",
+   "title": "Logenhaus / Forum sull'Isola dei Musei - Sottopiano",
+   "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": "Logenhaus / Forum an der Museumsinsel / Gartengeschoss",
+   "postal_code": "10117",
+   "district": "Mitte",
+   "address": "Oranienburger Straße 73, 10117 Berlin",
+   "area_m2": 513.0,
+   "rent_eur": 10000.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 10000.0,
+   "service_charges_eur": 3100.0,
+   "rent_warm_eur": 13100.0,
+   "vat_extra": null,
+   "price_per_m2": 19.5,
+   "available_from": "sofort",
+   "floor": "piano interrato (Gartengeschoss)",
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://pictures.immobilienscout24.de/listings/b0f41900-1a35-4f6f-8728-22ee57a9b9dd-2141269621.jpg",
+   "description": "Logenhaus / Forum an der Museumsinsel / Gartengeschoss | Kaltmiete 10000 € | Nebenkosten 3100 € | Etage 5 | Verfügbar ab sofort | provisionsfrei | Gartengeschoss\n\nDas Logenhaus - Glanzstück der klassizistischen Architektur und Berlins neue Topadresse.\n\nHistorischer Charme und kulturelle Einzigartigkeit erwartet Sie im Logenhaus im Forum an der Museumsinsel.\n\nDer Ursprung des Logenhauses reicht bis in 18. Jahrhundert zurück und ist somit eines der bedeutendsten und geschichtsträchtigsten Gebäude der Stadt.\n\nDie Fläche befindet sich im Gartengeschoss / Souterrain des Gebäudes.\n\nZu erreichen über zwei Treppenhäuser und einen Fahrstuhl. | Cat 7 Verkabelung\n\n24/7 Wachschutz für das gesamte Forum\n\nFernwärme\n\nhochwertiger Aufzug | Das Epizentrum der pulsierenden Metropole ist auch gleichzeitig das Herzstück der deutschen Hauptstadt und fasziniert mit seinem Zusammenspiel aus einzigartiger Geschichte und modernem Zeitgeist. \nDenn hier in Berlin-Mitte wo die ehemaligen Stadtkerne von Alt-Berlin und Alt-Kölln zusammenkommen, treffen bedeutende Sehenswürdigkeiten wie das Brandenburger Tor , die Museumsinsel oder der markante Fernsehturm auf eine Vielzahl von charmanten Cafés, Szenerestaurants, Kultkneipen, ÖPNV-Haltestellen, angesagten Clubs und Shopping Areas. \nMalerische Gassen und verwinkelte Hinterhoflandschaften runden das Gesamtbild des beeindruckenden Stadtteils ab, der mit seiner Weltoffenheit und seinem internationalen Flair eine enorme Anziehungskraft besitzt.",
+   "lat": 52.5164765625,
+   "lng": 13.38305859375,
+   "location_precise": false,
+   "score": 25,
+   "verdict": "no",
+   "summary": "Spazio molto ampio ma troppo costoso e fuori dal budget, con altezza del soffitto non specificata.",
+   "pros": [
+    "Posizione centrale a Mitte",
+    "Spazio molto grande (513 m²)",
+    "Sottopiano con accesso tramite ascensore",
+    "Sicurezza 24/7"
+   ],
+   "cons": [
+    "Affitto molto superiore al budget (10 000 €/mese)",
+    "Superficie eccessiva rispetto alle esigenze (min 70 m², max 250 m²)",
+    "Altezza del soffitto non indicata",
+    "Possibile presenza di scale o limitazioni per installazione pali"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Gartengeschoss?",
+    "Gibt es tragende Decken oder können freistehende Pole installiert werden?",
+    "Sind Umbaumaßnahmen für eine Nutzungsänderung zu Sport/Freizeit erlaubt?",
+    "Wie hoch sind die Nebenkosten pro Quadratmeter?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für das Logenhaus im Gartengeschoss und würde gerne einen Besichtigungstermin vereinbaren, um Details zur Deckenhöhe und Nutzungsmöglichkeiten zu klären.\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:52:06+00:00",
+   "last_seen": "2026-12-04T19:52:06+00:00",
    "active": true
   },
   {
@@ -7757,7 +8264,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:51:45+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -7813,7 +8320,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -7924,7 +8431,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:07:09+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -7980,7 +8487,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:04:07+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -8034,7 +8541,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T10:24:40+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -8089,7 +8596,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:02+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -8144,7 +8651,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -8198,7 +8705,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -8252,7 +8759,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:15:15+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -8306,7 +8813,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-04T09:14:54+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -8362,6 +8869,284 @@
    "analysis_version": 2,
    "first_seen": "2026-12-03T13:58:31+00:00",
    "last_seen": "2026-12-03T13:58:31+00:00",
+   "active": true
+  },
+  {
+   "id": "iw-37c5c84e-b2e3-46f7-947f-2837a8a294ac",
+   "url": "https://www.immowelt.de/expose/37c5c84e-b2e3-46f7-947f-2837a8a294ac",
+   "source": "Immowelt",
+   "title": "Locale commerciale in affitto - 295 m² - 6.290 €/mese",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Laden zur Miete - Berlin - 6.290 € - 295 m² Verkaufsfläche",
+   "postal_code": "10437",
+   "district": "Prenzlauer Berg",
+   "address": "Stargarder Straße 44 A",
+   "area_m2": 295,
+   "rent_eur": 6290.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 6290.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 21.3,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://mms.immowelt.de/4/3/e/d/43edc470-1327-4e82-b5d8-05e7f2fe12da.webp?w=525&h=394",
+   "description": "1 / 6 Neu 6.290 € Nettomiete zzgl. Nebenkosten Laden zur Miete 295 m² Verkaufsfläche Stargarder Straße 44 A, Prenzlauer Berg, Berlin (10437) In begehrter Lage an der Ecke Stargarder Straße / Prenzlauer Allee bietet diese attraktive Ladenfläche ideale Voraussetzungen für ein erfolgreiches Geschäftskonzept. Die prominente Ecklage und die gr...",
+   "lat": 52.5433579,
+   "lng": 13.4258151,
+   "location_precise": true,
+   "score": 20,
+   "verdict": "no",
+   "summary": "Locale molto grande e costoso, non rispetta i requisiti di superficie, budget e altezza soffitto richiesti per uno studio di pole dance.",
+   "pros": [
+    "Posizione centrale a Prenzlauer Berg",
+    "Angolo di strada molto visibile",
+    "Ampia superficie interna"
+   ],
+   "cons": [
+    "Superficie 295 m² (oltre il massimo di 250 m²)",
+    "Affitto 6.290 €/mese (doppio del budget)",
+    "Altezza soffitto non specificata",
+    "Possibili limitazioni strutturali per pali"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Laden?",
+    "Ist die Decke tragfähig für feste Pole oder nur für freistehende Pole geeignet?",
+    "Wie hoch sind die Nebenkosten bzw. die Warmmiete?",
+    "Ab wann ist die Fläche verfügbar?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\n\nich interessiere mich für die Ladenfläche in der Stargarder Straße 44 A. Könnten Sie mir bitte weitere Details zur Deckenhöhe, den Nebenkosten und der Verfügbarkeit mitteilen? Ich würde die Immobilie gerne besichtigen.\n\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:47:46+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
+   "active": true
+  },
+  {
+   "id": "is24-173276372",
+   "url": "https://www.immobilienscout24.de/expose/173276372",
+   "source": "ImmoScout24",
+   "title": "Locale commerciale 33 m² in Prenzlauer Berg – Beauty/Commerce",
+   "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": "Attraktive Gewerbefläche mit großer Schaufensterfront – ideal für Beauty, Kosmetik und Einzelhandel",
+   "postal_code": "10407",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": 33.0,
+   "rent_eur": 720.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 720.0,
+   "service_charges_eur": 80.0,
+   "rent_warm_eur": 800.0,
+   "vat_extra": false,
+   "price_per_m2": 21.8,
+   "available_from": null,
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": true,
+   "image": "https://pictures.immobilienscout24.de/listings/e5140668-acdf-4618-bdf7-c0fbfcba48c7-2141235395.jpg",
+   "description": "Attraktive Gewerbefläche mit großer Schaufensterfront – ideal für Beauty, Kosmetik und Einzelhandel | Kaltmiete 720 € | Nebenkosten 80 € | Provision für Mieter | Diese attraktive und gepflegte Gewerbeeinheit mit einer Fläche von ca. 33 m² befindet sich im beliebten Berliner Stadtteil Prenzlauer Berg und bietet vielseitige Gestaltungsmöglichkeiten für unterschiedliche Geschäftskonzepte.\n\nOb als stilvolles Kosmetik- oder Beautystudio, charmantes Einzelhandelsgeschäft, Nagelstudio, Showroom, Büro oder Dienstleistungsfläche – die kompakte Gewerbeeinheit bietet interessante Voraussetzungen zur individuellen Verwirklichung Ihrer Geschäftsidee.\n\nDie großzügige Schaufensterfront sorgt für einen angenehmen Tageslichteinfall und bietet gleichzeitig ansprechende Präsentationsmöglichkeiten sowie eine gute Sichtbarkeit von der Straße aus. Der ebenerdige, stufenlose Eingang ermöglicht einen komfortablen Zugang für Kunden und Mitarbeitende. Ein zusätzlicher Zugang über das Treppenhaus bietet weitere Flexibilität.\n\nDie Räumlichkeiten verfügen über ein eigenes WC. Auf Wunsch kann die Fläche möbliert oder unmöbliert übernommen werden. Eine Übernahme der vorhandenen Einrichtung ist nach individueller Vereinbarung möglich, jedoch nicht verpflichtend.\n\nDie Kombination aus attraktiven Mietkonditionen, gepflegtem Erscheinungsbild und vielseitigen Nutzungsmöglichkeiten macht diese Gewerbeeinheit besonders interessant für Selbstständige, Existenzgründer und kleinere Unternehmen. | - ca. 32,79 m² Gewerbefläche\n- helle und gepflegte Räumlichkeiten\n- großzügige Schaufensterfront\n- attraktive Außenwirkung und Präsentationsmöglichkeiten\n- Erdgeschosslage\n- ebenerdiger und stufenloser Zugang\n- direkter Eingang von der Straßenseite\n- zusätzlicher Zugang über das Treppenhaus\n- eigenes WC\n- Parkmöglichkeiten vorhanden\n- Gewerbeanmeldung und Nutzung als Geschäftsadresse möglich\n- individuelle Gestaltungsmöglichkeiten | ie Gewerbeeinheit befindet sich in attraktiver Lage des gefragten Berliner Stadtteils Prenzlauer Berg. Das urbane Wohn- und Geschäftsumfeld bietet interessante Voraussetzungen für unterschiedliche kundenorientierte Gewerbekonzepte.\n\nBesonders hervorzuheben ist die unmittelbare Nachbarschaft zu einem namhaften Lebensmittelmarkt, dessen Kundenfrequenz sich positiv auf die Wahrnehmung des eigenen Geschäfts auswirken kann. Die umliegende Wohnbebauung bietet zudem Potenzial zur Gewinnung einer lokalen Stammkundschaft.\n\nInsbesondere für Unternehmen aus den Bereichen Einzelhandel, B",
+   "lat": 52.536289062499996,
+   "lng": 13.44355859375,
+   "location_precise": false,
+   "score": 20,
+   "verdict": "no",
+   "summary": "Locale di 33 m² al piano terra, troppo piccolo e con altezza del soffitto non indicata per uno studio di pole dance. L'affitto è ben al di sotto del budget, ma non soddisfa i requisiti di spazio e altezza.",
+   "pros": [
+    "Affitto molto basso rispetto al budget",
+    "Posizione centrale in Prenzlauer Berg",
+    "Accesso senza scale",
+    "WC proprio"
+   ],
+   "cons": [
+    "Superficie solo 33 m² (minimo 70 m² richiesto)",
+    "Altezza soffitto non specificata (probabile insufficiente)",
+    "Nessuna informazione su possibilità di cambio destinazione d'uso per sport",
+    "Nessun riferimento a spogliatoi o docce"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe in diesem Objekt?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness (z.B. Pole Dance) genehmigungsfähig?",
+    "Gibt es bereits eine vorhandene Umkleide oder Duschmöglichkeit?",
+    "Wie hoch sind die Nebenkosten pro Quadratmeter, falls diese variabel sind?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Gewerbefläche in der Prenzlauer Berg, PLZ 10407. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zu einer möglichen Nutzungsänderung für ein Pole‑Dance‑Studio mitteilen? Ich würde die Räumlichkeiten gern besichtigen.\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:48:51+00:00",
+   "last_seen": "2026-12-04T19:48:51+00:00",
+   "active": true
+  },
+  {
+   "id": "is24-173300356",
+   "url": "https://www.immobilienscout24.de/expose/173300356",
+   "source": "ImmoScout24",
+   "title": "Spazio commerciale in sublocazione dietro facciata storica",
+   "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": "Attraktive Untermietflächen hinter historischer Fassade | moderne Ausstattung | Provisionsfrei",
+   "postal_code": "10119",
+   "district": "Mitte",
+   "address": null,
+   "area_m2": 4006.0,
+   "rent_eur": 140210.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 140210.0,
+   "service_charges_eur": 14021.0,
+   "rent_warm_eur": 154231.0,
+   "vat_extra": null,
+   "price_per_m2": 35.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": 4.0,
+   "commission": false,
+   "image": "https://pictures.immobilienscout24.de/listings/5bb95668-83ee-4be8-97ea-1651e87a3f9d-2141751633.jpg",
+   "description": "Attraktive Untermietflächen hinter historischer Fassade | moderne Ausstattung | Provisionsfrei | Kaltmiete 140210 € | Nebenkosten 14021 € | provisionsfrei | Großzügiges Entrée mit Lichthof\nEvent- und All-hands-area\nBarista im EG | - Fenster: Öffenbare Fenster\n- Sonnenschutz: Sonnenschutz innen\n- Zugangssystem: Zugangskontrollsystem digital\n- Balkon / Terrasse: Balkon / Terrasse vorhanden\n- Beleuchtung Büro: Pendelleuchten\n- Bodenbelag Büro: Gegossener Estrich\n- Kühlung Büro: Kühlung vorhanden\n- Teeküchen: Teeküche(n) vorhanden\n- Verkabelung Büro: Glasfaser\n- Lichte Büro Raumhöhe in m von 4,00 bis 4,80 | zentrale Lage nahe Volkspark | Colliers International ist ein weltweit führendes Unternehmen im Bereich Immobiliendienstleistungen. Mehr als 24.000 Expertinnen und Experten arbeiten in 70 Ländern für das Unternehmen.\n\nDas Leistungsspektrum umfasst ganzheitliche Services für Immobiliennutzer, Eigentümer und Investoren, wie Corporate Solutions, Objektbewertung und -beratung, Projektentwicklungsberatung, Investment Services, Immobilien- und Asset-Management, Projektmanagement, Research und Marktprognosen.",
+   "lat": 52.531859375,
+   "lng": 13.40681640625,
+   "location_precise": false,
+   "score": 20,
+   "verdict": "no",
+   "summary": "L'immobile è molto grande (4006 m²) e il canone supera di gran lunga il budget di 3500 €/mese; non soddisfa i requisiti di superficie né di prezzo per uno studio di pole dance.",
+   "pros": [
+    "Altezza soffitto elevata (4‑4,8 m)",
+    "Finestra apribile e balcone",
+    "Spazio moderno con buona infrastruttura"
+   ],
+   "cons": [
+    "Superficie eccessiva (4006 m²)",
+    "Affitto molto alto (140 210 €/mese)",
+    "Prezzo fuori budget",
+    "Possibile uso non compatibile con sport/fitness"
+   ],
+   "questions_de": [
+    "Ist die Fläche für sportliche Aktivitäten wie Pole Dance nutzbar bzw. gibt es eine Genehmigung für Sportnutzung?",
+    "Können die Nebenkosten pro Quadratmeter angegeben werden?",
+    "Gibt es eine Mindestmietdauer und wann ist die Fläche verfügbar?",
+    "Sind Umbaumaßnahmen, wie das Anbringen von Pole-Stangen, ohne Genehmigung möglich?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für mein Pole-Dance-Studio für die Fläche in der historischen Fassade. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:50:41+00:00",
+   "last_seen": "2026-12-04T19:50:41+00:00",
+   "active": true
+  },
+  {
+   "id": "is24-173299752",
+   "url": "https://www.immobilienscout24.de/expose/173299752",
+   "source": "ImmoScout24",
+   "title": "Spazioso ufficio storico vicino Gendarmenmarkt",
+   "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": "Historische Lage I direkt am Gendarmenmarkt ",
+   "postal_code": "10117",
+   "district": "Mitte",
+   "address": null,
+   "area_m2": 826.06,
+   "rent_eur": 27260.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 27260.0,
+   "service_charges_eur": 5369.0,
+   "rent_warm_eur": 32629.0,
+   "vat_extra": null,
+   "price_per_m2": 33.0,
+   "available_from": "kurzfristig",
+   "floor": "4° piano",
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://pictures.immobilienscout24.de/listings/cbb19d8b-1cad-4a56-8fc6-3d1818558700-2141724041.jpg",
+   "description": "Historische Lage I direkt am Gendarmenmarkt  | Kaltmiete 27260 € | Nebenkosten 5369 € | Etage 4. Obergeschoss | Verfügbar ab kurzfristig | provisionsfrei | Büro- und Geschäftshaus\nrepräsentatives Eingangsfoyer\nPersonenaufzüge\nbarrierefreier Zugang\nDachterrasse\nSonnenschutz / Einbauleuchten\nKlimaanlage / Heizkonvektoren\nCAT-6 Verkabelung\nVerkabelung über Doppelbodentrassen\nflexible Grundrissgestaltung\nBodenbelag nach Mieterwunsch\nPkw-Stellplätze in TG | Die Etagen sind durch eine Innentreppe miteinander verbunden. \nZu der Fläche gehört eine Terrasse. | Das Objekt ist im Herzen Berlins im Stadtteil Mitte, in der Nähe der Straße \"Unter den Linden\" und nur wenige Meter vom Gendarmenmarkt entfernt gelegen. \nAm Platz bzw. direktem Umfeld befinden sich Botschaften, Bundesministerien, Bundesämter, zahlreiche Museen, Hotels und Grünflächen. \nDie Friedrichstraße und die nähere Umgebung bieten eine Vielfalt des lebenstäglichen Bedarfs. \nDer U-Bahnhof \"Hausvogteiplatz\" befindet sich vor der Tür und bietet somit eine hervorragende Anbindung an den ÖPNV. | Dieses Angebot erfolgt für den Mieter p r o v i s i o n s f r e i.\n\nNoch nicht das Richtige? Wir führen ca. 3.000 weitere Objekte in Berlin. Sprechen Sie mit unseren Beratern. Gemeinsam finden wir Ihr Wunschobjekt! Wir freuen uns auf Ihren Anruf!",
+   "lat": 52.51180078125,
+   "lng": 13.38903125,
+   "location_precise": false,
+   "score": 20,
+   "verdict": "no",
+   "summary": "Ufficio di 826 m² in zona centrale, ma troppo grande e costoso per uno studio di pole dance.",
+   "pros": [
+    "Posizione centrale a Mitte",
+    "Ottima connessione con i mezzi pubblici",
+    "Spazio ampio e flessibile",
+    "Terrassa esterna"
+   ],
+   "cons": [
+    "Affitto molto sopra il budget (27.260 €/mese)",
+    "Superficie eccessiva (826 m²)",
+    "Altezza soffitto non specificata",
+    "Uso previsto per ufficio, non sportivo"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im gesamten Objekt?",
+    "Ist die Decke tragfähig für Pole-Installationen oder können freistehende Pole verwendet werden?",
+    "Ist eine Nutzungsänderung zu Sport/Freizeit (Pole Dance) genehmigungsfähig?",
+    "Gibt es bereits sanitäre Einrichtungen wie WC und Dusche?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für das Objekt in der historischen Lage am Gendarmenmarkt. Könnten Sie mir bitte weitere Details zur Deckenhöhe, Tragfähigkeit für Pole und möglichen Nutzungsänderungen zukommen lassen? Ich würde das Objekt gern besichtigen.\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:51:45+00:00",
+   "last_seen": "2026-12-04T19:51:45+00:00",
+   "active": true
+  },
+  {
+   "id": "is24-173273143",
+   "url": "https://www.immobilienscout24.de/expose/173273143",
+   "source": "ImmoScout24",
+   "title": "Ufficio 1400 m² a Prenzlauer Berg, senza provvigione",
+   "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": "Büroetage 1.400 m² provisionsfrei in Berlin-Prenzlauer Berg",
+   "postal_code": "10407",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": 1400.0,
+   "rent_eur": 20300.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 20300.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 14.5,
+   "available_from": "sofort",
+   "floor": "piano",
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://pictures.immobilienscout24.de/listings/cdc99552-ff3d-4684-b728-6acd4655fd03-2141179859.jpg",
+   "description": "Büroetage 1.400 m² provisionsfrei in Berlin-Prenzlauer Berg | Kaltmiete 20300 € | Verfügbar ab sofort | provisionsfrei | Bei dem Angebot handelt es sich um ein mehrgeschossiges Gewerbegebäude in  Stahlbetonskelettbauweise. Diese Bauweise ermöglicht eine variable Aufteilung der Flächen sowie eine vielfältige Nutzung wie z.B. Archiv, Büro, Lager oder auch Produktion.\nDie Erschließung des Gebäudes erfolgt über 2 Treppenhäuser sowie Personen- und Lastenaufzüge (2 t). Die Anlieferung erfolgt über eine überdachte Laderampe zum Lastenfahrstuhl. \nDas Gebäude wurde Anfang der 90er Jahre modernisiert und für eine Büronutzung ausgebaut. So erhielten die einzelnen Etagen eine Aufteilung in Ständerbauweise, welche der künftigen Nutzung angepasst bzw. aber auch ganz entfernt werden kann. Jedes Geschoss verfügt über vier Sanitäreinrichtungen sowie eine Teeküche. | Das Objekt befindet sich in Prenzlauer Berg. Entlang der Storkower Straße befindet sich ein ca. 27 ha großes Gewerbegebiet. Verschiedene Senatsdienststellen, Produktionsfirmen sowie Handelseinrichtungen sind hier u.a. ansässig.\nÜber die nahe Landsberger Allee ist das Stadtzentrum (Alex) in ca. 4 km  zu erreichen.\nDer S-Bahnhof Landsberger Allee ist ca. 400 m vom Standort entfernt. Weiterhin verkehren mehrere Straßenbahnlinien in der Landsberger Allee sowie Buslinien in der Storkower Straße und schaffen eine gute Anbindung an den ÖPNV. | Gerne übersenden wir Ihnen eine ausführliche Objektbeschreibung. Bitte teilen Sie uns dazu Ihre Firma und Anschrift mit.",
+   "lat": 52.53746484375,
+   "lng": 13.4478984375,
+   "location_precise": false,
+   "score": 20,
+   "verdict": "no",
+   "summary": "Spazio molto grande (1400 m²) e affitto ben oltre il budget (20.300 €/mese); non rispetta i requisiti di superficie né di altezza del soffitto per uno studio di pole dance.",
+   "pros": [
+    "Posizione centrale a Prenzlauer Berg",
+    "Ottima accessibilità con S‑Bahn e tram",
+    "Edificio moderno con ascensori e rampe di carico",
+    "Disponibile subito"
+   ],
+   "cons": [
+    "Superficie eccessiva (1400 m²) rispetto al massimo richiesto",
+    "Affitto troppo alto (20.300 €/mese) rispetto al budget di 3.500 €/mese",
+    "Altezza del soffitto non specificata, probabile insufficiente per pole dance",
+    "Uso previsto per ufficio, non specificamente sportivo"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe in den einzelnen Etagen?",
+    "Entfallen die Nebenkosten und falls ja, wie hoch sind sie pro Monat?",
+    "Ist eine Nutzungsänderung zu Sport/Freizeit möglich und mit welchen Auflagen?",
+    "Gibt es bereits vorhandene sanitäre Einrichtungen und ggf. Duschen?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\n\nich interessiere mich für die Büroetage in Prenzlauer Berg. Könnten Sie mir bitte weitere Details zur Deckenhöhe, den Nebenkosten und den Möglichkeiten einer Nutzungsänderung zum Sportbereich zukommen lassen? Ich würde die Räumlichkeiten gern besichtigen.\n\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:52:51+00:00",
+   "last_seen": "2026-12-04T19:52:51+00:00",
    "active": true
   },
   {
@@ -8467,6 +9252,62 @@
    "active": true
   },
   {
+   "id": "is24-173299742",
+   "url": "https://www.immobilienscout24.de/expose/173299742",
+   "source": "ImmoScout24",
+   "title": "Ufficio storico vicino Gendarmenmarkt",
+   "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": "Historische Lage I direkt am Gendarmenmarkt ",
+   "postal_code": "10117",
+   "district": "Mitte",
+   "address": null,
+   "area_m2": 496.0,
+   "rent_eur": 16368.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 16368.0,
+   "service_charges_eur": 3224.0,
+   "rent_warm_eur": 19592.0,
+   "vat_extra": false,
+   "price_per_m2": 33.0,
+   "available_from": "short term",
+   "floor": "4° piano",
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://pictures.immobilienscout24.de/listings/d8eea378-f100-4347-89a1-6695853b5ba3-2141723862.jpg",
+   "description": "Historische Lage I direkt am Gendarmenmarkt  | Kaltmiete 16368 € | Nebenkosten 3224 € | Etage 4. Obergeschoss | Verfügbar ab kurzfristig | provisionsfrei | Büro- und Geschäftshaus\nrepräsentatives Eingangsfoyer\nPersonenaufzüge\nbarrierefreier Zugang\nDachterrasse\nSonnenschutz / Einbauleuchten\nKlimaanlage / Heizkonvektoren\nCAT-6 Verkabelung\nVerkabelung über Doppelbodentrassen\nflexible Grundrissgestaltung\nBodenbelag nach Mieterwunsch\nPkw-Stellplätze in TG | Die Etagen sind durch eine Innentreppe miteinander verbunden. \nZu der Fläche gehört eine Terrasse. | Das Objekt ist im Herzen Berlins im Stadtteil Mitte, in der Nähe der Straße \"Unter den Linden\" und nur wenige Meter vom Gendarmenmarkt entfernt gelegen. \nAm Platz bzw. direktem Umfeld befinden sich Botschaften, Bundesministerien, Bundesämter, zahlreiche Museen, Hotels und Grünflächen. \nDie Friedrichstraße und die nähere Umgebung bieten eine Vielfalt des lebenstäglichen Bedarfs. \nDer U-Bahnhof \"Hausvogteiplatz\" befindet sich vor der Tür und bietet somit eine hervorragende Anbindung an den ÖPNV. | Dieses Angebot erfolgt für den Mieter p r o v i s i o n s f r e i.\n\nNoch nicht das Richtige? Wir führen ca. 3.000 weitere Objekte in Berlin. Sprechen Sie mit unseren Beratern. Gemeinsam finden wir Ihr Wunschobjekt! Wir freuen uns auf Ihren Anruf!",
+   "lat": 52.51322265625,
+   "lng": 13.38314453125,
+   "location_precise": false,
+   "score": 10,
+   "verdict": "no",
+   "summary": "Spazio molto ampio ma troppo costoso e al 4° piano, non adatto a uno studio di pole dance che richiede altezza soffitto e piano terra.",
+   "pros": [
+    "Posizione centrale in Mitte",
+    "Ottimo accesso con U-Bahn",
+    "Terrassa e spazio flessibile",
+    "Senza provvigione"
+   ],
+   "cons": [
+    "Affitto molto sopra il budget (16.368 €/mese)",
+    "Altezza soffitto non indicata, probabile insufficiente",
+    "Al 4° piano, rumore e vibrazioni per attività sportive",
+    "Superficie eccessiva rispetto al bisogno"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im gesamten Raum?",
+    "Gibt es die Möglichkeit, die Decke zu öffnen oder zu erhöhen?",
+    "Sind die Räumlichkeiten schallisoliert bzw. geeignet für laute Musik und Sprünge?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness ohne großen Aufwand genehmigt?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für das Objekt in der historischen Lage am Gendarmenmarkt. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zur Schallisolierung mitteilen? Ich würde das Objekt gern besichtigen.\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-04T19:52:28+00:00",
+   "last_seen": "2026-12-04T19:52:28+00:00",
+   "active": true
+  },
+  {
    "id": "ka-3508511209",
    "url": "https://www.kleinanzeigen.de/s-anzeige/tanz-yoga-bewegung-sport-tanzstudio-in-prenzlauer-berg/3508511209-277-3492",
    "source": "Kleinanzeigen",
@@ -8517,7 +9358,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -8563,7 +9404,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -8604,7 +9445,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -8701,7 +9542,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:55:26+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -8747,7 +9588,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:04:38+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -8802,7 +9643,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:03:46+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -8856,7 +9697,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:04:28+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -8911,7 +9752,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:04:50+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -8967,7 +9808,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T22:07:51+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -9012,7 +9853,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:05:49+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:46+00:00",
    "active": true
   },
   {
@@ -9149,7 +9990,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T13:53:49+00:00",
-   "last_seen": "2026-12-04T09:14:32+00:00",
+   "last_seen": "2026-12-04T19:47:25+00:00",
    "active": true
   },
   {
@@ -9190,7 +10031,7 @@
    "analyzed_by": "ai:openai/gpt-oss-20b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T13:54:10+00:00",
-   "last_seen": "2026-12-03T13:54:10+00:00",
+   "last_seen": "2026-12-04T19:49:35+00:00",
    "active": true
   },
   {
@@ -9323,7 +10164,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T09:15:58+00:00",
-   "last_seen": "2026-12-04T09:15:58+00:00",
+   "last_seen": "2026-12-04T19:48:30+00:00",
    "active": true
   },
   {
@@ -9825,6 +10666,62 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
    "last_seen": "2026-11-30T15:37:26+00:00",
+   "active": false
+  },
+  {
+   "id": "imo-H7MTGY",
+   "url": "https://www.immobilo.de/immobilien/moderne-bueroetage-mit-heller-fensterfront-H7MTGY",
+   "source": "immobilien.de (via immobilo)",
+   "title": "Piano ufficio moderno con ampie vetrate",
+   "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": "MODERNE BÜROETAGE MIT HELLER FENSTERFRONT",
+   "postal_code": "10435",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": null,
+   "rent_eur": 2400.0,
+   "rent_type": "warm",
+   "rent_cold_eur": null,
+   "service_charges_eur": null,
+   "rent_warm_eur": 2400.0,
+   "vat_extra": null,
+   "price_per_m2": null,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://cmcdn.de/img-service/gX6NTKs_7vQoFMqrc_sNFhu_eNY705CHR5t8-qhupWyPjXiFPmDdh_6xKbb_ksLY1pCeTXzeH2mZNIcA5iISWBdqWGNEVr2cvWDeccKu4twzA7DFWbAuYDCYnZMF3eDQ2t4XtrRNylffzj99Y6iBdIlWWETNeTZJXcBCCjnww5l8;safescale=543x407,crop=543x407",
+   "description": "Top Premium 1/6 MODERNE BÜROETAGE MIT HELLER FENSTERFRONT Merken Anzeige melden Quelle: www.immobilien.de 2.400,00 € 3 Zi. Warmmiete 10435 Berlin-Prenzlauer Berg Immobilientyp: Praxis, Büro/Praxis Diese Bürofläche in Bestlage von Berlin-Prenzlauer Berg bietet auf 3 Zimmern viel Raum für Ideen und konzentriertes Arbeiten. Große Fensterflächen schaffen eine helle, inspirierende Atmosphäre, die flexible offene Raumaufteilung passt sich ... Ihrem Team an. Das repräsentative Gebäude, der warme Holzfußboden und die vorhandene Küche sorgen für Komfort im Alltag. Ideal für Start-ups, Agenturen, Beratungen oder Kreative, die ein ruhiges Umfeld und eine sehr gute Infrastruktur schätzen. Dieses BETTERHOMES-Angebot zeichnet sich durch folgende Vorteile aus: - große Fensterflächen - flexible, offene Raumaufteilung - sehr gute Nachbarschaft und sehr gute Infrastruktur - Bestlage im Prenzlauer Berg - repräsentatives Gebäude - ruhiges Arbeitsumfeld - Küche bereits vorhanden - Holzfußboden - und, und, und ... Interessiert? Kontaktieren Sie uns für eine unverbindliche Besichtigung! Nichts Passendes gefunden? Über 1'800 weitere Angebote finden Sie unter betterhomes.de. Selber eine Immobili [Mehr anzeigen] [Weniger anzeigen] | Warmmiete",
+   "lat": 52.535894531249994,
+   "lng": 13.41382421875,
+   "location_precise": false,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Offerta di ufficio in Prenzlauer Berg, ma senza dati su superficie, altezza soffitto e piano, quindi poco adatta per uno studio di pole dance.",
+   "pros": [
+    "Ottima posizione nel quartiere Prenzlauer Berg",
+    "Ampie finestre luminose",
+    "Pavimento in legno",
+    "Cucina già presente"
+   ],
+   "cons": [
+    "Superficie non indicata (probabile <70 m²)",
+    "Altezza soffitto sconosciuta (probabile <2,80 m)",
+    "Nessuna indicazione di piano terra o cortile interno",
+    "Uso previsto per ufficio, non per attività sportiva"
+   ],
+   "questions_de": [
+    "Wie groß ist die Gesamtfläche in Quadratmetern?",
+    "Wie hoch ist die Deckenhöhe?\",\"Auf welchem Stockwerk befindet sich die Einheit?\",\"Ist eine Nutzung als Sport- bzw. Fitnessstudio (Pole‑Dance) zulässig?\"]",
+    "contact_message_de",
+    ":"
+   ],
+   "contact_message_de": null,
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-03T12:08:38+00:00",
+   "last_seen": "2026-12-04T09:14:32+00:00",
    "active": false
   },
   {
