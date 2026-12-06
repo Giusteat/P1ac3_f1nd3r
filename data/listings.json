@@ -1,14 +1,14 @@
 {
  "meta": {
-  "updated_at": "2026-12-06T14:32:51+00:00",
+  "updated_at": "2026-12-06T23:29:52+00:00",
   "last_run": {
-   "at": "2026-12-06T14:32:51+00:00",
+   "at": "2026-12-06T23:29:52+00:00",
    "profiles": [
     {
      "profile": "pole",
-     "found": 158,
-     "new": 8,
-     "seen_again": 128,
+     "found": 160,
+     "new": 5,
+     "seen_again": 133,
      "upgraded_by_ai": 0,
      "liveness": {
       "checked": 40,
@@ -18,11 +18,11 @@
     }
    ],
    "expired": 0,
-   "ai_calls": 8,
+   "ai_calls": 5,
    "ai_model": "openai/gpt-oss-120b",
    "ai_configured": true,
    "http": {
-    "www.kleinanzeigen.de 200": 51,
+    "www.kleinanzeigen.de 200": 49,
     "www.immowelt.de 200": 12,
     "www.immowelt.de 410": 2,
     "www.immobilo.de 200": 15,
@@ -30,7 +30,9 @@
     "html.duckduckgo.com 202": 5,
     "www.immobilienscout24.de 401": 24
    },
-   "notes": []
+   "notes": [
+    "ImmoScout24 (Apify): 13 annunci nuovi, 2 nei CAP"
+   ]
   }
  },
  "profiles": {
@@ -121,7 +123,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -289,7 +291,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:57:35+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -345,7 +347,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:03:55+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -457,7 +459,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:04:41+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -513,7 +515,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -625,7 +627,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:09:13+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -681,7 +683,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -737,7 +739,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:09+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -793,7 +795,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:05:21+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -849,7 +851,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:08:14+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -961,7 +963,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:54:40+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -1017,7 +1019,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:03:36+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -1073,7 +1075,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:05:28+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -1129,7 +1131,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:29+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -1185,7 +1187,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -1297,7 +1299,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:28:52+00:00",
-   "last_seen": "2026-12-06T14:28:52+00:00",
+   "last_seen": "2026-12-06T23:25:40+00:00",
    "active": true
   },
   {
@@ -1576,7 +1578,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:52:29+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -1631,7 +1633,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:55:02+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -1687,7 +1689,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:06:36+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -1743,7 +1745,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -1799,7 +1801,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -1854,7 +1856,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -2078,7 +2080,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:50:19+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -2134,7 +2136,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:51:02+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -2190,7 +2192,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:55:23+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -2246,7 +2248,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:03:14+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -2302,7 +2304,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -2358,7 +2360,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -2414,7 +2416,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -2470,7 +2472,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -2525,7 +2527,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:37+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -2581,7 +2583,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -2637,7 +2639,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T13:18:36+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -2748,7 +2750,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T09:15:15+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -2804,7 +2806,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:29:13+00:00",
-   "last_seen": "2026-12-06T14:29:13+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -2860,7 +2862,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T19:48:30+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -2972,7 +2974,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:04:16+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -3028,7 +3030,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:03:04+00:00",
-   "last_seen": "2026-12-06T14:28:52+00:00",
+   "last_seen": "2026-12-06T23:25:40+00:00",
    "active": true
   },
   {
@@ -3084,7 +3086,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:50:40+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -3139,7 +3141,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:05:02+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -3194,7 +3196,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -3249,7 +3251,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -3303,7 +3305,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -3357,7 +3359,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -3412,7 +3414,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -3467,7 +3469,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T13:41:12+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -3581,6 +3583,62 @@
    "active": true
   },
   {
+   "id": "ka-3322046476",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/topausgestattete-mietkueche-tage-oder-wochenweise-fuer-ihre-veranstaltung/3322046476-277-3493",
+   "source": "Kleinanzeigen",
+   "title": "Cucina professionale in affitto a Prenzlauer Berg",
+   "profile": "pole",
+   "kind": "Locale gastronomico",
+   "title_original": "Topausgestattete MIETKÜCHE - tage- oder wochenweise für Ihre Veranstaltung",
+   "postal_code": "10407",
+   "district": "Prenzlauer Berg",
+   "address": "10407 Pankow - Prenzlauer Berg",
+   "area_m2": 100.0,
+   "rent_eur": null,
+   "rent_type": null,
+   "rent_cold_eur": null,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": null,
+   "available_from": null,
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dd/ddddce8c-7bd6-4c73-adec-da53e23baaf8?rule=$_59.AUTO",
+   "description": "Topausgestattete MIETKÜCHE - tage- oder wochenweise für Ihre Veranstaltung | Hierbei handelt es sich um eine Immobilie, die als professionelle Mietküche für verschiedene gastronomische und veranstaltungsbezogene Zwecke angeboten wird. Die voll ausgestattete Produktionsküche befindet sich in zentraler Lage in Berlin-Prenzla... |  Hierbei handelt es sich um eine Immobilie, die als professionelle Mietküche für verschiedene... 100 m² VB IMMO-4G | VB | Beschreibung Hierbei handelt es sich um eine Immobilie, die als professionelle Mietküche für verschiedene gastronomische und veranstaltungsbezogene Zwecke angeboten wird. Die voll ausgestattete Produktionsküche befindet sich in zentraler Lage in Berlin-Prenzlauerberg und eignet sich ideal für Caterer, Food-Start-ups, Eventköche, Kochkurse sowie Test- und Pop-up-Konzepte. Die Küche kann tageweise oder für einen kurz- bis mittelfristigen Zeitraum angemietet werden, eine dauerhafte Untervermietung ist nicht vorgesehen. Die Mietpreise richten sich nach Art und Umfang der Nutzung und werden individuell vereinbart. Ein Lieferservicebetrieb ist nicht vorgesehen. Ergänzt wird das Angebot durch einen angeschlossenen Veranstaltungsraum mit voll eingerichteter Bar für bis zu 60 Personen, der sich für private Feiern, Firmenevents, Workshops oder kulturelle Formate eignet. Die Kombination aus professioneller Küchenausstattung, flexibler Nutzung und zentraler Lage macht diese Immobilie zu einer vielseitigen und sofort nutzbaren Lösung für unterschiedlichste Konzepte. # Ausstattung Ausstattungsbeschreibung: -Nettokaltmiete: nach Absprache -Nebenkosten: nach Vereinbarung -Warmmiete: abhängig von Nutzung und Zeitraum -Ablösesumme / Kaufpreis: entfällt -Gesamtfläche: ca. 100 m² -Gastro- / Nutzfläche: ca. 100 m² Räume: Produktionsküche, Veranstaltungs-/Gastraum, Lobby/Bar Sitzplätze: bis zu 60 Personen Das Objekt ist besonders geeignet für folgende Gewerbevorhaben: -Mietküche -Kochschule/ Kochkurse -Catering -Eventküche / Veranstaltungsnutzung -Food-Start-ups und Testkonzepte -Pop-up-Formate In dem Objekt nicht erwünscht: -Reiner Lieferservice / Delivery-Konzepte Mögliche Mietvertragslaufzeit: Kurz- bis mittelfristig, tage-, wochen- oder monatsweise nach Absprache Inventar & Ausstattung: -Bartresen / Bedientheke -Biertheke / Zapfanlage -Geschirr-, Koch- und Cateringequipment -Mobiliar (Gastraum) -Bühne mit Rednerpult Voll ausgestattete Gastroküche -Dunstabzugsanlage / Fettabluft -Gas- und Elektroherd -Kühlschränke -Tiefkühlschränke",
+   "lat": 52.537300781249996,
+   "lng": 13.445578124999999,
+   "location_precise": false,
+   "score": 35,
+   "verdict": "no",
+   "summary": "Spazio di 100 m² adibito a cucina professionale, con affitto da definire, ma non risponde ai requisiti di altezza e destinazione d'uso per uno studio di pole dance.",
+   "pros": [
+    "Posizione centrale in Prenzlauer Berg",
+    "Superficie adeguata (100 m²)",
+    "Possibilità di utilizzo per eventi e corsi",
+    "Buona vicinanza ai trasporti pubblici"
+   ],
+   "cons": [
+    "Altezza soffitto non indicata (probabile insufficiente)",
+    "Destinazione d'uso gastronomica, non sportiva",
+    "Nessuna informazione su WC, doccia o spogliatoi",
+    "Affitto non specificato, rischio di costi superiori al budget"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Objekt?",
+    "Ist eine Umnutzung zu Sport/Freizeit (z.B. Pole Dance) genehmigungsfähig?",
+    "Wie hoch ist die Kaltmiete inkl. Nebenkosten pro Monat?",
+    "Gibt es sanitäre Einrichtungen wie WC und Dusche?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für die Mietküche in der 10407 Berlin. Könnten Sie mir bitte weitere Details zur Deckenhöhe, den Mietkonditionen und den sanitären Einrichtungen zusenden? Vielen Dank!\\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
+   "active": true
+  },
+  {
    "id": "web-pariser8",
    "url": "https://www.immobilienscout24.de/gewerbe-flaechen/de/berlin/berlin/friedrichshain-kreuzberg/loft-mieten/",
    "source": "ImmoScout24",
@@ -3685,7 +3743,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -3850,7 +3908,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -3962,7 +4020,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T14:28:10+00:00",
+   "last_seen": "2026-12-06T23:25:40+00:00",
    "active": true
   },
   {
@@ -4017,7 +4075,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T14:29:56+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -4073,7 +4131,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -4129,7 +4187,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -4240,7 +4298,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:55:47+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -4296,7 +4354,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:30+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -4352,7 +4410,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:52+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -4464,7 +4522,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:59:22+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -4520,7 +4578,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:59:43+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -4576,7 +4634,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:00:04+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -4632,7 +4690,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:04:59+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -4687,7 +4745,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:05:43+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -4742,7 +4800,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:04+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -4798,7 +4856,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:26+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -4853,7 +4911,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:47+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -5131,7 +5189,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T10:24:18+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -5243,7 +5301,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:52:07+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -5297,7 +5355,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:52:51+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -5352,7 +5410,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:53:12+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -5408,7 +5466,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:53:34+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -5461,7 +5519,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:54:18+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -5515,7 +5573,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:03:58+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -5570,7 +5628,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:04:19+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -5625,7 +5683,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:06:11+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -5680,7 +5738,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:06:57+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -5735,7 +5793,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:07:19+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -5790,7 +5848,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:07:41+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -5845,7 +5903,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -5900,7 +5958,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -5956,7 +6014,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:26+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6012,7 +6070,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:27+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6068,7 +6126,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:31+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6122,7 +6180,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6177,7 +6235,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6231,7 +6289,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6287,7 +6345,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6342,7 +6400,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6388,7 +6446,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6443,7 +6501,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6497,7 +6555,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6552,7 +6610,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6607,7 +6665,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6663,7 +6721,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:35+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6717,7 +6775,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6773,7 +6831,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6829,7 +6887,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6885,7 +6943,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6941,7 +6999,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:30:18+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -6996,7 +7054,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -7050,7 +7108,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -7105,7 +7163,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -7159,7 +7217,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -7214,7 +7272,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -7270,7 +7328,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -7537,7 +7595,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T09:14:54+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -7649,7 +7707,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T19:48:08+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -7929,7 +7987,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-05T14:25:22+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -7985,7 +8043,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-05T14:25:43+00:00",
-   "last_seen": "2026-12-06T14:30:18+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -8041,7 +8099,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:29:35+00:00",
-   "last_seen": "2026-12-06T14:29:35+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -8096,7 +8154,119 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:30:18+00:00",
-   "last_seen": "2026-12-06T14:30:18+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
+   "active": true
+  },
+  {
+   "id": "is24-132071291",
+   "url": "https://www.immobilienscout24.de/expose/132071291",
+   "source": "ImmoScout24",
+   "title": "Ladenlokal ristrutturato in Schönhauser Allee, 52 m²",
+   "profile": "pole",
+   "kind": "Negozio",
+   "title_original": "Ladenlokal - Schönhauser Alle - individuell gestaltbar, engerieffizient, sicher!",
+   "postal_code": "10435",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": 52.0,
+   "rent_eur": 4420.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 4420.0,
+   "service_charges_eur": 229.0,
+   "rent_warm_eur": 4649.0,
+   "vat_extra": true,
+   "price_per_m2": 85.0,
+   "available_from": "fine 2026",
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://pictures.immobilienscout24.de/listings/e55aeaca-0225-4aef-87ca-d8bea7a1e9c9-2043093297.jpg",
+   "description": "Ladenlokal - Schönhauser Alle - individuell gestaltbar, engerieffizient, sicher! | Kaltmiete 4420 € | Nebenkosten 229 € | Kaution 3NKM-Mieten | Dieses Ladenlokal, ca. 52 m²welches derzeit vollständig renoviert wird, eignet sich besonders für Gewerbetreibende mit festem Kundenstamm und zielgerichteten Angeboten – z. B.  Fachgeschäfte, Beratungsbüros, Makler, Physiotherapie, Massage, Versicherungsagenturen oder andere Dienstleistungs- und Beratungsbranchen, Büros, die eine Außenpräsentation, bzw. ein individuell gestaltbares Laden- oder Büroräumkonzept suchen und nicht auf permanente tägliche Laufkundschaft angewiesen sind. Dennoch weist dieser Abschnitt der Schönhauser Allee eine täglich spürbare Personenfrequenz zu Fuß, mit dem Rad und mit dem PKW auf.\n\nDieses Ladenlokal im Erdgeschoss eines Altbaus, Baujahr ca.1890 wird derzeit vollständig renoviert. Durch die noch laufende Planungs- und Umsetzungsphase haben Sie als Mieter die Möglichkeit, ihre gewerbespezifischen Anforderungen und Wünsche noch einzubringen.\n\nZwei weitere, danebenliegende Ladenlokale mit einer Größe von ca. 135 und ca. 160 m²werden derzeit ebenfalls renoviert und stehen zeitnah zur Verfügung. | Ihre praktischen Vorteile:\n\n•\tCa. 52 m² Nutzfläche mit neuer, repräsentativer Schaufensteranlage über die gesamte strassenseitige Ladenfront – gute Sichtbarkeit und verkaufsfördernde Außenpräsentation.\n•\tHochwertige 3-fach-Verglasung mit integrierter Sonnenmarkise und Wettersenor (automatisches Einfahren der Markise bei Regen und Sturm)\n•\tHohe Sicherheit: Im Schaufensterglas integrierte Alarmspinnen, (Vorbereitung für Alarmanlage).  Neben dem manuellen Öffnen der Ladentür, ist diese mit integrierter Klingel im Türrahmen nebst automatischem Türöffner ausgestattet,  dadurch besteht die Möglichkeit des  Öffnens der Ladentür vom Verkaufstresen oder Schreibtisch aus. \n•\tNachhaltige Energieeinsparung: Durch die neue Schaufensteranlage 3fach-Verglasung und das neuwertige, hofseitiges Kunststofffenster, 2fach mit Sicherheitsglas und RC2N-Pilzsicherungsstiften (Einbruchschutz).\n•\tPraktische Infrastruktur: Neue WC-Anlage mit angrenzenden Anschlüssen für eine individuelle Küchenzeile/Teeküche. \n•\tZukunftssicher & flexibel: Glasfaseranschluss wird zeitnah verlegt. Voraussetzungen sind geschaffen. \n•\tNebenflächen bei Bedarf: Zugang zu einem umfassend, renovierten Altbaukeller,  und/oder separater Lagerfläche ebenerdig.\nPKW-Stellflächen im ersten Innenhof. \n•\tErfolgte Fassadengestaltung: Umsetzung 2025, Fertigs",
+   "lat": 52.535867187499996,
+   "lng": 13.413308593750001,
+   "location_precise": false,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Locale di 52 m² al piano terra, ristrutturato, ma troppo piccolo, troppo caro e senza informazioni sull’altezza del soffitto, quindi inadatto per uno studio di pole dance.",
+   "pros": [
+    "Ristrutturazione completa",
+    "Buona visibilità vetrina",
+    "Accesso al seminterrato/locale di deposito",
+    "Sicurezza e fibra ottica"
+   ],
+   "cons": [
+    "Superficie 52 m² < 70 m² richiesti",
+    "Affitto 4.420 € > budget 3.500 €",
+    "Altezza soffitto non indicata (probabile insufficiente)",
+    "Nessuna indicazione su isolamento acustico o possibilità di installare pali"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Ladenlokal?",
+    "Ist die Decke tragfähig bzw. können freistehende Pole installiert werden?",
+    "Gibt es eine Schalldämmung bzw. Maßnahmen gegen Lärmbelästigung?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness (Pole Dance) genehmigungsfähig?"
+   ],
+   "contact_message_de": "Guten Tag,\nich interessiere mich für das Ladenlokal in der Schönhauser Allee (Referenz 132071291). Könnten Sie mir bitte weitere Details zur Deckenhöhe, Tragfähigkeit für Pole und zur Möglichkeit einer Nutzungsänderung zum Sportbereich mitteilen? Ich würde das Objekt gern besichtigen.\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-06T23:27:06+00:00",
+   "last_seen": "2026-12-06T23:27:06+00:00",
+   "active": true
+  },
+  {
+   "id": "is24-173347766",
+   "url": "https://www.immobilienscout24.de/expose/173347766",
+   "source": "ImmoScout24",
+   "title": "Locale commerciale piccolo ma luminoso a Friedrichshain",
+   "profile": "pole",
+   "kind": "Studio professionale",
+   "title_original": "\"Klein aber Fein\" und das im Friedrichshain!",
+   "postal_code": "10245",
+   "district": "Friedrichshain",
+   "address": "Finowstrasse 15, 10245 Berlin",
+   "area_m2": 38.3,
+   "rent_eur": 1034.1,
+   "rent_type": "kalt",
+   "rent_cold_eur": 1034.1,
+   "service_charges_eur": 153.0,
+   "rent_warm_eur": 1187.1,
+   "vat_extra": null,
+   "price_per_m2": 27.0,
+   "available_from": "Sofort",
+   "floor": "5° piano",
+   "ceiling_height_m": null,
+   "commission": true,
+   "image": "https://pictures.immobilienscout24.de/listings/86754973-93da-4a04-8ae2-3c940b5f36a2-2142678845.png",
+   "description": "\"Klein aber Fein\" und das im Friedrichshain! | Kaltmiete 1034 € | Nebenkosten 153 € | Etage 5 | Verfügbar ab Sofort  | Provision für Mieter | Traumhafte Praxisräume im Herzen von Friedrichshain mit direktem Zugang von der Strasse. Diese wunderschöne Fläche bietet Ihnen die Möglichkeit den Traum von einem eigenen Geschäft zu verwirklichen. Trotz EG ist diese Fläche durch die Fenster sehr hell.\nDie komplette Fläche ist komplett mit Laminat\nausgestattet.\nEin offener Bereich für eine Teeküche und ein WC runden diese Fläche ab. | - Direkter Zugang von der Strasse\n- Schaufenster\n- Außenjalousien\n- WC\n- Laminat | Die Fläche befindet sich im attraktiven Berliner Stadtteil Friedrichshain in unmittelbarer Nähe zu den Ubahn- und Strassenbahnhaltestellen Samariterstraße. Eine Vielzahl an Bars, Cafes, Restaurants und Einkausmöglichkeiten sind bequem fußläufig erreichbar und ermöglichen Ihnen auf die verschiedensten Kulturen zu treffen. Sie haben die Möglichkeit ein Leben im Szenekiez zu führen und dabei durch die verschiedensten Restaurants doch ganz weit weg zu sein.",
+   "lat": 52.501015625,
+   "lng": 13.4591640625,
+   "location_precise": false,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Locale di 38 m² al quinto piano, troppo piccolo e senza informazioni sull’altezza del soffitto per uno studio di pole dance.",
+   "pros": [
+    "Affitto molto basso rispetto al budget",
+    "Buona esposizione con vetrine e persiane esterne",
+    "Laminato già presente",
+    "WC e area cucina disponibili"
+   ],
+   "cons": [
+    "Superficie 38 m² < 70 m² richiesti",
+    "Altezza soffitto non indicata (probabile insufficiente)",
+    "Al quinto piano, rumore verso/da appartamenti",
+    "Nessuna informazione su possibilità di installare pali o struttura portante"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe in diesem Objekt?",
+    "Ist die Decke tragfähig bzw. können dort stabile Pole installiert werden?",
+    "Gibt es eine Genehmigung für die Nutzung als Sport/Fitnessstudio?",
+    "Gibt es Aufzüge oder andere barrierefreie Zugänge zum 5. Stock?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für das angebotene Praxisobjekt in Friedrichshain (ID 173347766). Könnten Sie mir bitte weitere Details zur Deckenhöhe und zur Möglichkeit der Installation von Pole‑Fitnessgeräten mitteilen? Außerdem würde ich gern einen Besichtigungstermin vereinbaren.\nVielen Dank und freundliche Grüße,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-06T23:27:28+00:00",
+   "last_seen": "2026-12-06T23:27:28+00:00",
    "active": true
   },
   {
@@ -8153,6 +8323,62 @@
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
    "last_seen": "2026-12-03T14:46:10+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3534258099",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-bueroeinheiten-mit-grosser-fensterfront-bezug-nach-ausbau/3534258099-277-3354",
+   "source": "Kleinanzeigen",
+   "title": "Ampie unità ufficio in loft con grande vetrata",
+   "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": "Großzügige Büroeinheiten mit großer Fensterfront * Bezug nach Ausbau",
+   "postal_code": "10243",
+   "district": "Friedrichshain",
+   "address": "Koppenstraße 8, 10243 Friedrichshain-Kreuzberg - Friedrichshain",
+   "area_m2": 497.06,
+   "rent_eur": 12426,
+   "rent_type": null,
+   "rent_cold_eur": 12426,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 25.0,
+   "available_from": "Sofort",
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c7/c7f5ed3c-dfde-439e-a24b-038ccdab0c42?rule=$_59.AUTO",
+   "description": "Großzügige Büroeinheiten mit großer Fensterfront * Bezug nach Ausbau | Bei dem Objekt namens UP! handelt es sich um das ehemalige „Kaufhaus am Ostbahnhof“. Im Zuge des Umbaus wurde der Gebäudekomplex auf allen Seiten mit teils keilförmigen Einschnitten über die gesamte Höhe geöffnet. So sind nach der umfassenden Kern... |  Bei dem Objekt namens UP! handelt es sich um das ehemalige „Kaufhaus am Ostbahnhof“. Im Zuge des... 497,06 m² · 25 €/m² VB Jones Lang LaSalle SE | VB | Beschreibung Bei dem Objekt namens UP! handelt es sich um das ehemalige „Kaufhaus am Ostbahnhof“. Im Zuge des Umbaus wurde der Gebäudekomplex auf allen Seiten mit teils keilförmigen Einschnitten über die gesamte Höhe geöffnet. So sind nach der umfassenden Kernsanierung des Bestandes und der kompletten Erneuerung der Fassade auf einer Bruttogeschossfläche von 55.000 m² neue, einmalige und attraktive Loft-Büros sowie Einzelhandelsflächen entstanden. # Ausstattung - die Flächen werden im veredelten Rohbau übergeben - Exklusiv nutzbare Terrasse für einen Mietbereich (MB 4.2) # Weitere Angaben - Verfügbar ab: Sofort - Bürofläche: ca. 497,06 m² # Lagebeschreibung Das Objekt befindet sich direkt am Ostbahnhof in Berlin - Friedrichshain, nahe der Grenze zur Berlin-Mitte und Berlin-Kreuzberg. Die Lage rund um den Ostbahnhof hat sich in den letzten Jahren zu einem Szenekiez, mit eigener Restaurant- und Kneipenkultur entwickelt. Auch in Zukunft wird der Standort durch eine Vielzahl bereits realisierter oder im Bau befindlicher Projekte, wie z.B. entlang der sorg. Mediaspree eine deutliche Aufwertung erfahren. Im Gebäude sind Zalando, SumUp und Enpal ansässig. In unmittelbarer Nähe befinden sich die Zentralen namhafter internationaler Unternehmen sowie der Uber Arena. Durch den Ostbahnhof und diverse Buslinien ist das Objekt hervorragend an den öffentlichen Nahverkehr angebunden. # Energie - Letzte Modernisierung: 2021 Anbieter-Objekt-ID: 4@of49056@14@0 (function(){const displayAdBackwardsCompatible = false; const opts = {}; opts.markdownSourceElementId = \"viewad-description-text\"; opts.postProcessParagraphs = displayAdBackwardsCompatible; window.adMarkdownViewer?.render(opts); })();",
+   "lat": 52.514832031249995,
+   "lng": 13.437816406249999,
+   "location_precise": false,
+   "score": 28,
+   "verdict": "no",
+   "summary": "Spazio molto ampio (497 m²) e affitto ben oltre il budget, senza informazioni su altezza soffitto né su servizi richiesti per uno studio di pole dance.",
+   "pros": [
+    "Posizione centrale a Friedrichshain vicino Ostbahnhof",
+    "Ottima connessione con i mezzi pubblici",
+    "Edificio di recente ristrutturazione con ampie vetrate",
+    "Possibilità di personalizzare gli spazi dopo l'ampliamento"
+   ],
+   "cons": [
+    "Superficie troppo grande rispetto alle esigenze (70‑250 m²)",
+    "Affitto molto superiore al budget di 3 500 €/mese",
+    "Altezza soffitto non specificata (critica per i pali)",
+    "Nessuna informazione su WC, spogliatoi o docce"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe in den angebotenen Flächen?",
+    "Sind Sanitäranlagen (WC, Umkleide, Dusche) vorhanden oder nachrüstbar?",
+    "Wie hoch sind die Nebenkosten bzw. die Kaltmiete separat?",
+    "Ist eine Nutzungsänderung zu Sport/Freizeit (Pole Dance) genehmigt?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für Ihr Loft-Büroobjekt in der Friedrichshain. Könnten wir einen Besichtigungstermin vereinbaren? Mit freundlichen Grüßen, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -8264,7 +8490,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-01T07:45:44+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -8317,7 +8543,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -8428,7 +8654,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -8538,7 +8764,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -8649,7 +8875,63 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:51:45+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3430548208",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/mitte-flagship-flaeche-mit-wow-faktor-310-m-auf-2-ebenen-premium-ecklage-panorama-glasfront/3430548208-277-3520",
+   "source": "Kleinanzeigen",
+   "title": "Loft premium di 310 m² a Mitte",
+   "profile": "pole",
+   "kind": "Loft",
+   "title_original": "MITTE | FLAGSHIP-FLÄCHE MIT WOW-FAKTOR | 310 M² AUF 2 EBENEN | PREMIUM-ECKLAGE & PANORAMA-GLASFRONT",
+   "postal_code": "10117",
+   "district": "Mitte",
+   "address": "10117 Berlin - Mitte",
+   "area_m2": 310.87,
+   "rent_eur": 18500.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 18500.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": true,
+   "price_per_m2": 59.5,
+   "available_from": null,
+   "floor": "piano terra e 1° piano",
+   "ceiling_height_m": 4.0,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/ba0907ff-a1c1-4cee-a9c4-760c8962619c?rule=$_59.AUTO",
+   "description": "MITTE | FLAGSHIP-FLÄCHE MIT WOW-FAKTOR | 310 M² AUF 2 EBENEN | PREMIUM-ECKLAGE & PANORAMA-GLASFRONT | Ein außergewöhnliches Loft in absoluter Premiumlage – geschaffen für Marken, Kreative und visionäre Konzepte. Auf zwei Ebenen vereinen sich großzügige Glasfronten, markante Betonböden und ein urbaner Industriecharakter zu einer einzigartigen Atmos... |  Ein außergewöhnliches Loft in absoluter Premiumlage – geschaffen für Marken, Kreative und visionäre... 310,87 m² 18.500 € Fauser Immobilien | 18.500 € | Beschreibung Ein außergewöhnliches Loft in absoluter Premiumlage – geschaffen für Marken, Kreative und visionäre Konzepte. Auf zwei Ebenen vereinen sich großzügige Glasfronten, markante Betonböden und ein urbaner Industriecharakter zu einer einzigartigen Atmosphäre. Ob Showroom, Galerie, Retail oder Designstudio – diese Fläche bietet die perfekte Bühne für außergewöhnliche Ideen, starke Marken und eindrucksvolle Präsentationen. Ein Ort mit Charakter, Sichtbarkeit und maximaler Wirkung. Moderne Flagship-Fläche mit Galeriecharakter und beeindruckender Schaufensterpräsenz in der Best-Lage von Mitte. Diese außergewöhnliche Gewerbefläche in bester Lage in einer der beliebtesten Einkaufsstraßen von Berlin-Mitte, erstreckt sich über das Erdgeschoss und das 1. Obergeschoss und bietet auf insgesamt ca. 310,87 m² ideale Voraussetzungen für hochwertige Retail-, Showroom- oder Markenkonzepte. Bereits beim Betreten der Fläche überzeugt das Erdgeschoss mit ca. 137,66 m² durch seine offene, helle und einladende Atmosphäre. Großzügige, bodentiefe Fensterfronten sorgen für maximale Sichtbarkeit und setzen Produkte, sowie Marken wirkungsvoll in Szene. Die Kombination aus modernem Estrichboden, einer luftigen Raumhöhe von ca. 4 Metern und dem lichtdurchfluteten Ambiente verleiht der Fläche einen urbanen Loft- und Galeriecharakter mit echter Flagship-Store-Ausstrahlung. Ein besonderes architektonisches Highlight ist die moderne Innentreppe mit eleganten Glaselementen, die das Erdgeschoss mit dem 1. Obergeschoss verbindet und das offene Raumkonzept stilvoll unterstreicht. Im 1. Obergeschoss erwartet Sie ein großzügiger Open-Space-Bereich mit ca. 173 m² , der flexibel genutzt werden kann. Ergänzt wird diese Ebene durch ein separates Büro, einen Raum mit vorbereiteten Anschlüssen für eine Teeküche, sowie ein WC. Die Fläche lebt von ihrer modernen Architektur, den beeindruckenden Fensterfronten, einer Raumhöhe von 3,90 m im Erdgeschoss und luftige 3,70 m im 1.OG. Ein industriell-e",
+   "lat": 52.5162578125,
+   "lng": 13.3899765625,
+   "location_precise": false,
+   "score": 22,
+   "verdict": "no",
+   "summary": "Spazio loft di 310 m² con altezza fino a 4 m, ma troppo grande e costoso per il budget di 3 500 €/mese richiesto.",
+   "pros": [
+    "Altezza soffitto eccellente (4 m)",
+    "Ampia superficie luminosa",
+    "Posizione centrale in Mitte",
+    "Design industriale con grandi vetrate"
+   ],
+   "cons": [
+    "Affitto molto superiore al budget (18 500 €/mese)",
+    "Superficie troppo grande (310 m² > 250 m² max)",
+    "Prezzo non specifica spese condominiali",
+    "Possibile uso commerciale non specifico per sport"
+   ],
+   "questions_de": [
+    "Sind Nebenkosten im Mietpreis enthalten und wie hoch sind sie?",
+    "Ist die Fläche für sportliche Nutzung (z. B. Pole‑Fitness) zulässig?",
+    "Gibt es eine Möglichkeit, die Mietkosten zu reduzieren oder die Fläche zu teilen?",
+    "Wie hoch ist die Deckenhöhe im 1. Obergeschoss genau?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für die Loft‑Fläche in Mitte (310 m²) und würde gerne einen Besichtigungstermin vereinbaren. Könnten Sie mir bitte weitere Details zu den Nebenkosten und Nutzungsmöglichkeiten mitteilen? Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-06T23:26:01+00:00",
+   "last_seen": "2026-12-06T23:26:01+00:00",
    "active": true
   },
   {
@@ -8705,7 +8987,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -8816,7 +9098,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:07:09+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -8872,7 +9154,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:04:07+00:00",
-   "last_seen": "2026-12-06T14:28:52+00:00",
+   "last_seen": "2026-12-06T23:25:40+00:00",
    "active": true
   },
   {
@@ -8926,7 +9208,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T10:24:40+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -8981,7 +9263,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:02+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -9036,7 +9318,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -9090,7 +9372,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -9144,7 +9426,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -9308,7 +9590,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T19:47:46+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -9584,7 +9866,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-05T23:19:38+00:00",
-   "last_seen": "2026-12-06T14:28:52+00:00",
+   "last_seen": "2026-12-06T23:25:40+00:00",
    "active": true
   },
   {
@@ -9640,7 +9922,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:29:56+00:00",
-   "last_seen": "2026-12-06T14:29:56+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -9695,7 +9977,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:31:00+00:00",
-   "last_seen": "2026-12-06T14:31:00+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -9907,7 +10189,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -9953,7 +10235,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -9994,7 +10276,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -10091,7 +10373,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:55:26+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -10137,7 +10419,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:04:38+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -10192,7 +10474,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:03:46+00:00",
-   "last_seen": "2026-12-06T14:28:52+00:00",
+   "last_seen": "2026-12-06T23:25:40+00:00",
    "active": true
   },
   {
@@ -10301,7 +10583,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:04:50+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -10357,7 +10639,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T22:07:51+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:23+00:00",
    "active": true
   },
   {
@@ -10402,7 +10684,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:05:49+00:00",
-   "last_seen": "2026-12-06T14:29:57+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -10447,7 +10729,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T14:30:18+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
@@ -10539,7 +10821,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T13:53:49+00:00",
-   "last_seen": "2026-12-06T14:28:52+00:00",
+   "last_seen": "2026-12-06T23:25:40+00:00",
    "active": true
   },
   {
@@ -10759,7 +11041,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:28:30+00:00",
-   "last_seen": "2026-12-06T14:28:30+00:00",
+   "last_seen": "2026-12-06T23:25:40+00:00",
    "active": true
   },
   {
@@ -10800,7 +11082,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:30:39+00:00",
-   "last_seen": "2026-12-06T14:30:39+00:00",
+   "last_seen": "2026-12-06T23:26:45+00:00",
    "active": true
   },
   {
