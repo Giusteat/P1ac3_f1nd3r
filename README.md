@@ -22,9 +22,9 @@ Se l'AI gratuita non risponde (quota finita, servizio giù o chiave mancante), l
 
 - **Tutti, Nuovi, Preferiti, Archivio.** "Nuovo" vuol dire non ancora aperto da te. Il cuore salva un annuncio nei Preferiti.
 - **Archivio**: gli annunci chiusi o tolti dal sito non si cancellano mai. Restano con il loro prezzo, come storico di quanto costano i locali.
-- **Lista e mappa**, con filtri per zona, affitto freddo massimo e metratura. I più recenti stanno in cima.
+- **Lista e mappa**, con filtri per zona, affitto massimo e metratura. I più recenti stanno in cima.
 - **Dettaglio**: affitto freddo e caldo separati (con "+ IVA" quando l'annuncio la nomina), superficie, €/m², soffitto, piano, disponibilità, provvigione. "/" vuol dire che l'annuncio non lo dice. Le frecce ‹ › (o i tasti ← →) passano all'annuncio successivo.
-- **Limite affitto**: gli affitti freddi oltre `max_rent_eur` del profilo (oggi 3.500 €) non si mostrano, ma restano nei dati.
+- **Limite affitto**: gli affitti oltre `max_rent_eur` del profilo (oggi 3.500 €) non si mostrano, ma restano nei dati. Conta il caldo se è indicato, altrimenti il freddo.
 - Preferiti e note restano **nel browser** dove li metti: non si sincronizzano tra dispositivi.
 - Si installa sul telefono come un'app: da Safari scegli "Aggiungi a Home", da Chrome "Installa app".
 

@@ -29,10 +29,13 @@ export const isRelevant = (l: Listing) => l.score !== 0
 /** Affitto freddo, con il vecchio campo unico come riserva. */
 export const coldRent = (l: Listing) => l.rent_cold_eur ?? (l.rent_type === 'warm' ? null : l.rent_eur)
 
-/** Limite del profilo: gli affitti freddi più alti non si mostrano (restano nei dati per l'archivio prezzi). */
+/** Affitto per filtri e ordinamento: il caldo se c'è, altrimenti il freddo. */
+export const rentForBudget = (l: Listing) => l.rent_warm_eur ?? coldRent(l)
+
+/** Limite del profilo: gli affitti più alti non si mostrano (restano nei dati per l'archivio prezzi). */
 export const withinBudget = (l: Listing, max: number | null | undefined) => {
-  const c = coldRent(l)
-  return max == null || c == null || c <= max
+  const r = rentForBudget(l)
+  return max == null || r == null || r <= max
 }
 
 /** "Nuovo" = non ancora aperto da te. */

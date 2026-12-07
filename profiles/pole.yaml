@@ -19,7 +19,7 @@ area_m2:
   max: 250
 
 # Affitto mensile (caldo se disponibile, altrimenti freddo). null = nessun limite
-max_rent_eur: 3500   # l'app non mostra affitti freddi più alti (l'agente li salva comunque per l'archivio prezzi)
+max_rent_eur: 3500   # l'app non mostra affitti più alti: conta il caldo se c'è, altrimenti il freddo (l'agente li salva comunque)
 
 # Ricerche su Kleinanzeigen (categoria Gewerbeimmobilien, tutta Berlino, poi filtrate per CAP)
 kleinanzeigen_queries:
