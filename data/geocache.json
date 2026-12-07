@@ -200,5 +200,52 @@
  "Reinhardtstraße 10, 10117 Berlin": [
   52.5238803,
   13.3861789
+ ],
+ "Knaackstraße 47, 10435 Berlin": [
+  52.5362142,
+  13.4160296
+ ],
+ "Lottumstraße 11, 10119 Berlin - Mitte, 10119 Berlin": null,
+ "Schönhauser Allee 44, 10435 Pankow - Prenzlauer Berg, 10435 Berlin": null,
+ "Choriner Straße 3, 10119 Berlin": [
+  52.531455,
+  13.4062404
+ ],
+ "Gürtelstraße 25, 10247 Friedrichshain-Kreuzberg - Friedrichshain, 10247 Berlin": null,
+ "Karl-Liebknecht-Straße 29, 10178 Berlin": [
+  52.5248091,
+  13.4125265
+ ],
+ "Unter den Linden 40, 10117 Berlin, 10117 Berlin": null,
+ "Kronenstraße 63, 10117 Berlin, 10117 Berlin": null,
+ "Koppenstraße 93, 10243 Berlin, 10243 Berlin": null,
+ "Unter den Linden 26, 10117 Berlin, 10117 Berlin": null,
+ "Wallstraße 9, 10179 Berlin, 10179 Berlin": null,
+ "Unter den Linden 21, 10117 Berlin, 10117 Berlin": null,
+ "Greifswalder Straße 226, 10405 Berlin, 10405 Berlin": null,
+ "Jägerstraße 54, 10117 Berlin, 10117 Berlin": null,
+ "Gontardstraße 11, 10178 Berlin, 10178 Berlin": null,
+ "Frankfurter Allee 52, 10247 Berlin, 10247 Berlin": null,
+ "Kaltmiete Restaurant zur Miete 54, 10245 Berlin, 10245 Berlin": null,
+ "Café zur Miete 226, 10119 Berlin, 10119 Berlin": null,
+ "Gontardstraße 11, 10178 Berlin": [
+  52.5207936,
+  13.4113517
+ ],
+ "Unter den Linden 21, 10117 Berlin": [
+  52.5166763,
+  13.3896094
+ ],
+ "Unter den Linden 26, 10117 Berlin": [
+  52.5172809,
+  13.3881489
+ ],
+ "Koppenstraße 93, 10243 Berlin": [
+  52.5123646,
+  13.433266
+ ],
+ "Unter den Linden 40, 10117 Berlin": [
+  52.5171623,
+  13.3863111
  ]
 }
