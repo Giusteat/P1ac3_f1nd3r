@@ -267,6 +267,8 @@ select.profile { border-bottom: 1.5px solid var(--line); cursor: pointer; }
 .detail__intro { display: grid; gap: 8px; justify-items: start; }
 .detail__intro h2 { margin: 2px 0 6px; font-size: 25px; line-height: 1.15; font-weight: 700; text-wrap: balance; }
 .closed-note { margin: 0; font-size: 13.5px; background: var(--putz); border-radius: var(--radius-s); padding: 6px 10px; }
+.detail__also { margin: 0; font-size: 13px; color: var(--ink-2); }
+.detail__also a { color: var(--ink); }
 .detail__where { margin: 0; color: var(--ink-2); font-size: 14px; }
 .facts { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0; border: 1px solid var(--line); border-radius: var(--radius-m); overflow: hidden; }
 .facts div { padding: 9px 12px; box-shadow: -1px -1px 0 0 var(--line); }

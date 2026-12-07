@@ -85,6 +85,17 @@ export function Detail({ listing: l, position, onPrev, onNext, favorite, note, o
         )}
         <p className="detail__src">{l.source}, {ago(l.first_seen)}</p>
         <h2 id="detail-title">{l.kind ?? l.title}</h2>
+        {l.also_on && l.also_on.length > 0 && (
+          <p className="detail__also">
+            Anche su{' '}
+            {l.also_on.map((x, i) => (
+              <span key={x.url}>
+                {i > 0 && ', '}
+                <a href={x.url} target="_blank" rel="noreferrer">{x.source}</a>
+              </span>
+            ))}
+          </p>
+        )}
         <p className="detail__where">
           {l.address && l.postal_code && l.address.includes(l.postal_code)
             ? l.address

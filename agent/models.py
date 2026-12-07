@@ -30,6 +30,7 @@ class Listing:
     ceiling_height_m: float | None = None
     commission: bool | None = None
     image: str | None = None
+    also_on: list[dict] = field(default_factory=list)   # [{"source": ..., "url": ...}] stesso locale su altri siti
     description: str = ""
     lat: float | None = None
     lng: float | None = None

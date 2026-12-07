@@ -154,8 +154,8 @@ export default function App() {
           <label>
             <span>Affitto max</span>
             <select value={filters.maxRent ?? ''} onChange={(e) => set('maxRent', e.target.value ? Number(e.target.value) : null)}>
-              <option value="">Fino a 3.500 €</option>
-              {[1500, 2000, 2500, 3000].map((v) => <option key={v} value={v}>{v.toLocaleString('it-IT')} €</option>)}
+              <option value="">Fino a 4.000 €</option>
+              {[1500, 2000, 2500, 3000, 3500].map((v) => <option key={v} value={v}>{v.toLocaleString('it-IT')} €</option>)}
             </select>
           </label>
           <label>

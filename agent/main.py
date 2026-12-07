@@ -102,6 +102,10 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
     seen_ids: set[str] = set()
     for raw in raws:
         if raw.id in store.listings:
+            existing = store.listings[raw.id]
+            # annunci immobilo salvati prima: ora puntano direttamente al sito d'origine
+            if existing.url != raw.url and "immobilo.de" in existing.url and "immobilo.de" not in raw.url:
+                existing.url, existing.source = raw.url, raw.source
             store.touch(raw.id)
             seen_ids.add(raw.id)
             seen += 1
@@ -113,6 +117,7 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
         dup = store.find_duplicate(profile.id, raw.postal_code, raw.area_m2, raw.rent_eur)
         if dup:
             log.info("Doppione di %s: %s", dup.id, raw.url)
+            store.merge_duplicate(dup, raw)
             store.touch(dup.id)
             seen_ids.add(dup.id)
             continue

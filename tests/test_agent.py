@@ -225,8 +225,8 @@ def test_immowelt_and_immobilo():
     imo = {i.id: i for i in immobilo.parse_results((FIX / "immobilo_2026.html").read_text())}
     b = imo["imo-BM3BN7"]
     assert (b.postal_code, b.area_m2, b.rent_eur, b.address) == ("10961", 79.0, 1900.0, "Gneisenaustr. 2, 10961 Berlin")
-    assert b.source == "ohne-makler.net (via immobilo)"
-    assert b.url.startswith("https://www.immobilo.de/immobilien/")
+    assert b.source == "ohne-makler"
+    assert b.url == "https://www.ohne-makler.net/immobilie/194562/"  # diretto alla fonte, senza utm
 
 
 def test_immoscout_apify_mapping(tmp_path, monkeypatch):
@@ -263,3 +263,19 @@ def test_immoscout_commercial_rent():
     per_sqm = to_raw({"expose_id": "1", "listing_url": "u", "rent_cold": 0, "main_floor_space": 127.5,
                       "attributes": {"obj_rentPerMonth": "32"}, "zip_code": "10117"})
     assert per_sqm.rent_eur == round(32 * 127.5)
+
+
+def test_merge_duplicate_prefers_immoscout(tmp_path):
+    from agent.models import Listing
+    store = Store(tmp_path / "l.json")
+    ka = Listing(id="ka-1", url="https://www.kleinanzeigen.de/s-anzeige/x/1", source="Kleinanzeigen", title="t",
+                 profile="pole", postal_code="10245", area_m2=113, rent_eur=2250)
+    store.add(ka)
+    is24 = RawListing(id="is24-9", url="https://www.immobilienscout24.de/expose/9", source="ImmoScout24", title="t",
+                      text="Kaltmiete 2250 € | Nebenkosten 300 €", postal_code="10245", area_m2=113.5,
+                      rent_eur=2260, address="Boxhagener Str. 1, 10245 Berlin")
+    dup = store.find_duplicate("pole", is24.postal_code, is24.area_m2, is24.rent_eur)
+    store.merge_duplicate(dup, is24)
+    assert (ka.source, ka.url) == ("ImmoScout24", "https://www.immobilienscout24.de/expose/9")
+    assert ka.also_on == [{"source": "Kleinanzeigen", "url": "https://www.kleinanzeigen.de/s-anzeige/x/1"}]
+    assert ka.address == "Boxhagener Str. 1, 10245 Berlin" and "Nebenkosten 300" in ka.description

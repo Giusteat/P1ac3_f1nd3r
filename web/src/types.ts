@@ -24,6 +24,7 @@ export interface Listing {
   ceiling_height_m: number | null
   commission: boolean | null
   image: string | null
+  also_on?: { source: string; url: string }[]
   description: string
   lat: number | null
   lng: number | null

@@ -3,7 +3,8 @@ from __future__ import annotations
 
 import logging
 import re
-from urllib.parse import urlparse
+import html as _html
+from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 from selectolax.lexbor import LexborHTMLParser
 
@@ -20,6 +21,24 @@ SEARCHES = [
     for kind in ("einzelhandel", "buero", "praxis", "halle", "gastronomie")
     for area in ("berlin-pankow", "berlin-mitte", "berlin-friedrichshain-kreuzberg")
 ]
+
+
+NAMES = {
+    "immowelt.de": "Immowelt",
+    "immonet.de": "Immonet",
+    "immobilienscout24.de": "ImmoScout24",
+    "ohne-makler.net": "ohne-makler",
+    "wohnglueck.de": "wohnglueck",
+    "regionalimmobilien24.de": "regionalimmobilien24",
+    "immobilien.de": "immobilien.de",
+}
+
+
+def _clean(url: str) -> str:
+    """Toglie i parametri di tracciamento (utm_...)."""
+    u = urlparse(_html.unescape(url))
+    q = [(k, v) for k, v in parse_qsl(u.query) if not k.startswith("utm_")]
+    return urlunparse(u._replace(query=urlencode(q)))
 
 
 def parse_results(html: str) -> list[RawListing]:
@@ -40,10 +59,11 @@ def parse_results(html: str) -> list[RawListing]:
         if not title:
             t = re.sub(r"^(Top|Premium|Neu|\d+/\d+|\s)+", "", text)
             title = t.split(" Merken")[0][:120]
-        origin = None
+        origin = origin_url = None
         q = card.css_first('a[itemprop="clickout"]')
-        if q:
-            origin = urlparse(q.attributes.get("href", "")).netloc.removeprefix("www.") or None
+        if q and (q.attributes.get("href") or "").startswith("http"):
+            origin_url = _clean(q.attributes["href"])
+            origin = urlparse(origin_url).netloc.removeprefix("www.") or None
         area = None
         am = AREA_RE.search(text.replace("m 2", "m²"))
         if am:
@@ -59,8 +79,9 @@ def parse_results(html: str) -> list[RawListing]:
         out.append(
             RawListing(
                 id=f"imo-{m.group(1)}",
-                url="https://www.immobilo.de" + href,
-                source=f"{origin} (via immobilo)" if origin else "immobilo",
+                # la freccina porta direttamente al sito d'origine, non alla pagina di immobilo
+                url=origin_url or "https://www.immobilo.de" + href,
+                source=NAMES.get(origin, origin) if origin else "immobilo",
                 title=title,
                 text=(text + (" | Warmmiete" if warm else ""))[:2500],
                 postal_code=find_plz(text),

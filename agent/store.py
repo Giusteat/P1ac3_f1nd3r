@@ -11,6 +11,13 @@ from .models import Listing
 # Riserva: un annuncio che non si riesce né a rivedere né a controllare da 60 giorni viene segnato chiuso
 EXPIRE_AFTER_DAYS = 60
 
+# Più basso = più affidabile come link principale (dati più completi, un clic in meno)
+SOURCE_RANK = {"ImmoScout24": 0, "Immowelt": 1, "Immonet": 1, "Kleinanzeigen": 2, "immobilo": 9}
+
+
+def source_rank(source: str) -> int:
+    return SOURCE_RANK.get(source, 5)
+
 
 def now_iso() -> str:
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
@@ -42,6 +49,25 @@ class Store:
                 continue
             return other
         return None
+
+    def merge_duplicate(self, keep: Listing, raw) -> None:
+        """Stesso locale trovato su un altro sito: il sito migliore diventa il link principale,
+        gli altri restano in "anche su", e i dati mancanti si completano."""
+        new_link = {"source": raw.source, "url": raw.url}
+        if source_rank(raw.source) < source_rank(keep.source):
+            old = {"source": keep.source, "url": keep.url}
+            keep.source, keep.url = raw.source, raw.url
+            new_link = old
+        if new_link["url"] != keep.url and all(x["url"] != new_link["url"] for x in keep.also_on):
+            keep.also_on.append(new_link)
+        keep.address = keep.address or raw.address
+        keep.image = keep.image or raw.image
+        keep.area_m2 = keep.area_m2 or raw.area_m2
+        if keep.rent_cold_eur is None and keep.rent_warm_eur is None and raw.rent_eur:
+            keep.rent_eur = raw.rent_eur
+        if raw.text and raw.text[:200] not in keep.description:
+            keep.description = (keep.description + " || " + raw.text)[:5000]
+            keep.analysis_version = 1  # l'AI lo rilegge con le informazioni in più
 
     def add(self, listing: Listing) -> None:
         self.listings[listing.id] = listing
