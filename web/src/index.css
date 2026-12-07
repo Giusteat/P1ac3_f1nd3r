@@ -173,6 +173,9 @@ select.profile { border-bottom: 1.5px solid var(--line); cursor: pointer; }
 }
 .tag--new { background: var(--v-top); color: #fff; }
 .tag--closed { background: var(--ink-2); color: #fff; }
+.tag--excluded { background: #f4dfe3; color: #8a1f36; }
+.facts dd.good { color: var(--v-buono); }
+.facts dd.bad { color: #B3402F; }
 
 .heart {
   display: grid;

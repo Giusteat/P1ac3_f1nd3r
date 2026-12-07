@@ -44,7 +44,10 @@ class Listing:
     questions_de: list[str] = field(default_factory=list)
     contact_message_de: str | None = None
     analyzed_by: str | None = None        # "ai:<modello>" | "regole"
-    analysis_version: int = 1             # 2 = estrae anche freddo/spese/caldo/IVA
+    analysis_version: int = 1             # 3 = estrae freddo/spese/caldo/IVA, tipo di offerta, uso sportivo
+    offer_type: str | None = None         # affitto_locale | cessione_attivita | vendita | cerco | postazione_coworking | affitto_a_ore | altro
+    excluded_reason: str | None = None    # motivo chiaro per nasconderlo (mai il prezzo mancante)
+    sport_use: str | None = None          # possibile | escluso | non_detto
     # Ciclo di vita
     first_seen: str | None = None
     last_seen: str | None = None

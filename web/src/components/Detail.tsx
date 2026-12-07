@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import type { Listing } from '../types'
-import { MISSING, ago, coldRent, date, euro, meters, ppm, sqm } from '../lib'
+import { MISSING, SPORT_LABEL, ago, coldRent, date, euro, meters, ppm, sqm } from '../lib'
 import { Heart } from './Heart'
 import { OpenLink } from './OpenLink'
 
@@ -80,6 +80,9 @@ export function Detail({ listing: l, position, onPrev, onNext, favorite, note, o
       </header>
 
       <div className="detail__intro">
+        {l.excluded_reason && (
+          <p className="closed-note">Escluso dall'elenco: {l.excluded_reason.toLowerCase()}. Se l'agente ha sbagliato, il locale è comunque qui.</p>
+        )}
         {!l.active && (
           <p className="closed-note">Annuncio chiuso{l.last_seen ? `, visto l'ultima volta il ${date(l.last_seen)}` : ''}. Resta qui come riferimento di prezzo.</p>
         )}
@@ -115,6 +118,7 @@ export function Detail({ listing: l, position, onPrev, onNext, favorite, note, o
         <div><dt>Soffitto</dt><dd>{dash(meters(l.ceiling_height_m))}</dd></div>
         <div><dt>Piano</dt><dd>{dash(l.floor)}</dd></div>
         <div><dt>Disponibile</dt><dd>{dash(l.available_from)}</dd></div>
+        <div><dt>Uso sportivo</dt><dd className={l.sport_use === 'escluso' ? 'bad' : l.sport_use === 'possibile' ? 'good' : ''}>{SPORT_LABEL[l.sport_use ?? 'non_detto']}</dd></div>
         <div><dt>Provvigione</dt><dd>{l.commission == null ? MISSING : l.commission ? 'Sì' : 'No'}</dd></div>
       </dl>
 

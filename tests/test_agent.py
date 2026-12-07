@@ -279,3 +279,18 @@ def test_merge_duplicate_prefers_immoscout(tmp_path):
     assert (ka.source, ka.url) == ("ImmoScout24", "https://www.immobilienscout24.de/expose/9")
     assert ka.also_on == [{"source": "Kleinanzeigen", "url": "https://www.kleinanzeigen.de/s-anzeige/x/1"}]
     assert ka.address == "Boxhagener Str. 1, 10245 Berlin" and "Nebenkosten 300" in ka.description
+
+
+def test_classify_rules():
+    from agent.classify import excluded_reason, offer_type_by_rules, sport_use_by_rules
+    assert offer_type_by_rules("Spazio flessibile con alti soffitti", "1.900 m², Preis auf Anfrage") == "affitto_locale"
+    assert offer_type_by_rules("Tanzstudio", "stundenweise zu vermieten") == "affitto_a_ore"
+    assert offer_type_by_rules("4er-Büroinsel im Loft", "Coworking, 24/7") == "postazione_coworking"
+    assert offer_type_by_rules("Suche Gewerberaum in Mitte", "") == "cerco"
+    assert offer_type_by_rules("Ladenlokal", "Nachmieter gesucht, Kaltmiete 2.000 €") == "affitto_locale"
+    assert offer_type_by_rules("Gewerbeeinheit", "Kaufpreis 586.000 €") == "vendita"
+    assert excluded_reason("affitto_locale") is None and excluded_reason("vendita")
+    assert sport_use_by_rules("Keine Gastro, kein Lärm") == "escluso"
+    assert sport_use_by_rules("Ideal für Yoga, Pilates oder Tanzkurse") == "possibile"
+    assert sport_use_by_rules("Ehemaliges Fitnessstudio im EG") == "possibile"
+    assert sport_use_by_rules("Helle Fläche im Erdgeschoss") == "non_detto"

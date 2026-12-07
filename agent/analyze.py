@@ -19,7 +19,13 @@ SYSTEM = """Sei un agente immobiliare esperto di Berlino che aiuta una persona a
 Ricevi il testo di un annuncio (di solito in tedesco) e i requisiti del progetto.
 Rispondi SOLO con un oggetto JSON valido, senza testo prima o dopo, con queste chiavi:
 {
-  "is_rental_offer": bool,      // true solo se è un'offerta di affitto di un locale (non vendita, non "cerco", non coworking)
+  "offer_type": "affitto_locale"|"cessione_attivita"|"vendita"|"cerco"|"postazione_coworking"|"affitto_a_ore"|"altro",
+      // affitto_locale = un locale intero in affitto mensile (anche se il prezzo manca o è "su richiesta");
+      // cessione_attivita = si subentra in un'attività con buonuscita, ma il locale resta in affitto;
+      // vendita = l'immobile si compra; cerco = chi scrive cerca un locale;
+      // postazione_coworking = scrivanie o postazioni in uno spazio condiviso;
+      // affitto_a_ore = sala affittata a ore o a giornata, senza contratto per il locale intero
+  "sport_use": "possibile"|"escluso"|"non_detto", // possibile = l'annuncio dice che sport/danza/fitness/corsi vanno bene o il locale lo era già; escluso = vieta sport, musica o rumore; altrimenti non_detto
   "title_it": str,              // titolo breve e chiaro in italiano, max 70 caratteri
   "address": str|null,          // via e numero se presenti
   "postal_code": str|null,
@@ -43,7 +49,8 @@ Rispondi SOLO con un oggetto JSON valido, senza testo prima o dopo, con queste c
   "contact_message_de": str     // messaggio breve e cordiale in tedesco per chiedere una visita, firmato "[Name]"
 }
 Regole per il punteggio: sii severo e onesto. Se un dato critico manca (es. altezza del soffitto) non inventarlo: abbassa un po' il punteggio e mettilo tra i contro e tra le domande.
-top >= 80, buono 60-79, forse 40-59, no < 40. Un annuncio che non è un'offerta di affitto ha score 0 e verdict "no"."""
+top >= 80, buono 60-79, forse 40-59, no < 40.
+Un prezzo mancante o "su richiesta" NON rende l'annuncio diverso da affitto_locale. Una superficie molto grande non lo rende diverso da affitto_locale. In dubbio usa affitto_locale."""
 
 
 def _user_prompt(raw: RawListing, profile: Profile) -> str:

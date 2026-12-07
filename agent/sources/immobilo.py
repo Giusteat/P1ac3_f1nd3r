@@ -18,7 +18,7 @@ log = logging.getLogger(__name__)
 BASE = "https://www.immobilo.de/mieten/gewerbe"
 SEARCHES = [
     f"{kind}/{area}"
-    for kind in ("einzelhandel", "buero", "praxis", "halle", "gastronomie")
+    for kind in ("einzelhandel", "buero", "praxis", "halle", "gastronomie", "lager", "werkstatt", "sonstige")
     for area in ("berlin-pankow", "berlin-mitte", "berlin-friedrichshain-kreuzberg")
 ]
 
@@ -98,6 +98,7 @@ def collect(profile: Profile, known_ids: set[str], pages: int = 3) -> list[RawLi
     allowed = profile.all_postal_codes
     found: dict[str, RawListing] = {}
     for search in SEARCHES:
+        total = 0
         for page in range(1, pages + 1):
             url = f"{BASE}/{search}" + (f"?page={page}" if page > 1 else "")
             r = polite_get(url, min_delay=3)
@@ -105,13 +106,14 @@ def collect(profile: Profile, known_ids: set[str], pages: int = 3) -> list[RawLi
                 break
             results = parse_results(r.text)
             if not results:
-                if page == 1:
-                    note(f"immobilo {search}: 0 schede lette")
                 break
+            total += len(results)
             kept = [x for x in results if x.postal_code in allowed]
             for item in kept:
                 found.setdefault(item.id, item)
             log.info("immobilo %s p.%d: %d annunci, %d nei CAP", search, page, len(results), len(kept))
             if len(results) < 10:
                 break
+        if total:
+            note(f"immobilo {search}: {total} annunci")
     return list(found.values())

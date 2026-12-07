@@ -15,13 +15,17 @@ log = logging.getLogger(__name__)
 
 BASE = "https://www.immowelt.de/suche/mieten"
 # Tipi di immobile (slug) e zone: Berlino intera, poi filtro per CAP
+# Indirizzi completi delle ricerche (Berlino intera, poi filtro per CAP). Gli indirizzi "vecchi"
+# di Immowelt rimandano a quelli nuovi; l'agente registra nel giro quali rispondono.
 SEARCHES = [
-    "ladenflaechen/berlin/berlin-10115/ad08de8634",
-    "bueros/berlin/berlin-10115/ad08de8634",
-    "praxisflaechen/berlin/berlin-10115/ad08de8634",
-    "hallen-industrieflaechen/berlin/berlin-10115/ad08de8634",
-    "ladenflaechen/berlin-10115/prenzlauer-berg-10407/nbh2de91302099",
-    "ladenflaechen/berlin-10115/friedrichshain-10247/nbh2de91302026",
+    "https://www.immowelt.de/suche/mieten/ladenflaechen/berlin/berlin-10115/ad08de8634",
+    "https://www.immowelt.de/suche/berlin/buero-praxisflaechen/mieten",
+    "https://www.immowelt.de/suche/berlin/bueros/mieten",
+    "https://www.immowelt.de/suche/berlin/gastronomie-hotels/mieten",
+    "https://www.immowelt.de/suche/mieten/hallen-industrieflaechen/berlin/berlin-10115/ad08de8634",
+    "https://www.immowelt.de/suche/berlin/sonstige-gewerbeimmobilien/mieten",
+    "https://www.immowelt.de/suche/mieten/ladenflaechen/berlin-10115/prenzlauer-berg-10407/nbh2de91302099",
+    "https://www.immowelt.de/suche/mieten/ladenflaechen/berlin-10115/friedrichshain-10247/nbh2de91302026",
 ]
 
 
@@ -77,20 +81,23 @@ def collect(profile: Profile, known_ids: set[str], pages: int = 3) -> list[RawLi
     allowed = profile.all_postal_codes
     found: dict[str, RawListing] = {}
     for search in SEARCHES:
+        total = kept_total = 0
         for page in range(1, pages + 1):
-            url = f"{BASE}/{search}" + (f"?page={page}" if page > 1 else "")
+            sep = "&" if "?" in search else "?"
+            url = search + (f"{sep}page={page}" if page > 1 else "")
             r = polite_get(url, min_delay=3)
             if r is None:
                 break
             results = parse_results(r.text)
             if not results:
-                if page == 1:
-                    note(f"Immowelt {search.split('/')[0]}: 0 schede lette")
                 break
             kept = [x for x in results if x.postal_code in allowed]
             for item in kept:
                 found.setdefault(item.id, item)
-            log.info("Immowelt %s p.%d: %d annunci, %d nei CAP", search.split("/")[0], page, len(results), len(kept))
+            total += len(results)
+            kept_total += len(kept)
             if len(results) < 10:
                 break
+        short = search.replace("https://www.immowelt.de/suche/", "")[:60]
+        note(f"Immowelt {short}: {total} annunci, {kept_total} nei CAP")
     return list(found.values())

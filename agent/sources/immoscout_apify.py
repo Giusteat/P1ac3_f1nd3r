@@ -38,13 +38,16 @@ def _state() -> dict:
     return json.loads(path.read_text()) if path.exists() else {}
 
 
-def _mark_run(count: int, baseline_done: bool = True) -> None:
+def _mark_run(count: int, baseline_urls: list[str] | None = None) -> None:
     path = config.DATA_DIR / STATE
+    state = _state()
+    done = set(state.get("baseline_urls") or [])
+    done.update(baseline_urls or [])
     path.write_text(json.dumps({
         "last_run": datetime.now(timezone.utc).isoformat(),
         "last_count": count,
-        "baseline_done": baseline_done,
-    }))
+        "baseline_urls": sorted(done),
+    }, indent=1))
 
 
 def _num(v):
@@ -168,28 +171,44 @@ def collect(profile: Profile, token: str | None, every_hours: int, max_usd: floa
     urls = profile.immoscout_urls
     if not urls or not _due(every_hours):
         return []
-    # Primo giro: scarica gli annunci già pubblicati (una volta sola). Poi solo le novità.
-    baseline = not _state().get("baseline_done")
-    try:
-        r = httpx.post(
-            f"https://api.apify.com/v2/acts/{ACTOR}/run-sync-get-dataset-items",
-            params={"token": token, "timeout": 300, "maxTotalChargeUsd": max_usd * 2 if baseline else max_usd},
-            json={"startUrls": urls, "monitorMode": not baseline, "pageLimit": 3 if baseline else 2},
-            timeout=330,
-        )
-    except httpx.HTTPError as e:
-        note(f"Apify/ImmoScout24: {type(e).__name__}")
-        return []
-    if r.status_code not in (200, 201):
-        note(f"Apify/ImmoScout24: HTTP {r.status_code} {r.text[:160]}")
-        return []
-    try:
-        items = r.json()
-    except ValueError:
-        note("Apify/ImmoScout24: risposta non leggibile")
+    # Ogni ricerca nuova scarica una volta gli annunci già pubblicati; poi solo le novità.
+    state = _state()
+    done = set(state.get("baseline_urls") or [])
+    if state.get("baseline_done") and not done:  # vecchio formato: le prime due ricerche erano già fatte
+        done = {u for u in urls if "einzelhandel-mieten" in u or "buero-mieten" in u}
+    fresh = [u for u in urls if u not in done]
+    known = [u for u in urls if u in done]
+    items: list = []
+    for batch, baseline in ((fresh, True), (known, False)):
+        if not batch:
+            continue
+        try:
+            r = httpx.post(
+                f"https://api.apify.com/v2/acts/{ACTOR}/run-sync-get-dataset-items",
+                params={"token": token, "timeout": 300, "maxTotalChargeUsd": max_usd * 2 if baseline else max_usd},
+                json={"startUrls": batch, "monitorMode": not baseline, "pageLimit": 3 if baseline else 2},
+                timeout=330,
+            )
+        except httpx.HTTPError as e:
+            note(f"Apify/ImmoScout24: {type(e).__name__}")
+            continue
+        if r.status_code not in (200, 201):
+            note(f"Apify/ImmoScout24: HTTP {r.status_code} {r.text[:160]}")
+            continue
+        try:
+            got = r.json()
+        except ValueError:
+            note("Apify/ImmoScout24: risposta non leggibile")
+            continue
+        items += got
+        if baseline:
+            per_url = {u: sum(1 for i in got if isinstance(i, dict) and i.get("source_url", "").startswith(u.split("?")[0])) for u in batch}
+            note(f"Apify/ImmoScout24 prime letture: {json.dumps({u.split('/')[-1][:40]: n for u, n in per_url.items()})}")
+    if not items:
+        _mark_run(0, fresh)
         return []
     listings = [i for i in items if isinstance(i, dict) and (i.get("expose_id") or i.get("listing_url"))]
-    _mark_run(len(listings))
+    _mark_run(len(listings), fresh)
     if items and not listings and isinstance(items[0], dict):
         note(f"Apify/ImmoScout24: nessun annuncio; chiavi: {sorted(items[0])[:15]}")
     out = [x for x in (to_raw(i) for i in listings) if x]

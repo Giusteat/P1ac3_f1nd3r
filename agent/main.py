@@ -15,6 +15,7 @@ from . import config
 from .config import Profile, Settings, load_profiles
 from .geocode import Geocoder
 from . import liveness
+from .classify import excluded_reason, offer_type_by_rules, sport_use_by_rules
 from .kind import kind_of
 from .rents import resolve as resolve_rents
 from .models import Listing, RawListing
@@ -65,19 +66,34 @@ def build_listing(raw: RawListing, profile: Profile, analysis: dict, by: str) ->
         questions_de=list(a.get("questions_de") or [])[:4],
         contact_message_de=a.get("contact_message_de"),
         analyzed_by=by,
-        analysis_version=2 if by.startswith("ai:") else 1,
+        analysis_version=3 if by.startswith("ai:") else 1,
         first_seen=now_iso(),
         last_seen=now_iso(),
     )
 
 
+VALID_OFFER = {"affitto_locale", "cessione_attivita", "vendita", "cerco", "postazione_coworking", "affitto_a_ore", "altro"}
+VALID_SPORT = {"possibile", "escluso", "non_detto"}
+
+
 def evaluate(raw: RawListing, profile: Profile, ai: AIAnalyzer) -> tuple[dict, str]:
     result = ai.analyze(raw, profile)
     if result is not None:
-        if result.get("is_rental_offer") is False:
-            result["score"], result["verdict"] = 0, "no"
         return result, f"ai:{result.get('_model')}"
     return rule_score(raw, profile), "regole"
+
+
+def classify(listing: Listing, analysis: dict | None) -> None:
+    """Tipo di offerta, motivo di esclusione e uso sportivo: AI se c'è, altrimenti regole."""
+    original = listing.title_original or listing.description.split(" | ", 1)[0]
+    a = analysis or {}
+    offer = a.get("offer_type") if a.get("offer_type") in VALID_OFFER else offer_type_by_rules(original, listing.description)
+    # Sicurezza: l'AI può escludere solo se anche il testo lo conferma o se è chiaramente vendita/cerco/coworking/ore
+    listing.offer_type = offer
+    listing.excluded_reason = excluded_reason(offer)
+    sport = a.get("sport_use") if a.get("sport_use") in VALID_SPORT else None
+    rules_sport = sport_use_by_rules(listing.description)
+    listing.sport_use = sport if sport and sport != "non_detto" else rules_sport
 
 
 def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyzer, geo: Geocoder, use_web: bool) -> dict:
@@ -129,6 +145,7 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
         else:
             analysis, by = rule_score(raw, profile), "regole"
         listing = build_listing(raw, profile, analysis, by)
+        classify(listing, analysis if by.startswith("ai:") else None)
         listing.lat, listing.lng, listing.location_precise = geo.locate(listing.id, listing.address, listing.postal_code)
         store.add(listing)
         new.append(listing)
@@ -136,10 +153,12 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
 
     # Se l'AI è disponibile, migliora gli annunci valutati solo a regole
     upgraded = 0
-    # Almeno 10 rivalutazioni a giro: annunci valutati a regole o con la versione vecchia dell'analisi
-    budget = max(10, settings.max_new_per_run - ai_used)
+    # Rivalutazioni a ogni giro: prima gli annunci esclusi (per non perdere niente), poi i più recenti
+    budget = max(20, settings.max_new_per_run - ai_used)
     stale = [x for x in store.listings.values()
-             if x.profile == profile.id and x.active and (x.analyzed_by == "regole" or x.analysis_version < 2)]
+             if x.profile == profile.id and x.active and (x.analyzed_by == "regole" or x.analysis_version < 3)]
+    stale.sort(key=lambda x: x.first_seen or "", reverse=True)
+    stale.sort(key=lambda x: 0 if (x.score == 0 or x.excluded_reason) else 1)  # ordinamento stabile
     for listing in stale:
         if budget <= 0 or not ai.enabled:
             break
@@ -154,6 +173,8 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
             break
         better = build_listing(raw, profile, result, f"ai:{result.get('_model')}")
         better.first_seen, better.last_seen, better.active = listing.first_seen, listing.last_seen, listing.active
+        better.also_on, better.source, better.url = listing.also_on, listing.source, listing.url
+        classify(better, result)
         better.lat, better.lng, better.location_precise = geo.locate(better.id, better.address, better.postal_code)
         if not better.location_precise and listing.lat:
             better.lat, better.lng = listing.lat, listing.lng
@@ -197,6 +218,8 @@ def main() -> None:
     for listing in store.listings.values():
         original = listing.title_original or listing.description.split(" | ", 1)[0]
         listing.kind = kind_of(original, listing.description)
+        if listing.offer_type is None:
+            classify(listing, None)  # le regole subito; l'AI rivede al giro successivo
         if listing.rent_cold_eur is None and listing.rent_warm_eur is None:
             r = resolve_rents({}, listing.description, listing.area_m2, listing.rent_eur, listing.rent_type)
             listing.rent_cold_eur, listing.service_charges_eur = r.cold, r.charges

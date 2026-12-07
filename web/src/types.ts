@@ -24,6 +24,9 @@ export interface Listing {
   ceiling_height_m: number | null
   commission: boolean | null
   image: string | null
+  offer_type?: string | null
+  excluded_reason?: string | null
+  sport_use?: 'possibile' | 'escluso' | 'non_detto' | null
   also_on?: { source: string; url: string }[]
   description: string
   lat: number | null
@@ -63,12 +66,13 @@ export interface Personal {
 }
 
 export type SortKey = 'recent' | 'rent' | 'ppm' | 'area'
-export type View = 'all' | 'new' | 'favorites' | 'archive'
+export type View = 'all' | 'new' | 'favorites' | 'archive' | 'excluded'
 
 export interface Filters {
   view: View
   district: string | 'all'
   maxRent: number | null
   minArea: number | null
+  sport: 'all' | 'not_excluded' | 'yes'
   sort: SortKey
 }

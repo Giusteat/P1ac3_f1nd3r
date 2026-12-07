@@ -23,8 +23,21 @@ export function ago(iso: string | null | undefined): string {
   return d === 1 ? 'ieri' : `${d} giorni fa`
 }
 
-/** Annunci che non sono un locale da affittare tutto per sé: vendite, "cerco", coworking, affitto a ore. */
-export const isRelevant = (l: Listing) => l.score !== 0
+/** Esclusi solo per motivi chiari (vendita, "cerco", coworking, affitto a ore): il motivo è scritto. */
+export const isExcluded = (l: Listing) => !!l.excluded_reason
+
+export const EXCLUDED_SHORT: Record<string, string> = {
+  vendita: 'Vendita',
+  cerco: 'Cerco',
+  postazione_coworking: 'Coworking',
+  affitto_a_ore: 'A ore',
+}
+
+export const SPORT_LABEL: Record<string, string> = {
+  possibile: 'Possibile',
+  escluso: 'Escluso',
+  non_detto: '/',
+}
 
 /** Affitto freddo, con il vecchio campo unico come riserva. */
 export const coldRent = (l: Listing) => l.rent_cold_eur ?? (l.rent_type === 'warm' ? null : l.rent_eur)

@@ -23,6 +23,18 @@ max_rent_eur: 4000   # l'app non mostra affitti pi√π alti: conta il caldo se c'√
 
 # Ricerche su Kleinanzeigen (categoria Gewerbeimmobilien, tutta Berlino, poi filtrate per CAP)
 kleinanzeigen_queries:
+  - sport
+  - fitness
+  - tanzschule
+  - trainingsraum
+  - kursraum
+  - bewegungsraum
+  - pilates
+  - souterrain
+  - remise
+  - fabriketage
+  - gewerberaum
+  - erdgeschoss
   - studio
   - loft
   - atelier
@@ -39,8 +51,11 @@ kleinanzeigen_queries:
 # ImmoScout24 via Apify (secret APIFY_TOKEN, una volta al giorno, solo annunci nuovi). Puoi sostituirle con le tue ricerche:
 # imposta i filtri su immobilienscout24.de e copia qui l'indirizzo della pagina dei risultati.
 immoscout_urls:
-  - https://www.immobilienscout24.de/Suche/de/berlin/berlin/einzelhandel-mieten?price=-3500.0&sorting=2
-  - https://www.immobilienscout24.de/Suche/de/berlin/berlin/buero-mieten?price=-3500.0&sorting=2
+  - https://www.immobilienscout24.de/Suche/de/berlin/berlin/einzelhandel-mieten?price=-4000.0&sorting=2
+  - https://www.immobilienscout24.de/Suche/de/berlin/berlin/buero-mieten?price=-4000.0&sorting=2
+  - https://www.immobilienscout24.de/Suche/de/berlin/berlin/hallenproduktion-mieten?price=-4000.0&sorting=2
+  - https://www.immobilienscout24.de/Suche/de/berlin/berlin/gastronomie-mieten?price=-4000.0&sorting=2
+  - https://www.immobilienscout24.de/Suche/de/berlin/berlin/spezialgewerbe-mieten?price=-4000.0&sorting=2
 
 # Ricerche sul web fatte dall'agente (Claude + web search)
 web_search_queries:

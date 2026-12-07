@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import type { Listing } from '../types'
-import { MISSING, ago, coldRent, euro, meters, ppm, sqm } from '../lib'
+import { EXCLUDED_SHORT, MISSING, ago, coldRent, euro, meters, ppm, sqm } from '../lib'
 import { Heart } from './Heart'
 import { OpenLink } from './OpenLink'
 
@@ -28,8 +28,11 @@ export function ListingCard({ listing: l, selected, isNew, favorite, onSelect, o
         </span>
         <span className="card__body">
           <span className="card__src">
-            {isNew && <span className="tag tag--new">Nuovo</span>}
+            {isNew && !l.excluded_reason && <span className="tag tag--new">Nuovo</span>}
             {!l.active && <span className="tag tag--closed">Chiuso</span>}
+            {l.excluded_reason && (
+              <span className="tag tag--excluded" title={l.excluded_reason}>{EXCLUDED_SHORT[l.offer_type ?? ''] ?? 'Escluso'}</span>
+            )}
             {l.source}, {ago(l.first_seen)}
           </span>
           <span className="card__title">{l.kind ?? l.title}</span>

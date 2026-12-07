@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import type { Dataset, Filters, Listing, SortKey, View } from './types'
-import { ago, isNew, isRelevant, rentForBudget, useHashSelection, usePersonal, withinBudget } from './lib'
+import { ago, isExcluded, isNew, rentForBudget, useHashSelection, usePersonal, withinBudget } from './lib'
 import { ListingCard } from './components/ListingCard'
 import { MapView } from './components/MapView'
 import { Detail } from './components/Detail'
 
-const DEFAULT_FILTERS: Filters = { view: 'all', district: 'all', maxRent: null, minArea: null, sort: 'recent' }
+const DEFAULT_FILTERS: Filters = { view: 'all', district: 'all', maxRent: null, minArea: null, sport: 'all', sort: 'recent' }
 
 const SORTS: Record<SortKey, { label: string; fn: (a: Listing, b: Listing) => number }> = {
   recent: { label: 'Più recenti', fn: (a, b) => (b.first_seen ?? '').localeCompare(a.first_seen ?? '') },
@@ -44,17 +44,18 @@ export default function App() {
   const all = useMemo(
     () =>
       (data?.listings ?? []).filter(
-        (l) => l.profile === profileId && isRelevant(l) && withinBudget(l, data?.profiles[profileId]?.max_rent_eur),
+        (l) => l.profile === profileId && withinBudget(l, data?.profiles[profileId]?.max_rent_eur),
       ),
     [data, profileId],
   )
 
   const counts = useMemo(
     () => ({
-      all: all.filter((l) => l.active).length,
-      new: all.filter((l) => l.active && isNew(l, personal)).length,
+      all: all.filter((l) => l.active && !isExcluded(l)).length,
+      new: all.filter((l) => l.active && !isExcluded(l) && isNew(l, personal)).length,
       favorites: all.filter((l) => personal.favorites[l.id]).length,
-      archive: all.filter((l) => !l.active).length,
+      archive: all.filter((l) => !l.active && !isExcluded(l)).length,
+      excluded: all.filter((l) => isExcluded(l)).length,
     }),
     [all, personal],
   )
@@ -63,14 +64,16 @@ export default function App() {
     const f = filters
     return all
       .filter((l) =>
-        f.view === 'archive' ? !l.active
+        f.view === 'excluded' ? isExcluded(l)
+        : f.view === 'archive' ? !l.active && !isExcluded(l)
         : f.view === 'favorites' ? !!personal.favorites[l.id]
-        : f.view === 'new' ? l.active && isNew(l, personal)
-        : l.active,
+        : f.view === 'new' ? l.active && !isExcluded(l) && isNew(l, personal)
+        : l.active && !isExcluded(l),
       )
       .filter((l) => f.district === 'all' || l.district === f.district)
       .filter((l) => withinBudget(l, f.maxRent))
       .filter((l) => f.minArea == null || l.area_m2 == null || l.area_m2 >= f.minArea)
+      .filter((l) => f.sport === 'all' || (f.sport === 'yes' ? l.sport_use === 'possibile' : l.sport_use !== 'escluso'))
       .sort(SORTS[f.sort].fn)
   }, [all, filters, personal])
 
@@ -104,6 +107,7 @@ export default function App() {
     { id: 'new', label: 'Nuovi', n: counts.new },
     { id: 'favorites', label: 'Preferiti', n: counts.favorites },
     { id: 'archive', label: 'Archivio', n: counts.archive },
+    { id: 'excluded', label: 'Esclusi', n: counts.excluded },
   ]
 
   const emptyText: Record<View, string> = {
@@ -111,6 +115,7 @@ export default function App() {
     new: 'Hai già aperto tutti gli annunci. I nuovi arrivano 4 volte al giorno.',
     favorites: 'Nessun preferito. Tocca il cuore su un annuncio per salvarlo qui.',
     archive: 'Nessun annuncio chiuso per ora. Quando un annuncio viene tolto dal sito resta qui, con il suo prezzo.',
+    excluded: "Nessun annuncio escluso. Qui finiscono solo vendite, annunci \"cerco\", postazioni in coworking e affitti a ore, ognuno con il motivo.",
   }
 
   return (
@@ -166,6 +171,14 @@ export default function App() {
             </select>
           </label>
           <label>
+            <span>Uso sportivo</span>
+            <select value={filters.sport} onChange={(e) => set('sport', e.target.value as Filters['sport'])}>
+              <option value="all">Tutti</option>
+              <option value="not_excluded">Non escluso</option>
+              <option value="yes">Solo se dichiarato possibile</option>
+            </select>
+          </label>
+          <label>
             <span>Ordina per</span>
             <select value={filters.sort} onChange={(e) => set('sort', e.target.value as SortKey)}>
               {Object.entries(SORTS).map(([k, s]) => <option key={k} value={k}>{s.label}</option>)}
@@ -179,7 +192,7 @@ export default function App() {
           {visible.length === 0 ? (
             <div className="empty">
               <p>{emptyText[filters.view]}</p>
-              {(filters.district !== 'all' || filters.maxRent || filters.minArea) && (
+              {(filters.district !== 'all' || filters.maxRent || filters.minArea || filters.sport !== 'all') && (
                 <button className="btn" onClick={() => setFilters((f) => ({ ...DEFAULT_FILTERS, view: f.view }))}>Togli i filtri</button>
               )}
             </div>
