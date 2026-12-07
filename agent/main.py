@@ -26,6 +26,14 @@ from .store import Store, now_iso
 log = logging.getLogger("place-finder")
 
 
+def _as_int(v) -> int:
+    """Il punteggio dell'AI a volte arriva come testo ("72", "72/100", "thirty"): mai far fallire il giro."""
+    try:
+        return int(float(str(v).split("/")[0]))
+    except (TypeError, ValueError):
+        return 50
+
+
 def build_listing(raw: RawListing, profile: Profile, analysis: dict, by: str) -> Listing:
     a = analysis
     plz = a.get("postal_code") if a.get("postal_code") in profile.all_postal_codes else raw.postal_code
@@ -58,7 +66,7 @@ def build_listing(raw: RawListing, profile: Profile, analysis: dict, by: str) ->
         commission=a.get("commission"),
         image=raw.image,
         description=raw.text[:2500],
-        score=int(a.get("score") or 0),
+        score=_as_int(a.get("score")),
         verdict=a.get("verdict") or "forse",
         summary=a.get("summary"),
         pros=list(a.get("pros") or [])[:4],

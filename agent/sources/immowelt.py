@@ -20,10 +20,8 @@ BASE = "https://www.immowelt.de/suche/mieten"
 SEARCHES = [
     "https://www.immowelt.de/suche/mieten/ladenflaechen/berlin/berlin-10115/ad08de8634",
     "https://www.immowelt.de/suche/berlin/buero-praxisflaechen/mieten",
-    "https://www.immowelt.de/suche/berlin/bueros/mieten",
     "https://www.immowelt.de/suche/berlin/gastronomie-hotels/mieten",
     "https://www.immowelt.de/suche/mieten/hallen-industrieflaechen/berlin/berlin-10115/ad08de8634",
-    "https://www.immowelt.de/suche/berlin/sonstige-gewerbeimmobilien/mieten",
     "https://www.immowelt.de/suche/mieten/ladenflaechen/berlin-10115/prenzlauer-berg-10407/nbh2de91302099",
     "https://www.immowelt.de/suche/mieten/ladenflaechen/berlin-10115/friedrichshain-10247/nbh2de91302026",
 ]
@@ -77,7 +75,7 @@ def parse_results(html: str) -> list[RawListing]:
     return out
 
 
-def collect(profile: Profile, known_ids: set[str], pages: int = 3) -> list[RawListing]:
+def collect(profile: Profile, known_ids: set[str], pages: int = 6) -> list[RawListing]:
     allowed = profile.all_postal_codes
     found: dict[str, RawListing] = {}
     for search in SEARCHES:
