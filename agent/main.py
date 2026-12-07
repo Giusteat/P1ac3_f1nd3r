@@ -19,7 +19,7 @@ from .classify import excluded_reason, offer_type_by_rules, sport_use_by_rules
 from .kind import kind_of
 from .rents import resolve as resolve_rents
 from .models import Listing, RawListing
-from .net import DIAG
+from .net import DIAG, note
 from .sources import immobilo, immoscout_apify, immowelt, kleinanzeigen, web
 from .store import Store, now_iso
 
@@ -87,12 +87,14 @@ def classify(listing: Listing, analysis: dict | None) -> None:
     """Tipo di offerta, motivo di esclusione e uso sportivo: AI se c'è, altrimenti regole."""
     original = listing.title_original or listing.description.split(" | ", 1)[0]
     a = analysis or {}
-    offer = a.get("offer_type") if a.get("offer_type") in VALID_OFFER else offer_type_by_rules(original, listing.description)
+    offer_ai = a.get("offer_type") if isinstance(a.get("offer_type"), str) else None
+    offer = offer_ai if offer_ai in VALID_OFFER else offer_type_by_rules(original, listing.description or "")
     # Sicurezza: l'AI può escludere solo se anche il testo lo conferma o se è chiaramente vendita/cerco/coworking/ore
     listing.offer_type = offer
     listing.excluded_reason = excluded_reason(offer)
-    sport = a.get("sport_use") if a.get("sport_use") in VALID_SPORT else None
-    rules_sport = sport_use_by_rules(listing.description)
+    sport_ai = a.get("sport_use") if isinstance(a.get("sport_use"), str) else None
+    sport = sport_ai if sport_ai in VALID_SPORT else None
+    rules_sport = sport_use_by_rules(listing.description or "")
     listing.sport_use = sport if sport and sport != "non_detto" else rules_sport
 
 
@@ -139,16 +141,25 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
             continue
         # Oltre la quota AI del giro l'annuncio entra subito con i dati letti dalla pagina;
         # l'AI lo completa nei giri successivi
-        if ai_used < settings.max_new_per_run:
-            analysis, by = evaluate(raw, profile, ai)
-            ai_used += 1
-        else:
-            analysis, by = rule_score(raw, profile), "regole"
-        listing = build_listing(raw, profile, analysis, by)
-        classify(listing, analysis if by.startswith("ai:") else None)
-        listing.lat, listing.lng, listing.location_precise = geo.locate(listing.id, listing.address, listing.postal_code)
-        store.add(listing)
-        new.append(listing)
+        try:
+            if ai_used < settings.max_new_per_run:
+                analysis, by = evaluate(raw, profile, ai)
+                ai_used += 1
+            else:
+                analysis, by = rule_score(raw, profile), "regole"
+            try:
+                listing = build_listing(raw, profile, analysis, by)
+                classify(listing, analysis if by.startswith("ai:") else None)
+            except Exception as e:  # noqa: BLE001 - risposta AI strana: si ripiega sulle regole
+                note_error(f"Analisi AI scartata per {raw.id}", e)
+                analysis, by = rule_score(raw, profile), "regole"
+                listing = build_listing(raw, profile, analysis, by)
+                classify(listing, None)
+            listing.lat, listing.lng, listing.location_precise = geo.locate(listing.id, listing.address, listing.postal_code)
+            store.add(listing)
+            new.append(listing)
+        except Exception as e:  # noqa: BLE001 - un annuncio problematico non ferma il giro
+            note_error(f"Annuncio saltato {raw.id}", e)
         log.info("Nuovo: [%s] %s (%s)", listing.score, listing.title, by)
 
     # Se l'AI è disponibile, migliora gli annunci valutati solo a regole
@@ -171,10 +182,15 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
         budget -= 1
         if result is None:
             break
-        better = build_listing(raw, profile, result, f"ai:{result.get('_model')}")
-        better.first_seen, better.last_seen, better.active = listing.first_seen, listing.last_seen, listing.active
-        better.also_on, better.source, better.url = listing.also_on, listing.source, listing.url
-        classify(better, result)
+        try:
+            better = build_listing(raw, profile, result, f"ai:{result.get('_model')}")
+            better.first_seen, better.last_seen, better.active = listing.first_seen, listing.last_seen, listing.active
+            better.also_on, better.source, better.url = listing.also_on, listing.source, listing.url
+            classify(better, result)
+        except Exception as e:  # noqa: BLE001
+            note_error(f"Rivalutazione saltata {listing.id}", e)
+            listing.analysis_version = 3  # non riprovare all'infinito sullo stesso annuncio
+            continue
         better.lat, better.lng, better.location_precise = geo.locate(better.id, better.address, better.postal_code)
         if not better.location_precise and listing.lat:
             better.lat, better.lng = listing.lat, listing.lng
@@ -191,6 +207,14 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
 
     return {"profile": profile.id, "found": len(raws), "new": len(new), "seen_again": seen,
             "upgraded_by_ai": upgraded, "liveness": alive, "_new": new}
+
+
+def note_error(what: str, e: Exception) -> None:
+    import traceback
+    tb = traceback.extract_tb(e.__traceback__)
+    where = f"{tb[-1].filename.rsplit('/', 1)[-1]}:{tb[-1].lineno}" if tb else "?"
+    log.warning("%s: %s %s (%s)", what, type(e).__name__, e, where)
+    note(f"{what}: {type(e).__name__}: {str(e)[:120]} ({where})")
 
 
 def main() -> None:
@@ -210,9 +234,13 @@ def main() -> None:
     stats, fresh = [], []
     for profile in load_profiles(args.profile):
         log.info("== Profilo %s ==", profile.name)
-        s = run_profile(profile, settings, store, ai, geo, use_web=not args.no_web)
-        fresh += s.pop("_new")
-        stats.append(s)
+        try:
+            s = run_profile(profile, settings, store, ai, geo, use_web=not args.no_web)
+            fresh += s.pop("_new")
+            stats.append(s)
+        except Exception as e:  # noqa: BLE001 - si salva quello che c'è e si registra l'errore
+            note_error(f"Profilo {profile.id} interrotto", e)
+            stats.append({"profile": profile.id, "error": f"{type(e).__name__}: {e}"[:200]})
 
     # Campi calcolati per tutti (anche gli annunci salvati prima che esistessero)
     for listing in store.listings.values():
