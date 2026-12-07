@@ -31,6 +31,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main   # parte sempre dai dati più recenti, anche se un altro giro ha appena salvato
 
       - uses: actions/setup-python@v7
         with:
@@ -62,7 +64,8 @@ jobs:
             echo "Nessun cambiamento"
           else
             git commit -m "Annunci aggiornati $(date -u +'%Y-%m-%d %H:%M') UTC"
-            git pull --rebase
+            # se nel frattempo un altro giro ha salvato, vince la versione di questo giro (è la più recente)
+            git pull --rebase -X theirs || { git rebase --abort; git pull --no-rebase -X ours --no-edit; }
             git push
           fi
 
