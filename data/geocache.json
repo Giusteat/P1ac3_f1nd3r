@@ -194,5 +194,11 @@
  "Oranienburger Straße 73, 10117 Berlin, 10117 Berlin": null,
  "Stralauer Platz 39, 10243 Berlin, 10243 Berlin": null,
  "Koppenstraße 8, 10243 Friedrichshain-Kreuzberg - Friedrichshain, 10243 Berlin": null,
- "Finowstrasse 15, 10245 Berlin, 10245 Berlin": null
+ "Finowstrasse 15, 10245 Berlin, 10245 Berlin": null,
+ "Boxhagener Straße 110, 10245 Friedrichshain-Kreuzberg - Friedrichshain, 10245 Berlin": null,
+ "Stubbenkammer Str. 13, 10437 Pankow - Prenzlauer Berg, 10437 Berlin": null,
+ "Reinhardtstraße 10, 10117 Berlin": [
+  52.5238803,
+  13.3861789
+ ]
 }

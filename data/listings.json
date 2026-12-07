@@ -1,14 +1,14 @@
 {
  "meta": {
-  "updated_at": "2026-12-06T23:29:52+00:00",
+  "updated_at": "2026-12-07T17:07:45+00:00",
   "last_run": {
-   "at": "2026-12-06T23:29:52+00:00",
+   "at": "2026-12-07T17:07:45+00:00",
    "profiles": [
     {
      "profile": "pole",
-     "found": 160,
-     "new": 5,
-     "seen_again": 133,
+     "found": 157,
+     "new": 9,
+     "seen_again": 126,
      "upgraded_by_ai": 0,
      "liveness": {
       "checked": 40,
@@ -18,11 +18,11 @@
     }
    ],
    "expired": 0,
-   "ai_calls": 5,
+   "ai_calls": 9,
    "ai_model": "openai/gpt-oss-120b",
    "ai_configured": true,
    "http": {
-    "www.kleinanzeigen.de 200": 49,
+    "www.kleinanzeigen.de 200": 53,
     "www.immowelt.de 200": 12,
     "www.immowelt.de 410": 2,
     "www.immobilo.de 200": 15,
@@ -30,9 +30,7 @@
     "html.duckduckgo.com 202": 5,
     "www.immobilienscout24.de 401": 24
    },
-   "notes": [
-    "ImmoScout24 (Apify): 13 annunci nuovi, 2 nei CAP"
-   ]
+   "notes": []
   }
  },
  "profiles": {
@@ -123,7 +121,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -291,7 +289,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:57:35+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -347,7 +345,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:03:55+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -407,6 +405,62 @@
    "active": true
   },
   {
+   "id": "ka-3592719145",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/fotostudio-arbeitsplatz-schreibtisch-berlin-prenzlauer-berg/3592719145-277-3491",
+   "source": "Kleinanzeigen",
+   "title": "Fotostudio 100 m² con altezza 4 m a Prenzlauer Berg",
+   "profile": "pole",
+   "kind": "Studio",
+   "title_original": "Fotostudio Arbeitsplatz/ Schreibtisch Berlin Prenzlauer Berg",
+   "postal_code": "10437",
+   "district": "Prenzlauer Berg",
+   "address": "Stubbenkammer Str. 13, 10437 Pankow - Prenzlauer Berg",
+   "area_m2": 100.0,
+   "rent_eur": 350.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 350.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 3.5,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": 4.0,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/86/86fe52c7-4a8b-4e21-a0e0-3b3c82d65dd7?rule=$_59.AUTO",
+   "description": "Fotostudio Arbeitsplatz/ Schreibtisch Berlin Prenzlauer Berg | Fotostudio 100 qm Deckenhöhe 4 m Prenzlauer Berg, Helmholzplatz Schreibtisch + Studionutzung Miete: 350 Euro im Monat 250 Euro nur Schreibtisch |  Fotostudio 100 qm Deckenhöhe 4 m Prenzlauer Berg, Helmholzplatz Schreibtisch... 100 m² 350 € Von Privat | 350 € | Beschreibung Fotostudio 100 qm Deckenhöhe 4 m Prenzlauer Berg, Helmholzplatz Schreibtisch + Studionutzung Miete: 350 Euro im Monat 250 Euro nur Schreibtisch",
+   "lat": 52.544519531249996,
+   "lng": 13.422027343749999,
+   "location_precise": false,
+   "score": 68,
+   "verdict": "buono",
+   "summary": "Spazio di 100 m² con altezza 4 m a Prenzlauer Berg, affitto molto basso (350 €/mese). Ideale per attività che richiedono ampi volumi, ma mancano informazioni su piano, isolamento acustico e possibilità di installare pali.",
+   "pros": [
+    "Altezza soffitto 4 m eccellente",
+    "Affitto molto inferiore al budget",
+    "Superficie adeguata (100 m²)",
+    "Posizione centrale in Prenzlauer Berg"
+   ],
+   "cons": [
+    "Nessuna indicazione sul piano o presenza di cortile interno",
+    "Ignoto se l'uso sportivo è consentito o richiede cambio d'uso",
+    "Assenza di info su servizi igienici, spogliatoi o docce",
+    "Possibili limitazioni acustiche (sotto/ sopra appartamenti)"
+   ],
+   "questions_de": [
+    "Ist das Objekt im Erdgeschoss oder in einem separaten Gewerbehof?",
+    "Gibt es eine Schallschutzisolierung, insbesondere für laute Musik und Sprünge?",
+    "Sind Sanitäranlagen (WC, Umkleide, Dusche) vorhanden oder nachrüstbar?",
+    "Ist die Nutzung als Sport- bzw. Pole‑Fitnessstudio ohne Genehmigung möglich?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich sehr für das Fotostudio mit 100 m² und 4 m Deckenhöhe in Prenzlauer Berg. Könnten Sie mir bitte weitere Details zur Etage, Schallschutz, Sanitäranlagen und zur Genehmigung für eine Nutzung als Pole‑Fitnessstudio mitteilen? Ich würde das Objekt gern besichtigen. Vielen Dank!\\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-07T17:03:22+00:00",
+   "last_seen": "2026-12-07T17:03:22+00:00",
+   "active": true
+  },
+  {
    "id": "iw-e4c876d9-9651-4d0f-bf6e-93601cc1bc44",
    "url": "https://www.immowelt.de/expose/e4c876d9-9651-4d0f-bf6e-93601cc1bc44",
    "source": "Immowelt",
@@ -459,7 +513,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:04:41+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -515,7 +569,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -627,7 +681,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:09:13+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:09+00:00",
    "active": true
   },
   {
@@ -683,7 +737,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:04:26+00:00",
    "active": true
   },
   {
@@ -739,7 +793,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:09+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:04:47+00:00",
    "active": true
   },
   {
@@ -795,7 +849,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:05:21+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -851,7 +905,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:08:14+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -963,7 +1017,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:54:40+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -1019,7 +1073,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:03:36+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -1075,7 +1129,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:05:28+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -1131,7 +1185,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:29+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -1187,7 +1241,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -1299,7 +1353,63 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:28:52+00:00",
-   "last_seen": "2026-12-06T23:25:40+00:00",
+   "last_seen": "2026-12-07T17:04:05+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3593016127",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/gewerbeflaeche-reinhardtstrasse-10-10117-berlin-mitte/3593016127-277-3520",
+   "source": "Kleinanzeigen",
+   "title": "Spazio commerciale 135 m² in Reinhardtstraße 10, 10117 Berlin",
+   "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": "GEWERBEFLÄCHE - REINHARDTSTRASSE 10 - 10117 BERLIN MITTE",
+   "postal_code": "10117",
+   "district": "Mitte",
+   "address": "Reinhardtstraße 10",
+   "area_m2": 135.0,
+   "rent_eur": 3500.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 3500.0,
+   "service_charges_eur": 350.0,
+   "rent_warm_eur": 3850.0,
+   "vat_extra": true,
+   "price_per_m2": 25.9,
+   "available_from": null,
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1d/1d4d238f-c90b-45e7-b437-1ba2c9771ffd?rule=$_59.AUTO",
+   "description": "GEWERBEFLÄCHE - REINHARDTSTRASSE 10 - 10117 BERLIN MITTE | Zur Vermietung steht eine attraktive und vielseitig nutzbare Gewerbefläche in zentraler Lage von Berlin-Mitte, nur wenige Schritte von Friedrichstraße, Regierungsviertel und Hauptbahnhof entfernt. Die ca. 135 m² große Einheit erstreckt sich über ... |  Zur Vermietung steht eine attraktive und vielseitig nutzbare Gewerbefläche in zentraler Lage von... 135 m² 3.500 € Von Privat | 3.500 € | Beschreibung Zur Vermietung steht eine attraktive und vielseitig nutzbare Gewerbefläche in zentraler Lage von Berlin-Mitte, nur wenige Schritte von Friedrichstraße, Regierungsviertel und Hauptbahnhof entfernt. Die ca. 135 m² große Einheit erstreckt sich über das Erdgeschoss und einen oberen Bereich, die durch eine innenliegende Treppe verbunden sind. Der großzügige Eingangsbereich bietet einen repräsentativen Empfang für Kunden, Gäste oder Mitarbeitende. Aufteilung: Erdgeschoss: - Großer, einladender Eingangsbereich - Zwei Räume verbunden durch einen offenen Rundbogen - Kleine Abstellkammer - Innenliegende Treppe zum oberen Bereich Obergeschoss: - Küchenzeile - Drei weitere Räume - WC Die Fläche eignet sich ideal als Büro, Praxis, Agentur, Kanzlei, Studio, Showroom oder Dienstleistungsfläche. Adresse: Reinhardtstraße 10, 10117 Berlin Fläche: ca. 135 m² Lage: Berlin-Mitte / zentrale Innenstadtlage Boden und Wände befinden sich derzeit im Zustand des Vormieters. Die individuelle Ausgestaltung wird bei Anmietung gemeinsam abgestimmt. Preisliche Gestaltung: Kaltmiete 3.500,-€ Betriebskostenvorauszahlung: 350,-€ Gewerblich + 19 % Wir beabsichtigen eine langfristige Vermietung. Für Fragen stehen wir gerne zur Verfügung.",
+   "lat": 52.5238803,
+   "lng": 13.3861789,
+   "location_precise": true,
+   "score": 65,
+   "verdict": "buono",
+   "summary": "Locale di 135 m² al piano terra in zona centrale di Mitte, con affitto freddo di 3.500 €, ma mancano informazioni sull’altezza del soffitto e sulla presenza di colonne o pavimentazione adatta al pole dance.",
+   "pros": [
+    "Posizione centrale a pochi passi da Friedrichstraße",
+    "Spazio ampio (135 m²) superiore al minimo richiesto",
+    "Piano terra, ideale per attività rumorose",
+    "Possibilità di personalizzare gli interni"
+   ],
+   "cons": [
+    "Altezza del soffitto non specificata (critica per pole dance)",
+    "Nessuna indicazione su colonne o struttura portante",
+    "Servizi igienici e doccia non descritti in dettaglio",
+    "Possibile necessità di cambio destinazione d'uso"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Erdgeschoss?",
+    "Gibt es tragende Decken oder können freistehende Pole installiert werden?",
+    "Sind im Raum Stützen/​Säulen, die den freien Platz einschränken?",
+    "Sind WC und Dusche bereits vorhanden bzw. leicht nachrüstbar?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Gewerbefläche in der Reinhardtstraße 10, 10117 Berlin. Könnten wir einen Besichtigungstermin vereinbaren, um Details wie Deckenhöhe, Tragfähigkeit und sanitäre Einrichtungen zu besprechen?\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-07T17:05:09+00:00",
+   "last_seen": "2026-12-07T17:05:09+00:00",
    "active": true
   },
   {
@@ -1578,7 +1688,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:52:29+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -1633,7 +1743,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:55:02+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -1689,7 +1799,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:06:36+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -1745,7 +1855,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -1801,7 +1911,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -1856,7 +1966,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -2080,7 +2190,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:50:19+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -2136,7 +2246,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:51:02+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -2192,7 +2302,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:55:23+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -2248,7 +2358,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:03:14+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -2304,7 +2414,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -2360,7 +2470,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -2416,7 +2526,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -2472,7 +2582,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -2527,7 +2637,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:37+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -2583,7 +2693,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -2639,7 +2749,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T13:18:36+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:09+00:00",
    "active": true
   },
   {
@@ -2750,7 +2860,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T09:15:15+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -2806,7 +2916,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:29:13+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:04:26+00:00",
    "active": true
   },
   {
@@ -2862,7 +2972,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T19:48:30+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -2974,7 +3084,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:04:16+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -3030,7 +3140,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:03:04+00:00",
-   "last_seen": "2026-12-06T23:25:40+00:00",
+   "last_seen": "2026-12-07T17:04:47+00:00",
    "active": true
   },
   {
@@ -3086,7 +3196,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:50:40+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -3141,7 +3251,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:05:02+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -3196,7 +3306,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -3251,7 +3361,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -3305,7 +3415,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -3359,7 +3469,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -3414,7 +3524,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -3469,7 +3579,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T13:41:12+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:04:47+00:00",
    "active": true
   },
   {
@@ -3635,7 +3745,62 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T23:26:45+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
+   "active": true
+  },
+  {
+   "id": "imo-H9F6JR",
+   "url": "https://www.immobilo.de/immobilien/repraesentativer-bueroraum-altbau-friedrichshain-top-lage-am-ostbahnhof-H9F6JR",
+   "source": "immowelt.de (via immobilo)",
+   "title": "Spazio ufficio rappresentativo in Altbau a Friedrichshain",
+   "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": "Repräsentativer Büroraum Altbau Friedrichshain – Top Lage am Ostbahnhof,",
+   "postal_code": "10243",
+   "district": "Friedrichshain",
+   "address": null,
+   "area_m2": 60.0,
+   "rent_eur": 1550.0,
+   "rent_type": "warm",
+   "rent_cold_eur": null,
+   "service_charges_eur": null,
+   "rent_warm_eur": 1550.0,
+   "vat_extra": null,
+   "price_per_m2": 25.8,
+   "available_from": "Sofort",
+   "floor": "piano terra / seminterrato",
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://cmcdn.de/img-service/gw613EJG_OCdAHicWKCYOHCjFM4vP5tBCAYpbIw0W_dgdrHHVd8MxJWbFWOBqmtZZog3TKDIqxfII0kV2ZQb7dKkrA5R1fiC0rwfu0z12PzAe_oWsRaHK3AqNkecdHu30mm4_jCqWy4ETe3qLlfr6wwhXTsPzSZlLBFxibqFDZ2s14b5fcKwgbpp1nopV4--U;safescale=543x407,crop=543x407",
+   "description": "Top Premium Neu 1/10 Repräsentativer Büroraum Altbau Friedrichshain – Top Lage am Ostbahnhof, Merken Anzeige melden Quelle: www.immowelt.de 1.550,00 € Warmmiete 10243 Berlin Immobilientyp: Praxis, Praxishaus, Praxisfläche, Büro/Praxis, Bürogebäude, Bürofläche (Objekt-Nr.: 224171 EF) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: Erdgeschoss / Raum 2 ***Flexible Konditionen*** Mindestlaufzeit: 1 Monat Kündigungsfrist: 2 Wochen zum Monatsende Verfügbar ab: Sofort Möbliert: Nein ... ACHTUNG: Die hier angegebene Fläche von 60qm, entspricht der kalkulatorischen Gesamtfläche inkl. der gemeinsam genutzten Gemeinschaftsflächen (ggf. Küche + Toiletten). Die reine Arbeitsfläche des hier angebotenen Büros beträgt 40qm. Repräsentative Bürofläche direkt am Ostbahnhof im Souterrain und Erdgeschoss im schönen Altbau zu vermieten. Zur Vermietung steht im Erdgeschoss der Raum 2 mit 40,16 m² und einer Nebenfläche (Küche, Flur und Toiletten) von 45 m², sowie im Souterrain der Doppelraum 1 mit 29,12 m² und 23,50 m² (=52,62 m²) und der Nebenflächen von 47,12 m². Der Mietpreis der Fläche im Souterrain beträgt 2.100 € (Netto) inkl. sämtlicher Nebenkosten (Strom, Wasser, Heizung). Die Fläche im EG beläuft sich auf einen Mietpreis von 1. [Mehr anzeigen] [Weniger anzeigen] | Warmmiete",
+   "lat": 52.51499609375,
+   "lng": 13.43390625,
+   "location_precise": false,
+   "score": 35,
+   "verdict": "no",
+   "summary": "Ufficio in Altbau di 60 m² con affitto 1.550 €/mese, ma troppo piccolo, altezza soffitto non indicata e non adatto a studio di pole dance.",
+   "pros": [
+    "Posizione centrale vicino Ostbahnhof",
+    "Affitto entro budget",
+    "Spazio in edificio storico"
+   ],
+   "cons": [
+    "Superficie 60 m² < minimo richiesto 70 m²",
+    "Altezza soffitto non specificata (probabile < 2,80 m)",
+    "Presenza di cucina/toilette comuni, non spazio aperto",
+    "Possibile piano seminterrato, rumore verso abitazioni"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Erdgeschoss?",
+    "Gibt es tragende Decken oder kann man freistehende Pole installieren?",
+    "Wie ist die Schalldämmung gegenüber den darüberliegenden Wohnungen?",
+    "Sind Umkleideräume und Duschen vorhanden?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für den angebotenen Büroraum im Erdgeschoss in Friedrichshain. Könnten Sie mir bitte weitere Details zur Deckenhöhe, Tragfähigkeit und vorhandenen Sanitäranlagen mitteilen? Ich würde den Raum gern besichtigen.\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-07T17:05:52+00:00",
+   "last_seen": "2026-12-07T17:05:52+00:00",
    "active": true
   },
   {
@@ -3743,7 +3908,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -4020,7 +4185,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T23:25:40+00:00",
+   "last_seen": "2026-12-07T17:02:40+00:00",
    "active": true
   },
   {
@@ -4075,7 +4240,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:04:26+00:00",
    "active": true
   },
   {
@@ -4131,7 +4296,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:04:47+00:00",
    "active": true
   },
   {
@@ -4187,7 +4352,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:04:26+00:00",
    "active": true
   },
   {
@@ -4298,7 +4463,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:55:47+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:04:47+00:00",
    "active": true
   },
   {
@@ -4354,7 +4519,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:30+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:04:47+00:00",
    "active": true
   },
   {
@@ -4410,7 +4575,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:56:52+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:09+00:00",
    "active": true
   },
   {
@@ -4522,7 +4687,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:59:22+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:09+00:00",
    "active": true
   },
   {
@@ -4578,7 +4743,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:59:43+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:09+00:00",
    "active": true
   },
   {
@@ -4634,7 +4799,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:00:04+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:09+00:00",
    "active": true
   },
   {
@@ -4690,7 +4855,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:04:59+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -4745,7 +4910,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:05:43+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -4800,7 +4965,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:04+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -4856,7 +5021,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:26+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -4911,7 +5076,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:06:47+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -5189,7 +5354,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T10:24:18+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -5301,7 +5466,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:52:07+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -5355,7 +5520,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:52:51+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -5410,7 +5575,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:53:12+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -5466,7 +5631,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:53:34+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -5519,7 +5684,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:54:18+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -5573,7 +5738,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:03:58+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -5628,7 +5793,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:04:19+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -5683,7 +5848,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:06:11+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -5738,7 +5903,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:06:57+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -5793,7 +5958,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:07:19+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -5848,7 +6013,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:07:41+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -5903,7 +6068,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -5958,7 +6123,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6014,7 +6179,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:26+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6070,7 +6235,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:27+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6126,7 +6291,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:31+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6180,7 +6345,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6235,7 +6400,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6289,7 +6454,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6345,7 +6510,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6400,7 +6565,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6446,7 +6611,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6501,7 +6666,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6555,7 +6720,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6610,7 +6775,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6665,7 +6830,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6721,7 +6886,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:35+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6831,7 +6996,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6887,7 +7052,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -6999,7 +7164,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:52+00:00",
    "active": true
   },
   {
@@ -7054,7 +7219,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -7108,7 +7273,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -7163,7 +7328,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -7217,7 +7382,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -7272,7 +7437,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -7328,7 +7493,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -7595,7 +7760,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T09:14:54+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -7707,7 +7872,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T19:48:08+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -7987,7 +8152,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-05T14:25:22+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -8043,7 +8208,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-05T14:25:43+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -8099,7 +8264,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:29:35+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:04:26+00:00",
    "active": true
   },
   {
@@ -8154,7 +8319,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:30:18+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -8378,7 +8543,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T23:26:23+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:04:26+00:00",
    "active": true
   },
   {
@@ -8490,7 +8655,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-01T07:45:44+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:09+00:00",
    "active": true
   },
   {
@@ -8543,7 +8708,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -8654,7 +8819,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -8764,7 +8929,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -8875,7 +9040,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T11:51:45+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -8931,7 +9096,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T23:26:01+00:00",
-   "last_seen": "2026-12-06T23:26:01+00:00",
+   "last_seen": "2026-12-07T17:04:26+00:00",
    "active": true
   },
   {
@@ -8987,7 +9152,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:04:05+00:00",
    "active": true
   },
   {
@@ -9098,7 +9263,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T22:07:09+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -9154,7 +9319,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T09:04:07+00:00",
-   "last_seen": "2026-12-06T23:25:40+00:00",
+   "last_seen": "2026-12-07T17:03:44+00:00",
    "active": true
   },
   {
@@ -9208,7 +9373,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T10:24:40+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -9263,7 +9428,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:02+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -9318,7 +9483,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -9372,7 +9537,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -9426,7 +9591,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -9590,7 +9755,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-04T19:47:46+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -9866,7 +10031,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-05T23:19:38+00:00",
-   "last_seen": "2026-12-06T23:25:40+00:00",
+   "last_seen": "2026-12-07T17:04:05+00:00",
    "active": true
   },
   {
@@ -9922,7 +10087,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:29:56+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:04:26+00:00",
    "active": true
   },
   {
@@ -9977,7 +10142,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:31:00+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:52+00:00",
    "active": true
   },
   {
@@ -10189,7 +10354,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -10276,7 +10441,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:04:47+00:00",
    "active": true
   },
   {
@@ -10373,7 +10538,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-11-30T21:55:26+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:04:47+00:00",
    "active": true
   },
   {
@@ -10639,7 +10804,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-02T22:07:51+00:00",
-   "last_seen": "2026-12-06T23:26:23+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -10684,7 +10849,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T12:05:49+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
@@ -10821,7 +10986,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-03T13:53:49+00:00",
-   "last_seen": "2026-12-06T23:25:40+00:00",
+   "last_seen": "2026-12-07T17:04:05+00:00",
    "active": true
   },
   {
@@ -11041,7 +11206,7 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:28:30+00:00",
-   "last_seen": "2026-12-06T23:25:40+00:00",
+   "last_seen": "2026-12-07T17:04:05+00:00",
    "active": true
   },
   {
@@ -11082,7 +11247,305 @@
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 2,
    "first_seen": "2026-12-06T14:30:39+00:00",
-   "last_seen": "2026-12-06T23:26:45+00:00",
+   "last_seen": "2026-12-07T17:05:52+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3592863617",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/desk-available-in-art-studio-workshop-space-jan-1/3592863617-277-3352",
+   "source": "Kleinanzeigen",
+   "title": "Desk available in art studio/workshop space Jan 1",
+   "profile": "pole",
+   "kind": "Studio",
+   "title_original": "Desk available in art studio/workshop space Jan 1",
+   "postal_code": "10245",
+   "district": "Friedrichshain",
+   "address": "Boxhagener Straße 110, 10245 Friedrichshain-Kreuzberg - Friedrichshain",
+   "area_m2": null,
+   "rent_eur": 300.0,
+   "rent_type": null,
+   "rent_cold_eur": 300.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": null,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0a/0a393209-ce93-422f-9f7b-73e8d0e2dee2?rule=$_59.AUTO",
+   "description": "Desk available in art studio/workshop space Jan 1 | My art studio and co-working space has a desk free to share with two other artists and myself starting January 1st! If you are a creative looking for a home away from home to work on your projects or have a space to host a workshop, private event... |  My art studio and co-working space has a desk free to share with two other artists and myself... 300 € Von Privat | 300 € | Art Mieten | Verfügbar ab Januar 2027 | Beschreibung My art studio and co-working space has a desk free to share with two other artists and myself starting January 1st! If you are a creative looking for a home away from home to work on your projects or have a space to host a workshop, private event or an art exhibition, then this studio may be perfect for you! - Location in the heart of Friedrichshain near Boxi - Tram stops within 5 minute walk - Short or long term contract (no deposit) • Access to front room to teach workshops, host events, exhibitions etc. • Kitchen and bathroom in back • Access to use large courtyard in back - 300€ per month Send me a message if you are interested in more details and want to visit the space. :)",
+   "lat": 52.501671875,
+   "lng": 13.4644921875,
+   "location_precise": false,
+   "score": 0,
+   "verdict": "no",
+   "summary": "",
+   "pros": [],
+   "cons": [],
+   "questions_de": [],
+   "contact_message_de": "",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-07T17:03:00+00:00",
+   "last_seen": "2026-12-07T17:03:00+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3592662040",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/helles-studio-fuer-2-3-kreative-im-daz-an-der-spree-berlin-mitte/3592662040-277-3521",
+   "source": "Kleinanzeigen",
+   "title": "Studio luminoso per 2-3 creativi al DAZ, Berlin-Mitte",
+   "profile": "pole",
+   "kind": "Studio",
+   "title_original": "Helles Studio für 2-3 Kreative im DAZ an der Spree, Berlin-Mitte",
+   "postal_code": "10179",
+   "district": "Mitte",
+   "address": "Wilhelmine-Gemberg-Weg, 10179 Berlin - Mitte",
+   "area_m2": null,
+   "rent_eur": 299.0,
+   "rent_type": "warm",
+   "rent_cold_eur": null,
+   "service_charges_eur": null,
+   "rent_warm_eur": 299.0,
+   "vat_extra": null,
+   "price_per_m2": null,
+   "available_from": "Sofort",
+   "floor": "2° piano",
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0d569b10-6239-4109-805e-0ede668b62fc?rule=$_59.AUTO",
+   "description": "Helles Studio für 2-3 Kreative im DAZ an der Spree, Berlin-Mitte | (Objekt-Nr.: 227512 Y) Objektkategorie: Schreibtischplatz Titel des Angebots: studio space for 2-3 creatives Beschreibung: we are offering space in our open creative studio. currently we are graphic designers, architects, photographer and publishe... |  (Objekt-Nr.: 227512 Y) Objektkategorie: Schreibtischplatz Titel des Angebots: studio space for 2-3... 4 m² 299 € Bürosuche sharednc.com | 299 € | Beschreibung (Objekt-Nr.: 227512 Y) Objektkategorie: Schreibtischplatz Titel des Angebots: studio space for 2-3 creatives Beschreibung: we are offering space in our open creative studio. currently we are graphic designers, architects, photographer and publisher of a magazine. a beautiful office at DAZ at river spree. we are on the second floor with 210 sqm total. **Flexible Konditionen** Mindestlaufzeit: 2 Monate Kündigungsfrist: 2 Monate zum Monatsende Verfügbar ab: Sofort Achtung: Die hier angegebene Fläche von 4qm entspricht der rein theoretischen Fläche, die ein einzelner Arbeitsplatz in etwa in Anspruch nimmt. very comfortable. no background noise, no boring hinterhof. very lightful. Einen Termin zur Besichtigung vereinbaren Sie am einfachsten direkt über unsere Online-Plattform https://www.shareDnC.com. Folgen Sie einfach dem unten stehenden Link, um weitere Informationen zum Angebot zu erhalten. Über den gelben Button \"Anbieter kontaktieren\" können Sie mit dem Vermieter in Kontakt treten. Link zum Angebot: https://www.sharednc.com/de/berlin/mitte-arbeitsplatz-227512 shareDnC ist Deutschlands führende Plattform für flexible Büros, Coworking und Shared Offices. Auf https://www.sharednc.com findest du das passende Büro für dein Business. Die größte Auswahl an flexiblen Büros, Coworking Spaces oder Bürogemeinschaften - vom einzelnen Schreibtischplatz bis zum kompletten Büro. Alle Büros 100% provisionsfrei, mit All-in-Mieten, sofort verfügbar und mit flexiblen Vertragslaufzeiten! # Ausstattung Ausstattungsmerkmale: - W-LAN - Reinigung - Drucker/Kopierer - Firmenschild - Postadresse - Möbliert - Barrierefrei - Küche - Parkplatz - Warmmiete: 299,00 € - Bürofläche: ca. 4 m² # Lagebeschreibung noch nicht ausgefüllt Anbieter-Objekt-ID: 227512 Y (function(){const displayAdBackwardsCompatible = false; const opts = {}; opts.markdownSourceElementId = \"viewad-description-text\"; opts.postProcessParagraphs = displayAdBackwardsCompatible; window.adMarkdownViewer?.render(opts); })();",
+   "lat": 52.51164453125,
+   "lng": 13.41555078125,
+   "location_precise": false,
+   "score": 0,
+   "verdict": "no",
+   "summary": "L'annuncio propone un posto di lavoro condiviso di 4 m² al secondo piano, non adatto a uno studio di pole dance.",
+   "pros": [
+    "Prezzo molto basso",
+    "Disponibilità immediata",
+    "Spazio condiviso con servizi"
+   ],
+   "cons": [
+    "Superficie troppo piccola (4 m²)",
+    "Altezza soffitto non indicata, probabilmente insufficiente",
+    "Situato al 2° piano, non ideale per rumori",
+    "Destinazione d'uso ufficio, non sport/fitness"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe in diesem Raum?",
+    "Ist eine Umnutzung zu Sport/Freizeit möglich?",
+    "Gibt es eine Möglichkeit, den Raum im Erdgeschoss oder mit Zugang zu einem Hinterhof zu erhalten?",
+    "Sind die 299 € Warmmiete inklusive aller Nebenkosten?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für das angebotene Studio am DAZ und würde gern einen Besichtigungstermin vereinbaren, um zu prüfen, ob es für ein Pole‑Dance‑Studio geeignet ist.\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-07T17:03:44+00:00",
+   "last_seen": "2026-12-07T17:03:44+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3592660516",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/kreative-schreibtischplaetze-im-studio-prenzlauer-berg-24-7-zugriff/3592660516-277-3490",
+   "source": "Kleinanzeigen",
+   "title": "Spazi di lavoro condiviso a Prenzlauer Berg – 24/7",
+   "profile": "pole",
+   "kind": "Studio",
+   "title_original": "Kreative Schreibtischplätze im Studio Prenzlauer Berg – 24/7 Zugriff",
+   "postal_code": "10439",
+   "district": "Prenzlauer Berg",
+   "address": "Kanzowstraße, 10439 Pankow - Prenzlauer Berg",
+   "area_m2": null,
+   "rent_eur": 196.0,
+   "rent_type": "warm",
+   "rent_cold_eur": null,
+   "service_charges_eur": null,
+   "rent_warm_eur": 196.0,
+   "vat_extra": null,
+   "price_per_m2": null,
+   "available_from": "Sofort",
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f0/f09295f6-71e5-4341-8fdb-2c08909b60f5?rule=$_59.AUTO",
+   "description": "Kreative Schreibtischplätze im Studio Prenzlauer Berg – 24/7 Zugriff | (Objekt-Nr.: 219763 DH) Objektkategorie: Schreibtischplatz Titel des Angebots: Schreibtischplätze Flexible Konditionen Mindestlaufzeit: 3 Monate Kündigungsfrist: 30 Tage zum Monatsende Verfügbar ab: Sofort Achtung: Die hier angegebene Fläche von 4... |  (Objekt-Nr.: 219763 DH) Objektkategorie: Schreibtischplatz Titel des Angebots:... 4 m² 196 € Bürosuche sharednc.com | 196 € | Beschreibung (Objekt-Nr.: 219763 DH) Objektkategorie: Schreibtischplatz Titel des Angebots: Schreibtischplätze **Flexible Konditionen** Mindestlaufzeit: 3 Monate Kündigungsfrist: 30 Tage zum Monatsende Verfügbar ab: Sofort Achtung: Die hier angegebene Fläche von 4qm entspricht der rein theoretischen Fläche, die ein einzelner Arbeitsplatz in etwa in Anspruch nimmt. We offer a single space desk to join our creative studio. Currently we are 3 german Freelancers-Writers working in the film- and ad-industry, plus a back-office with a super-soundproof sound-studio. The rent incl. your desk and super fast wifi. The studio offers a fridge, coffee-machine and a relaxed environment, set in the heart of P-Berg between Helmholzplatz and S-Bahn Prenzlauer Allee. It's a place you can use 24/7. If you also work freelance and creatively, looking for a designated space to work and would like to join us, please reach out and get in touch. Minimum rent is 3 months. Einen Termin zur Besichtigung vereinbaren Sie am einfachsten direkt über unsere Online-Plattform https://www.shareDnC.com. Folgen Sie einfach dem unten stehenden Link, um weitere Informationen zum Angebot zu erhalten. Über den gelben Button \"Anbieter kontaktieren\" können Sie mit dem Vermieter in Kontakt treten. Link zum Angebot: https://www.sharednc.com/de/berlin/WRITERS-DESK-IN-STUDIO-PRENZLAUER-BERG-KANZOWSTRASSE%29 shareDnC ist Deutschlands führende Plattform für flexible Büros, Coworking und Shared Offices. Auf https://www.sharednc.com findest du das passende Büro für dein Business. Die größte Auswahl an flexiblen Büros, Coworking Spaces oder Bürogemeinschaften - vom einzelnen Schreibtischplatz bis zum kompletten Büro. Alle Büros 100% provisionsfrei, mit All-in-Mieten, sofort verfügbar und mit flexiblen Vertragslaufzeiten! # Ausstattung KÜHLSCHRANK & TEEKÜCHE VORHANDEN Ausstattungsmerkmale: - W-LAN - 24/7 - Postadresse - Möbliert - Warmmiete: 196,00 € - Bürofläche: ca. 4 m² # Lagebeschreibung noch nicht ausgefüllt Anbieter-Objekt-ID: 219763 DH (function(){const displa",
+   "lat": 52.55332421875,
+   "lng": 13.413265625,
+   "location_precise": false,
+   "score": 0,
+   "verdict": "no",
+   "summary": "Offerta di scrivanie condivise in uno studio, non un locale commerciale adatto a un pole dance studio.",
+   "pros": [
+    "Prezzo molto basso",
+    "Accesso 24/7",
+    "Posizione centrale a Prenzlauer Berg"
+   ],
+   "cons": [
+    "Superficie molto piccola (4 m²)",
+    "Nessuna informazione su altezza soffitto o spazi aperti",
+    "Uso non compatibile con attività sportiva",
+    "Non è un locale commerciale ma un coworking"
+   ],
+   "questions_de": [
+    "Wie groß ist die tatsächlich verfügbare Fläche des gesamten Studios?",
+    "Gibt es die Möglichkeit, den Raum für sportliche Aktivitäten umzunutzen?",
+    "Wie hoch ist die Deckenhöhe im gesamten Raum?",
+    "Sind Nebenkosten bereits in der Warmmiete enthalten?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für Ihr Angebot und würde gerne einen Besichtigungstermin vereinbaren, um zu prüfen, ob der Raum für unser Pole‑Dance‑Studio geeignet ist. Mit freundlichen Grüßen, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-07T17:04:05+00:00",
+   "last_seen": "2026-12-07T17:04:05+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3592661280",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/4er-bueroinsel-im-loft-berlin-mitte-24-7-zugang-kaffee-flatrate/3592661280-277-3504",
+   "source": "Kleinanzeigen",
+   "title": "Co‑Working Space con 4 postazioni in Loft a Berlin-Mitte",
+   "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": "4er-Büroinsel im Loft Berlin-Mitte: 24/7 Zugang, Kaffee-Flatrate",
+   "postal_code": "10115",
+   "district": "Mitte",
+   "address": "Chausseestraße, 10115 Mitte - Wedding",
+   "area_m2": null,
+   "rent_eur": 1980.0,
+   "rent_type": "warm",
+   "rent_cold_eur": null,
+   "service_charges_eur": null,
+   "rent_warm_eur": 1980.0,
+   "vat_extra": null,
+   "price_per_m2": null,
+   "available_from": "Sofort",
+   "floor": "3° Hinterhof",
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d6/d6cb958f-364c-4e83-9ee1-d90c23144256?rule=$_59.AUTO",
+   "description": "4er-Büroinsel im Loft Berlin-Mitte: 24/7 Zugang, Kaffee-Flatrate | (Objekt-Nr.: 219196 EX) Objektkategorie: Schreibtischplatz Titel des Angebots: BÜROINSEL (4 Arbeitsplätze) Beschreibung: Schreibtischinsel mit 4 voll ausgestatteten Arbeitsplätzen (Maße ca. 4,20 x 1,10), Container, ergo. Stuhl (VITRA), 2 abschließ... |  (Objekt-Nr.: 219196 EX) Objektkategorie: Schreibtischplatz Titel des Angebots: BÜROINSEL (4... 4 m² 1.980 € Bürosuche sharednc.com | 1.980 € | Beschreibung (Objekt-Nr.: 219196 EX) Objektkategorie: Schreibtischplatz Titel des Angebots: BÜROINSEL (4 Arbeitsplätze) Beschreibung: Schreibtischinsel mit 4 voll ausgestatteten Arbeitsplätzen (Maße ca. 4,20 x 1,10), Container, ergo. Stuhl (VITRA), 2 abschließbare Schränke, Telefon auf Anfrage, Drucker-Nutzung, WLAN/LAN, Besprechungsraum zur Mitbenutzung, Küche (Mikrowelle), Getränke (Kaffee, Tee, Wasser) **Flexible Konditionen** Mindestlaufzeit: 6 Monate Kündigungsfrist: 3 Monate zum Monatsende Verfügbar ab: Sofort Achtung: Die hier angegebene Fläche von 4qm entspricht der rein theoretischen Fläche, die ein einzelner Arbeitsplatz in etwa in Anspruch nimmt. Super Gelegenheit: Wir haben wieder eine Schreibtischinsel mit vier Arbeitsplätzen in unserem schönen Co-Workingspace in einem ruhigen Loftgebäude im Hinterhof in Berlin-Mitte frei! Insgesamt verfügt der offene Co-Workingspace über acht Arbeitsplätze, einen gemütlichen Besprechungs- bzw. Workshopraum mit 6 Plätzen (Whiteboard, Flipchart, Monitor, Apple-TV/Airplay) sowie eine kleine Kaffee-/Tee-Küche. Top Lage: - U-Bahnhof Schwartzkopffstraße (U6) direkt vor der Tür, - 10 Minuten zu Fuß zum Hauptbahnhof, - Sehr ruhig im 3. Hinterhof, - Einkaufsmöglichkeiten und zahlreiche Restaurants. Ideal für: - Kleine Beratungsfirmen, - Kommunikations- oder Marketingagenturen, - Unternehmensberatung, - Steuerkanzlei. Ihr bekommt: - nette Co-WorkerInnen aus der Kommunikations- und Berater-Branche, - Arbeitsplatz jeweils mit Schreibtischcontainer, - ergonomischer Schreibtischstuhl (Vitra), - Regalfläche und abschließbare Schränke, - Farblaser-Drucker im Netzwerk, - Besprechungsraum zur Nutzung nach Absprache/Reservierung, - Kaffee-/Teeküche mit Kühlschrank, Mikrowelle, Siebträger-Espressomaschine, Wasserkocher, Geschirrspülmaschine - Getränkeflatrate inklusive (Wasser, Kaffee, Tee) - Reinigung inkl. - Schlüssel für flexiblen Zugang (24/7) Leider ist die Vermietung nur an vorsteuerabzugsberechtigte Unternehmen bzw. Selbständige möglich. Einen Termin zur Besichtigung",
+   "lat": 52.52858203125,
+   "lng": 13.382766406250001,
+   "location_precise": false,
+   "score": 0,
+   "verdict": "no",
+   "summary": "Offerta di co‑working con 4 postazioni in un loft, non è un locale commerciale da affittare per uno studio di pole dance.",
+   "pros": [
+    "Posizione centrale a Mitte",
+    "Accesso 24/7",
+    "Cucina e caffè inclusi"
+   ],
+   "cons": [
+    "Superficie molto piccola (4 m²)",
+    "Spazio condiviso, non autonomo",
+    "Altezza soffitto non indicata, probabilmente insufficiente",
+    "Uso limitato a coworking, non adatto a attività sportiva"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Loft?",
+    "Ist eine Umnutzung zu Sport/Freizeit möglich?",
+    "Gibt es separate Sanitäranlagen für die Mieter?",
+    "Wie hoch sind die Nebenkosten, falls diese nicht in der Warmmiete enthalten sind?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für Ihr Loft‑Co‑Working‑Angebot in Berlin-Mitte und würde gerne einen Besichtigungstermin vereinbaren, um weitere Details zu klären.\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-07T17:04:26+00:00",
+   "last_seen": "2026-12-07T17:04:26+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3593138970",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/atelierplatz-nahe-rosenthaler-platzll/3593138970-277-9668",
+   "source": "Kleinanzeigen",
+   "title": "Atelierplatz vicino Rosenthaler Platz",
+   "profile": "pole",
+   "kind": "Atelier",
+   "title_original": "Atelierplatz nahe Rosenthaler Platzll",
+   "postal_code": "10115",
+   "district": "Mitte",
+   "address": "10115 Berlin - Mitte",
+   "area_m2": 13.0,
+   "rent_eur": 255.0,
+   "rent_type": null,
+   "rent_cold_eur": 255.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 19.6,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c8/c88ddf21-1c91-44a2-a2b7-b94d955a82ba?rule=$_59.AUTO",
+   "description": "Atelierplatz nahe Rosenthaler Platzll | Atelierplatz sehr zentral und trotzdem ruhig , für Maler oder andere kreative ab sofort frei |  Atelierplatz sehr zentral und trotzdem ruhig , für Maler oder andere kreative ab sofort frei 13 m² 255 € Von Privat | 255 € | Beschreibung Atelierplatz sehr zentral und trotzdem ruhig , für Maler oder andere kreative ab sofort frei",
+   "lat": 52.53284765625,
+   "lng": 13.39015703125,
+   "location_precise": false,
+   "score": 0,
+   "verdict": "no",
+   "summary": "L'annuncio propone un piccolo spazio di 13 m² per attività artistiche, non adatto a uno studio di pole dance.",
+   "pros": [
+    "Posizione centrale"
+   ],
+   "cons": [
+    "Superficie troppo piccola per le esigenze",
+    "Destinazione d'uso non specificata per sport",
+    "Altezza soffitto non indicata",
+    "Non rispetta i requisiti di prezzo e spazio"
+   ],
+   "questions_de": [],
+   "contact_message_de": "Sehr geehrte/r Anbieter/in,\nich interessiere mich für den Atelierplatz. Könnten Sie mir bitte weitere Details, insbesondere zur Raumhöhe und zur Möglichkeit einer Nutzung für Sportaktivitäten, mitteilen?\nMit freundlichen Grüßen,\n[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-07T17:04:47+00:00",
+   "last_seen": "2026-12-07T17:04:47+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3580574852",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/coworking-mit-hohen-decken-u-bahn-nah-berlin-mitte-fuer-teams-jeder-groesse-provisionsfrei/3580574852-277-3521",
+   "source": "Kleinanzeigen",
+   "title": "Coworking con alte soffitte a Berlin-Mitte",
+   "profile": "pole",
+   "kind": "Superficie commerciale",
+   "title_original": "Coworking mit hohen Decken, U-Bahn nah | Berlin-Mitte | für Teams jeder Größe | PROVISIONSFREI",
+   "postal_code": "10179",
+   "district": "Mitte",
+   "address": "10179 Berlin - Mitte",
+   "area_m2": 500.0,
+   "rent_eur": null,
+   "rent_type": null,
+   "rent_cold_eur": null,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": null,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/875ba1e2-4ee7-474c-adac-cf22aee4102f?rule=$_59.AUTO",
+   "description": "Coworking mit hohen Decken, U-Bahn nah | Berlin-Mitte | für Teams jeder Größe | PROVISIONSFREI | Mitten in Berlin-Mitte gelegen: großzügige Coworking-Flächen, ein Empfangsbereich und zwei Meetingräume. Lounge-Zonen mit Sofas und Sesseln sowie lange Teamtische bieten Platz für Austausch und Fokus. Große Fenster und hohe Decken bringen viel Tag... |  Mitten in Berlin-Mitte gelegen: großzügige Coworking-Flächen, ein Empfangsbereich und zwei... 3.500 m² VB My Office - Mein Büro | VB | Beschreibung Mitten in Berlin-Mitte gelegen: großzügige Coworking-Flächen, ein Empfangsbereich und zwei Meetingräume. Lounge-Zonen mit Sofas und Sesseln sowie lange Teamtische bieten Platz für Austausch und Fokus. Große Fenster und hohe Decken bringen viel Tageslicht, moderne Möbel, Teppich und Holzoptik-Böden schaffen eine ruhige, professionelle Arbeitsatmosphäre. Für Teams jeder Größe – provisionsfrei. # Ausstattung - Großzügige Coworking Fläche mit mehreren Arbeitsplätzen und langen Workbenches - Separater Empfangsbereich mit großer Theke und indirekter Beleuchtung - Mehrere Meetingräume mit Konferenztischen und Bestuhlung - Lounge Bereich mit Sitzgruppe und Beistelltischen - Hohe Decken mit sichtbarer Deckenstruktur und abgehängten Elementen - Große Fensterflächen für viel Tageslicht - Teilweise innenliegender Sichtschutz durch Rollos - Bodenbeläge Mix aus Holzoptik Parkett oder Dielen in den Arbeitsbereichen und textiler Bodenbelag Teppich in Meeting und Bürobereichen - Teilweise strapazierfähiger, dunkler Bodenbelag in Gemeinschaftsflächen - Wandflächen überwiegend glatt und hell gehalten - Akzentflächen und Raumteiler Elemente in Holz und Metalloptik - Beleuchtung mit abgehängten linearen Leuchten und Pendelleuchten über Arbeits und Meetingbereichen - Zusätzliche Arbeitsplatzleuchten auf den Tischen - Heizkörper unter den Fenstern sichtbar - Teilweise sichtbare Leitungsführung an den Wänden im Industrial Look - Präsentationsausstattung in Meetingräumen mit großem Display - Whiteboard in mindestens einem Meetingraum - Stauraum durch offene Regale und Einbauten in Gemeinschaftsbereichen - Garderobenständer in Gemeinschaftsbereichen - Begrünung durch mehrere große Pflanzen in den Arbeits und Aufenthaltsbereichen - **Viel Tageslicht durch große Fenster und hohe Decken** - **Mix aus Coworking, Meetingräumen, Empfang und Lounge für flexible Nutzung** - **Technisch gut ausgestattet mit Display und Whiteboard in Meetingbereichen** # Weitere Angaben - Verfügbar ab: sofort - Hinweis",
+   "lat": 52.5129296875,
+   "lng": 13.421867187499998,
+   "location_precise": false,
+   "score": 0,
+   "verdict": "no",
+   "summary": "L'annuncio è per uno spazio di coworking, non per un locale commerciale da affittare a uso studio di pole dance.",
+   "pros": [],
+   "cons": [
+    "Non è un'offerta di affitto per uso sportivo",
+    "Mancano dati su affitto, altezza soffitto, servizi specifici per studio"
+   ],
+   "questions_de": [],
+   "contact_message_de": "[Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 2,
+   "first_seen": "2026-12-07T17:05:30+00:00",
+   "last_seen": "2026-12-07T17:05:30+00:00",
    "active": true
   },
   {
