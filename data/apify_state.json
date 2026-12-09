@@ -1,7 +1,9 @@
 {
- "last_run": "2026-12-07T23:09:19.325131+00:00",
- "last_count": 80,
+ "last_run": "2026-12-09T07:49:21.631029+00:00",
+ "last_count": 53,
  "baseline_urls": [
+  "https://www.immobilienscout24.de/Suche/de/berlin/berlin/buero-mieten?price=-4000.0&sorting=2",
+  "https://www.immobilienscout24.de/Suche/de/berlin/berlin/einzelhandel-mieten?price=-4000.0&sorting=2",
   "https://www.immobilienscout24.de/Suche/de/berlin/berlin/gastronomie-mieten?price=-4000.0&sorting=2",
   "https://www.immobilienscout24.de/Suche/de/berlin/berlin/hallenproduktion-mieten?price=-4000.0&sorting=2",
   "https://www.immobilienscout24.de/Suche/de/berlin/berlin/spezialgewerbe-mieten?price=-4000.0&sorting=2"
