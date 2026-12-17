@@ -374,5 +374,18 @@
   52.5123259,
   13.4133457
  ],
- "Winsstraße 28, 10405 Pankow - Prenzlauer Berg, 10405 Berlin": null
+ "Winsstraße 28, 10405 Pankow - Prenzlauer Berg, 10405 Berlin": null,
+ "Bänschstr. 36, Berlin, 10247 Berlin": [
+  52.5183644,
+  13.463395
+ ],
+ "Markgrafendamm 25, 10245 Berlin, 10245 Berlin": null,
+ "Simon-Dach-Straße 12, 10245 Berlin": [
+  52.5105656,
+  13.4561948
+ ],
+ "Zimmerstraße 16-18, 10117 Berlin": [
+  52.5074598,
+  13.3891788
+ ]
 }
