@@ -395,5 +395,19 @@
  "Winsstraße 48, 10405 Berlin": [
   52.5353359,
   13.4264726
+ ],
+ "Habersaathstraße 32, 10115 Berlin, 10115 Berlin": null,
+ "Französische Straße 48, 10117 Berlin": [
+  52.5149151,
+  13.3900115
+ ],
+ "Unter den Linden 32-34, 10117 Berlin, 10117 Berlin": null,
+ "Charlottenstraße 77, 10117 Berlin": [
+  52.5083995,
+  13.3919444
+ ],
+ "Winsstraße 42, Berlin, 10405 Berlin": [
+  52.5368531,
+  13.4278498
  ]
 }
