@@ -415,5 +415,17 @@
   52.5085171,
   13.4520739
  ],
- "Rigaer Str., vicino U5 Samariterstraße, 10247 Berlin": null
+ "Rigaer Str., vicino U5 Samariterstraße, 10247 Berlin": null,
+ "Mauerstraße 76, 10117 Berlin": [
+  52.5094007,
+  13.3879649
+ ],
+ "Greifswalder Str 208, 10405 Berlin, 10405 Berlin": null,
+ "Krossener Straße 22, 10245 Berlin, 10245 Berlin": null,
+ "Brunnenstr. 196, 10119 Berlin, 10119 Berlin": null,
+ "Singerstraße 109, 10179 Berlin, 10179 Berlin": null,
+ "Singerstraße 109, 10179 Berlin": [
+  52.5165993,
+  13.4254157
+ ]
 }
