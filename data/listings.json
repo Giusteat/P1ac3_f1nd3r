@@ -1,15 +1,15 @@
 {
  "meta": {
-  "updated_at": "2026-12-27T02:48:46+00:00",
+  "updated_at": "2026-12-27T12:03:07+00:00",
   "last_run": {
-   "at": "2026-12-27T02:48:46+00:00",
+   "at": "2026-12-27T12:03:07+00:00",
    "profiles": [
     {
      "profile": "pole",
-     "found": 190,
-     "new": 0,
-     "seen_again": 150,
-     "upgraded_by_ai": 15,
+     "found": 194,
+     "new": 2,
+     "seen_again": 146,
+     "upgraded_by_ai": 16,
      "liveness": {
       "checked": 40,
       "closed": 0,
@@ -18,12 +18,12 @@
     }
    ],
    "expired": 0,
-   "ai_calls": 15,
+   "ai_calls": 18,
    "ai_model": "openai/gpt-oss-120b",
    "ai_configured": true,
    "http": {
     "www.kleinanzeigen.de 200": 74,
-    "www.immowelt.de 200": 31,
+    "www.immowelt.de 200": 36,
     "www.immobilo.de 200": 13,
     "www.immobilo.de 404": 18,
     "html.duckduckgo.com 202": 5,
@@ -33,7 +33,7 @@
    "notes": [
     "Immowelt mieten/ladenflaechen/berlin/berlin-10115/ad08de8634: 180 annunci, 48 nei CAP",
     "Immowelt berlin/buero-praxisflaechen/mieten: 180 annunci, 78 nei CAP",
-    "Immowelt berlin/gastronomie-hotels/mieten: 0 annunci, 0 nei CAP",
+    "Immowelt berlin/gastronomie-hotels/mieten: 180 annunci, 96 nei CAP",
     "Immowelt mieten/hallen-industrieflaechen/berlin/berlin-10115/ad08de86: 180 annunci, 0 nei CAP",
     "Immowelt mieten/ladenflaechen/berlin-10115/prenzlauer-berg-10407/nbh2: 168 annunci, 168 nei CAP",
     "Immowelt mieten/ladenflaechen/berlin-10115/friedrichshain-10247/nbh2d: 162 annunci, 162 nei CAP",
@@ -139,79 +139,6 @@
    "sport_use": "possibile",
    "first_seen": "2026-11-30T16:12:33+00:00",
    "last_seen": "2026-12-06T04:02:04+00:00",
-   "active": true
-  },
-  {
-   "id": "ka-3521936101",
-   "url": "https://www.immowelt.de/expose/e0e90da8-45b2-4ff0-89e1-61299d646e4f",
-   "source": "Immowelt",
-   "title": "Spazio commerciale 84 m² al piano terra, altezza 2,8 m",
-   "profile": "pole",
-   "kind": "Salone di bellezza",
-   "title_original": "Spazio commerciale 84 m² al piano terra, altezza 2,8 m",
-   "postal_code": "10179",
-   "district": "Mitte",
-   "address": "Alte Jakobstraße 77",
-   "area_m2": 84.5,
-   "rent_eur": 2112.5,
-   "rent_type": "kalt",
-   "rent_cold_eur": 2112.5,
-   "service_charges_eur": null,
-   "rent_warm_eur": null,
-   "vat_extra": null,
-   "price_per_m2": 25.0,
-   "available_from": "01.12.2026",
-   "floor": "piano terra",
-   "ceiling_height_m": 2.8,
-   "commission": false,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5b/5b130b30-b668-4dc3-8b5c-c50803fc66f3?rule=$_59.AUTO",
-   "also_on": [
-    {
-     "source": "Kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/ladenflaeche-einzelhandelsflaeche-gastroflaeche/3520236453-277-3521"
-    },
-    {
-     "source": "Kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/84-m-in-berlin-mitte-provisionsfrei-spittelmarkt-raum-fuer-beauty-caf-retail/3521936101-277-3521"
-    },
-    {
-     "source": "regionalimmobilien24",
-     "url": "https://www.regionalimmobilien24.de/immobilien/expose/?id=561920182"
-    }
-   ],
-   "description": "84 m² IN BERLIN MITTE- PROVISIONSFREI- SPITTELMARKT- RAUM FÜR BEAUTY, CAFÉ & RETAIL | Moderne Architektur im Herzen von Berlin-Mitte Das 1998 errichtete Büro- und Geschäftshaus befindet sich in zentraler Lage in Berlin-Mitte, unweit des Spittelmarkts. Die Gewerbefläche befindet sich im Erdgeschoss des gepflegten Büro- und Geschäfts... |  Moderne Architektur im Herzen von Berlin-Mitte Das 1998 errichtete Büro- und Geschäftshaus befindet... 84,50 m² 2.113 € Fauser Immobilien 5.0 ( 96 ) | 2.113 € | Beschreibung Moderne Architektur im Herzen von Berlin-Mitte Das 1998 errichtete Büro- und Geschäftshaus befindet sich in zentraler Lage in Berlin-Mitte, unweit des Spittelmarkts. Die Gewerbefläche befindet sich im Erdgeschoss des gepflegten Büro- und Geschäftshauses. Die Außenansicht des Gebäudekomplexes in der Alten Jakobstraße besticht durch ein modernes und professionelles Erscheinungsbild. Die markante Fassade kombiniert zeitlose Steinelemente mit großzügigen, bodentiefen Glasfronten, die für eine optimale Lichtdurchflutung sorgen. Der repräsentative Eingangsbereich mit seiner klaren Linienführung und den strukturierten Säulenelementen verleiht dem Objekt einen hochwertigen Business-Charakter, der sich perfekt in das urbane und dynamische Umfeld der Berliner Mitte einfügt. Das moderne Geschäftshaus fügt sich in die zentrale innerstädtische Lage ein und bietet ein professionelles Umfeld für unterschiedliche gewerbliche Nutzungskonzepte. Die ca. 84 m² große Einheit ist direkt im Erdgeschoss gelegen und eignet sich ideal für Unternehmen, die einen gut erreichbaren Standort in Berlin-Mitte suchen. # Ausstattung Die vakante EHZ Fläche zeichnet sich durch eine gepflegte und funktionale Ausstattung aus. Bei den Bodenbelägen kommen je nach Mieterwunsch strapazierfähiger Gewerbeteppichboden oder ansprechende Laminatböden in Holzoptik zum Einsatz. Großzügige Fensterfronten sorgen für eine hervorragende natürliche Belichtung und sind mit einem außenliegenden, elektrisch steuerbaren Sonnenschutz (Raffstores) ausgestattet. Die Beheizung erfolgt effizient über eine moderne Heizungsanlage mit Kraft-Wärme-Kopplung (KWK) und Brüstungsheizkörper. Sanitärbereiche sowie Teeküchenanschlüsse sind integriert. Die Ausstattung kann teilweise nach Mieterwünschen besprochen werden. + CAT 7 Verkabelung + Raumhöhe 2,75 m- 2,85 m # Weitere Angaben - Verfügbar ab: 01.12.2026 - Objektzustand: gepflegt - Qualität der Ausstattung: Gehoben - Garagen/Stellplatzmiete: 150,00 € - Hinweis zur Kautio",
-   "lat": 52.510398,
-   "lng": 13.4084958,
-   "location_precise": true,
-   "score": 75,
-   "verdict": "buono",
-   "summary": "Locale commerciale al piano terra di 84 m² con altezza 2,8 m, affitto 2.112 €/mese, disponibile da dicembre 2026, adatto per studio di pole dance.",
-   "pros": [
-    "Altezza sufficiente (2,8 m)",
-    "Piano terra con facile accesso",
-    "Ampio spazio aperto 84 m²",
-    "Possibilità di personalizzare pavimenti"
-   ],
-   "cons": [
-    "Altezza al limite minimo richiesto",
-    "Nessuna informazione su spogliatoi o docce",
-    "Servizi igienici non specificati",
-    "Possibili restrizioni d'uso sportiva non menzionate"
-   ],
-   "questions_de": [
-    "Ist die Nutzung als Sport- bzw. Pole‑Dance‑Studio erlaubt?",
-    "Wie hoch sind die Nebenkosten pro Monat?",
-    "Gibt es Umkleideräume oder eine Dusche im Objekt?",
-    "Ist die Deckenhöhe über die gesamte Fläche konstant 2,80 m?"
-   ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für die Gewerbefläche in der Alten Jakobstraße 77. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
-   "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 3,
-   "offer_type": "affitto_locale",
-   "excluded_reason": null,
-   "sport_use": "non_detto",
-   "first_seen": "2026-11-30T21:57:35+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
    "active": true
   },
   {
@@ -400,7 +327,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-12-07T22:44:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -529,7 +456,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-12-17T21:22:19+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -910,33 +837,33 @@
    "location_precise": true,
    "score": 70,
    "verdict": "buono",
-   "summary": "Spazio ampio e modulare di 200 m² a Prenzlauer Berg, prezzo entro il budget, ma mancano informazioni su altezza soffitto e livello del piano.",
+   "summary": "Locale ampio di 200 m² a Prenzlauer Berg, affitto netto 2848 €, con cucina, due WC e cantina. Ideale per studio di pole dance se l’altezza del soffitto è adeguata.",
    "pros": [
     "Superficie ampia (200 m²)",
-    "Prezzo inferiore al massimo consentito",
-    "Due WC e cucina funzionale",
-    "Possibilità di suddividere gli spazi"
+    "Prezzo entro il budget",
+    "Due servizi igienici e cucina",
+    "Possibile utilizzo come spazio sportivo"
    ],
    "cons": [
-    "Altezza soffitto non indicata (critica per pole dance)",
-    "Piano non specificato (rumore)",
-    "Uso attuale di Kita, potrebbe richiedere autorizzazioni per sport",
-    "Servizi di doccia non menzionati"
+    "Altezza soffitto non specificata",
+    "Piano/ubicazione non indicati",
+    "Possibili restrizioni di rumore in edificio misto",
+    "Necessità di verifica cambio destinazione d'uso"
    ],
    "questions_de": [
-    "Wie hoch ist die Deckenhöhe in den Räumen?",
+    "Wie hoch ist die Deckenhöhe in den einzelnen Räumen?",
     "In welchem Stockwerk befindet sich die Einheit?",
-    "Ist die Nutzung als Sport- bzw. Tanzstudio genehmigungsfähig?",
-    "Gibt es eine Dusche oder ist eine nachträgliche Installation möglich?"
+    "Gibt es Schallschutzmaßnahmen für laute Musik und Sprünge?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness ohne Auflagen möglich?"
    ],
-   "contact_message_de": "Sehr geehrter Herr Dib, ich interessiere mich für die Gewerbeeinheit im Prenzlauer Berg (200 m²). Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
+   "contact_message_de": "Sehr geehrter Herr Dib, ich interessiere mich für die Gewerbeeinheit in Prenzlauer Berg (200 m²). Könnten wir einen Besichtigungstermin vereinbaren? Mit freundlichen Grüßen, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 3,
    "offer_type": "affitto_locale",
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-12-03T11:55:23+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -1176,7 +1103,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-07T22:49:36+00:00",
-   "last_seen": "2026-12-26T21:01:03+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -1541,7 +1468,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -1670,7 +1597,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -1794,87 +1721,6 @@
    "active": true
   },
   {
-   "id": "ka-3580098018",
-   "url": "https://www.immobilienscout24.de/expose/173371458",
-   "source": "ImmoScout24",
-   "title": "Design loft con bagno, 98 m², 3.850 €/mese",
-   "profile": "pole",
-   "kind": "Loft",
-   "title_original": "Design loft con bagno, 98 m², 3.850 €/mese",
-   "postal_code": "10115",
-   "district": "Mitte",
-   "address": "Novalisstraße, 10115 Berlin - Mitte",
-   "area_m2": 98,
-   "rent_eur": 3850.0,
-   "rent_type": "warm",
-   "rent_cold_eur": null,
-   "service_charges_eur": null,
-   "rent_warm_eur": 3850.0,
-   "vat_extra": false,
-   "price_per_m2": 39.3,
-   "available_from": "01.01.2027",
-   "floor": null,
-   "ceiling_height_m": null,
-   "commission": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/33/3351d8c1-f7ec-49f5-9aad-ab7af113e6c8?rule=$_59.AUTO",
-   "also_on": [
-    {
-     "source": "Kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/hochwertiges-designbuero-mit-loft-charme-duschbad-in-berlin-mitte/3592645416-277-9668"
-    },
-    {
-     "source": "Kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/hochwertiges-designbuero-mit-loft-charme-duschbad-in-berlin-mitte/3580098018-277-9668"
-    },
-    {
-     "source": "Kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/hochwertiges-designbuero-mit-loft-charme-duschbad-in-berlin-mitte/3598890619-277-9668"
-    },
-    {
-     "source": "Kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/hochwertiges-designbuero-mit-loft-charme-duschbad-in-berlin-mitte/3604729411-277-9668"
-    },
-    {
-     "source": "ImmoScout24",
-     "url": "https://www.immobilienscout24.de/expose/400419989"
-    }
-   ],
-   "description": "Hochwertiges Designbüro mit Loft-Charme & Duschbad in Berlin Mitte | (Objekt-Nr.: 228423 C) Objektkategorie: Eigene Bürofläche Titel des Angebots: Sorgsam kuratiertes Designstudio - „all inclusive“ Beschreibung: Die Ponybox ist ein sorgsam kuratiertes Designstudio im Herzen von Berlin Mitte. Auf einer Fläche von 98... |  (Objekt-Nr.: 228423 C) Objektkategorie: Eigene Bürofläche Titel des Angebots: Sorgsam kuratiertes... 98 m² 3.850 € Bürosuche sharednc.com | 3.850 € | Beschreibung (Objekt-Nr.: 228423 C) Objektkategorie: Eigene Bürofläche Titel des Angebots: Sorgsam kuratiertes Designstudio - „all inclusive“ Beschreibung: Die Ponybox ist ein sorgsam kuratiertes Designstudio im Herzen von Berlin Mitte. Auf einer Fläche von 98 qm finden sich 10 vollwertige Arbeitsplätze, 3 Steh-Arbeitsmöglichkeiten, ein gläserner Konferenzraum, ein zusätzlicher Meetingraum, Duschbad und Teeküche. Die Raumgestaltung ist außerordentlich effizient, so daß trotz der vielen Möglichkeiten das typische weiträumige Gefühl Berliner Lofts erhalten bleibt. Die Ausstattung mit Vitra 04, System-180, Bene Pixel, Sedus, Herman Miller und dem Erco Lichtschienensystem ist hochwertig und nachhaltig. Der Mietpreis ist all inclusive. D.h. Raummiete, Möbel, Strom, Heizung und W-LAN sind im Preis enthalten. **Flexible Konditionen** Mindestlaufzeit: 3 Monate Kündigungsfrist: 30 Tage zum Monatsende Verfügbar ab: 01.01.2027 Möbliert: Ja Das Objekt ist ein in sich geschlossenes Designstudio zur alleinigen Nutzung durch den Mieter. Kein Teilen von Konferenz- oder Sanitär-Räumen. Kein Wirrwarr von Firmenschildern, sondern echte Exklusivität. Für die Einrichtung stehen Designer wie Charles Eames, George Nelson, Marten van Severin, Eero Aarnio, Rudolf Horn und andere. Ergonomie, Effizienz und der „Wohlfühlfaktor“ waren die Treiber. Hersteller wie Vitra, Bene, Sedus, Erco oder Buzzispace stehen für zeitlose Designqualität und herausragende Nachhaltigkeit. Einen Termin zur Besichtigung vereinbaren Sie am einfachsten direkt über unsere Online-Plattform https://www.shareDnC.com. Folgen Sie einfach dem unten stehenden Link, um weitere Informationen zum Angebot zu erhalten. Über den gelben Button \"Anbieter kontaktieren\" können Sie mit dem Vermieter in Kontakt treten. Link zum Angebot: https://www.sharednc.com/de/berlin/mitte-mieten-buero-228423 shareDnC ist Deutschlands führende Plattform für flexible Büros, Coworking und Shared Offices. Auf https://www.sharednc.com findest du das passende Büro für dein Busines",
-   "lat": 52.531890624999996,
-   "lng": 13.381778125,
-   "location_precise": false,
-   "score": 65,
-   "verdict": "buono",
-   "summary": "Locale loft di 98 m² in Mitte, con bagno e doccia, prezzo 3.850 €/mese all‑inclusive. Spazio ampio e di design, ma mancano informazioni su altezza soffitto e possibilità di installare pali da pole dance.",
-   "pros": [
-    "98 m² di superficie, sufficiente per 6‑10 pali",
-    "Bagno con doccia già presente",
-    "All‑inclusive: utenze incluse nel prezzo",
-    "Design moderno e loft‑style, ideale per ambienti creativi"
-   ],
-   "cons": [
-    "Altezza soffitto non specificata (minimo 2,80 m richiesto)",
-    "Nessuna indicazione su struttura portante o possibilità di pali autoportanti",
-    "Uso sportivo non menzionato esplicitamente",
-    "Informazioni su spogliatoi o ulteriori servizi assenti"
-   ],
-   "questions_de": [
-    "Wie hoch ist die Deckenhöhe im Raum?",
-    "Ist die Decke tragfähig bzw. können dort Stage‑Poles ohne bauliche Maßnahmen installiert werden?",
-    "Darf die Fläche für Sport‑/Fitness‑Nutzung, insbesondere Pole‑Dance, genutzt werden?",
-    "Wie setzt sich die Warmmiete zusammen – ist die Kaltmiete separat ausgewiesen?"
-   ],
-   "contact_message_de": "Guten Tag, ich interessiere mich sehr für das Design‑Loft in Berlin‑Mitte (98 m², 3.850 €/Monat). Könnten Sie mir bitte Informationen zur Deckenhöhe, Tragfähigkeit für Pole‑Poles und zur möglichen Nutzung als Pole‑Dance‑Studio geben? Außerdem würde ich gern einen Besichtigungstermin vereinbaren. Vielen Dank!\\n[Name]",
-   "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 3,
-   "offer_type": "affitto_locale",
-   "excluded_reason": null,
-   "sport_use": "possibile",
-   "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
-   "active": true
-  },
-  {
    "id": "ka-3585336764",
    "url": "https://www.kleinanzeigen.de/s-anzeige/gewerbeflaeche-im-arnimkiez-prenzlauer-berg-179-m-zu-vermieten/3585336764-277-3490",
    "source": "Kleinanzeigen",
@@ -1935,6 +1781,79 @@
    "active": true
   },
   {
+   "id": "ka-3521936101",
+   "url": "https://www.immowelt.de/expose/e0e90da8-45b2-4ff0-89e1-61299d646e4f",
+   "source": "Immowelt",
+   "title": "Spazio commerciale 84 m² al piano terra, altezza 2,8 m",
+   "profile": "pole",
+   "kind": "Salone di bellezza",
+   "title_original": "Spazio commerciale 84 m² al piano terra, altezza 2,8 m",
+   "postal_code": "10179",
+   "district": "Mitte",
+   "address": "Alte Jakobstraße 77",
+   "area_m2": 84.5,
+   "rent_eur": 2112.5,
+   "rent_type": "kalt",
+   "rent_cold_eur": 2112.5,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 25.0,
+   "available_from": "01.12.2026",
+   "floor": "piano terra",
+   "ceiling_height_m": 2.8,
+   "commission": false,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5b/5b130b30-b668-4dc3-8b5c-c50803fc66f3?rule=$_59.AUTO",
+   "also_on": [
+    {
+     "source": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/ladenflaeche-einzelhandelsflaeche-gastroflaeche/3520236453-277-3521"
+    },
+    {
+     "source": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/84-m-in-berlin-mitte-provisionsfrei-spittelmarkt-raum-fuer-beauty-caf-retail/3521936101-277-3521"
+    },
+    {
+     "source": "regionalimmobilien24",
+     "url": "https://www.regionalimmobilien24.de/immobilien/expose/?id=561920182"
+    }
+   ],
+   "description": "84 m² IN BERLIN MITTE- PROVISIONSFREI- SPITTELMARKT- RAUM FÜR BEAUTY, CAFÉ & RETAIL | Moderne Architektur im Herzen von Berlin-Mitte Das 1998 errichtete Büro- und Geschäftshaus befindet sich in zentraler Lage in Berlin-Mitte, unweit des Spittelmarkts. Die Gewerbefläche befindet sich im Erdgeschoss des gepflegten Büro- und Geschäfts... |  Moderne Architektur im Herzen von Berlin-Mitte Das 1998 errichtete Büro- und Geschäftshaus befindet... 84,50 m² 2.113 € Fauser Immobilien 5.0 ( 96 ) | 2.113 € | Beschreibung Moderne Architektur im Herzen von Berlin-Mitte Das 1998 errichtete Büro- und Geschäftshaus befindet sich in zentraler Lage in Berlin-Mitte, unweit des Spittelmarkts. Die Gewerbefläche befindet sich im Erdgeschoss des gepflegten Büro- und Geschäftshauses. Die Außenansicht des Gebäudekomplexes in der Alten Jakobstraße besticht durch ein modernes und professionelles Erscheinungsbild. Die markante Fassade kombiniert zeitlose Steinelemente mit großzügigen, bodentiefen Glasfronten, die für eine optimale Lichtdurchflutung sorgen. Der repräsentative Eingangsbereich mit seiner klaren Linienführung und den strukturierten Säulenelementen verleiht dem Objekt einen hochwertigen Business-Charakter, der sich perfekt in das urbane und dynamische Umfeld der Berliner Mitte einfügt. Das moderne Geschäftshaus fügt sich in die zentrale innerstädtische Lage ein und bietet ein professionelles Umfeld für unterschiedliche gewerbliche Nutzungskonzepte. Die ca. 84 m² große Einheit ist direkt im Erdgeschoss gelegen und eignet sich ideal für Unternehmen, die einen gut erreichbaren Standort in Berlin-Mitte suchen. # Ausstattung Die vakante EHZ Fläche zeichnet sich durch eine gepflegte und funktionale Ausstattung aus. Bei den Bodenbelägen kommen je nach Mieterwunsch strapazierfähiger Gewerbeteppichboden oder ansprechende Laminatböden in Holzoptik zum Einsatz. Großzügige Fensterfronten sorgen für eine hervorragende natürliche Belichtung und sind mit einem außenliegenden, elektrisch steuerbaren Sonnenschutz (Raffstores) ausgestattet. Die Beheizung erfolgt effizient über eine moderne Heizungsanlage mit Kraft-Wärme-Kopplung (KWK) und Brüstungsheizkörper. Sanitärbereiche sowie Teeküchenanschlüsse sind integriert. Die Ausstattung kann teilweise nach Mieterwünschen besprochen werden. + CAT 7 Verkabelung + Raumhöhe 2,75 m- 2,85 m # Weitere Angaben - Verfügbar ab: 01.12.2026 - Objektzustand: gepflegt - Qualität der Ausstattung: Gehoben - Garagen/Stellplatzmiete: 150,00 € - Hinweis zur Kautio",
+   "lat": 52.510398,
+   "lng": 13.4084958,
+   "location_precise": true,
+   "score": 65,
+   "verdict": "buono",
+   "summary": "Locale commerciale al piano terra di 84 m² con altezza 2,8 m, affitto 2.112 € Kalt, disponibile da dicembre 2026; adatto ma richiede verifica sulla possibilità di utilizzo sportivo.",
+   "pros": [
+    "Altezza adeguata (≈2,8 m)",
+    "Piano terra, facile accesso",
+    "Buona luce naturale con grandi vetrate",
+    "Possibilità di personalizzare pavimenti"
+   ],
+   "cons": [
+    "Uso sportivo non esplicitamente consentito",
+    "Altezza al limite minimo richiesto",
+    "Possibili costi aggiuntivi di spese operative non specificati",
+    "Necessità di eventuale cambio destinazione d'uso"
+   ],
+   "questions_de": [
+    "Ist die Nutzung als Sport- bzw. Tanzstudio (Pole Dance) zulässig?",
+    "Wie hoch sind die monatlichen Nebenkosten?",
+    "Gibt es eine Möglichkeit, die Deckenhöhe auf 3,0 m zu erhöhen oder zu nutzen?",
+    "Sind Umkleideräume bzw. Duschen vorhanden oder nachrüstbar?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für die Gewerbefläche in der Alten Jakobstraße 77 und würde gerne einen Besichtigungstermin vereinbaren. Mit freundlichen Grüßen, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 3,
+   "offer_type": "affitto_locale",
+   "excluded_reason": null,
+   "sport_use": "non_detto",
+   "first_seen": "2026-11-30T21:57:35+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
+   "active": true
+  },
+  {
    "id": "ka-3576039213",
    "url": "https://www.immowelt.de/expose/33a09ba8-b5d2-4c29-abac-c1e16b5c9431",
    "source": "Immowelt",
@@ -1951,9 +1870,9 @@
    "rent_cold_eur": 2363.0,
    "service_charges_eur": null,
    "rent_warm_eur": null,
-   "vat_extra": null,
+   "vat_extra": false,
    "price_per_m2": 21.0,
-   "available_from": "immediato",
+   "available_from": "sofort",
    "floor": "piano terra",
    "ceiling_height_m": null,
    "commission": null,
@@ -1970,33 +1889,33 @@
    "location_precise": true,
    "score": 65,
    "verdict": "buono",
-   "summary": "Locale di 112 m² al piano terra con vetrine, WC e cucina, prezzo entro il budget, ma mancano informazioni sull’altezza del soffitto e sulla possibilità di installare pali per pole dance.",
+   "summary": "Locale di 112 m² al piano terra in un edificio d'epoca, con ampie vetrine e prezzo entro il budget, ma manca informazione sull'altezza del soffitto e sulla possibilità di installare pali da pole dance.",
    "pros": [
-    "Ampia superficie (112 m²)",
-    "Prezzo inferiore al budget (2363 €/mese)",
-    "Vetrine frontali e vista interno‑cortile",
-    "WC e cucina indipendenti"
+    "Superficie adeguata (112 m²)",
+    "Prezzo inferiore al massimo previsto (2363 €/mese)",
+    "Piano terra con vetrine e accesso diretto",
+    "Presenza di WC e cucina"
    ],
    "cons": [
-    "Altezza soffitto non specificata",
-    "Nessuna indicazione sulla capacità portante del soffitto per pali",
-    "Uso sportivo non menzionato esplicitamente",
-    "Assenza di spogliatoio o doccia dedicati"
+    "Altezza del soffitto non specificata (critica per pole dance)",
+    "Nessuna indicazione sulla portata del soffitto o possibilità di pali autoportanti",
+    "Possibili restrizioni d'uso per attività sportive non menzionate",
+    "Spese condominiali non indicate"
    ],
    "questions_de": [
     "Wie hoch ist die Deckenhöhe im gesamten Raum?",
-    "Ist die Decke tragfähig bzw. lässt sich eine Aufhängung für Stage‑Poles installieren?",
-    "Gibt es eine Genehmigung für sportliche Nutzung (z.B. Pole‑Dance) oder ist eine Nutzungsänderung erforderlich?",
-    "Wie ist die Schalldämmung, insbesondere bei lauter Musik und Sprüngen?"
+    "Ist die Decke tragfähig für Pole‑Dance‑Stangen oder können selbsttragende Stangen installiert werden?",
+    "Gibt es Einschränkungen bezüglich sportlicher Aktivitäten oder lauter Musik im Mietvertrag?",
+    "Sind Nebenkosten (Betriebskosten) separat zu zahlen und wenn ja, in welcher Höhe?"
    ],
-   "contact_message_de": "Guten Tag, ich interessiere mich sehr für das Ladenlokal in der Winsstraße 42. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank! [Name]",
+   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für das Ladenlokal in der Winsstraße 42 und würde gerne einen Besichtigungstermin vereinbaren, um insbesondere die Deckenhöhe und die Möglichkeiten für sportliche Nutzung zu prüfen. Mit freundlichen Grüßen, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 3,
    "offer_type": "affitto_locale",
    "excluded_reason": null,
-   "sport_use": "possibile",
+   "sport_use": "non_detto",
    "first_seen": "2026-11-30T22:03:55+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -2056,7 +1975,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-11-30T22:05:21+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -2181,7 +2100,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T11:52:29+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -2241,7 +2160,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T11:55:02+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -2301,7 +2220,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:06:36+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -2370,7 +2289,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -2560,7 +2479,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-12-04T19:48:30+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -2629,7 +2548,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-07T22:46:03+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -2749,7 +2668,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-07T22:48:14+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -3058,7 +2977,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-12-13T20:03:39+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -3123,7 +3042,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-15T08:48:45+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -3303,7 +3222,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-18T02:26:39+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -3428,7 +3347,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-20T10:57:52+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -3608,7 +3527,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-12-26T21:01:03+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -3733,7 +3652,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-11-30T21:55:26+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -3798,7 +3717,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -3863,7 +3782,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-11-30T21:57:56+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -3923,7 +3842,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-11-30T22:04:59+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -4042,7 +3961,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T11:50:19+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -4107,7 +4026,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-12-03T11:53:12+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -4172,7 +4091,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:03:14+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -4237,7 +4156,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:04:41+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -4302,7 +4221,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:06:11+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -4362,7 +4281,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:06:57+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -4427,7 +4346,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:29+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -4492,7 +4411,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -4557,7 +4476,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -4617,7 +4536,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:55:37+00:00",
    "active": true
   },
   {
@@ -4978,7 +4897,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-08T22:32:08+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -5598,7 +5517,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-16T23:35:36+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -6389,79 +6308,6 @@
    "active": true
   },
   {
-   "id": "ka-3508511209",
-   "url": "https://www.immowelt.de/expose/d0e96f01-6996-4454-927d-82a341cc9ccf",
-   "source": "Immowelt",
-   "title": "Studio di danza 130 m² a Prenzlauer Berg (affitto orario)",
-   "profile": "pole",
-   "kind": "Studio",
-   "title_original": "Studio di danza 130 m² a Prenzlauer Berg (affitto orario)",
-   "postal_code": "10405",
-   "district": "Prenzlauer Berg",
-   "address": "Immanuelkirchstraße, Prenzlauer Berg",
-   "area_m2": 130,
-   "rent_eur": 1999,
-   "rent_type": null,
-   "rent_cold_eur": 1999,
-   "service_charges_eur": null,
-   "rent_warm_eur": null,
-   "vat_extra": null,
-   "price_per_m2": 15.4,
-   "available_from": null,
-   "floor": null,
-   "ceiling_height_m": null,
-   "commission": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bfca15f1-ebf4-4987-9c73-0c234b3211e0?rule=$_59.AUTO",
-   "also_on": [
-    {
-     "source": "Kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/tanzstudio-raum-tanz-yoga-bewegung-sport-in-prenzlauer-berg/3551344997-277-3492"
-    },
-    {
-     "source": "Kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/tanz-yoga-bewegung-sport-tanzstudio-in-prenzlauer-berg/3508511209-277-3492"
-    },
-    {
-     "source": "Kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/tanzstudio-raum-tanz-yoga-bewegung-sport-in-prenzlauer-berg/3601869759-277-3492"
-    }
-   ],
-   "description": "Tanzstudio in der Immanuelkirchstraße (stundenweise) | Tanz Yoga Sport Bewegung Tanzstudio 130 m², stundenweise zu vermieten, langfristige Mieter für regelmäßige Kurse gesucht. Parkett, 7,5 m Spiegelwand, Soundanlage, zwei WCs. Kein eigener Mietvertrag für die ganze Fläche. || Tanzstudio, Raum, Tanz, Yoga, Bewegung, Sport in Prenzlauer Berg | Tanzstudio in Prenzlauer Berg (Winskiez) stundenweise zu vermieten | 130 qm | Workshops & Kurse ✨ Wunderschönes Tanzstudio im Winskiez in Prenzlauer Berg zu vermieten! Unser helles und großzügiges Studio bietet auf 130 qm viel Platz für Tanz, Be... |  Tanzstudio in Prenzlauer Berg (Winskiez) stundenweise zu vermieten | 130 qm | Workshops & Kurse ✨... 130 m² VB Von Privat | VB | Beschreibung Tanzstudio in Prenzlauer Berg (Winskiez) stundenweise zu vermieten | 130 qm | Workshops & Kurse ✨ Wunderschönes Tanzstudio im Winskiez in Prenzlauer Berg zu vermieten! Unser helles und großzügiges Studio bietet auf 130 qm viel Platz für Tanz, Bewegung, Workshops, Seminare und weitere kreative Formate. Ausstattung: * 130 qm großer Raum * Parkettboden * 7,5 Meter lange Spiegelwand * Musikanlage mit Bluetooth * Klavier * 2 Toiletten * Luftentfeuchter & Luftreiniger * ️ Ventilatoren * Getränke zur Selbstbedienung / Selbstzahlung Anmietung: Das Studio kann stundenweise in den jeweils freien Zeiten angemietet werden. Aktuelle Verfügbarkeiten: https://docs.google.com/spreadsheets/d/1nElMzeSqeoHMXD6jURaW44HhxABef0Uxw6Cam7PV224/edit?usp=sharing Anmietungen für Workshops am Wochenende sind ebenfalls möglich. Wir suchen außerdem langfristige Mieter*innen für regelmäßige Tanzkurse, Bewegungsangebote, Seminare oder ähnliche Formate. Ob einzelne Stunden, regelmäßige Termine oder ein Workshop am Wochenende – meldet euch gerne bei Interesse! Wir freuen uns auf eure Nachricht. BEAUTIFUL DANCE STUDIO FOR RENT IN PRENZLAUER BERG (WINSKIEZ) ✨ Beautiful and spacious dance studio available for hourly rental in Berlin Prenzlauer Berg! Our bright 130 sqm studio is perfect for dance classes, workshops, seminars, movement practices and other creative formats. Facilities: * 130 sqm studio * Wooden parquet floor * 7.5-meter-long mirror wall * Sound system with Bluetooth * Piano * 2 toilets * Dehumidifier & air purifier * ️ Fans * Drinks available on a self-service / self-payment basis Rental: The studio is available for hourly rental during the open time slots. Check current availability here: https://docs.google.com/spreadsheets/d/1nElMzeSqeoHMXD6jURaW44HhxA",
-   "lat": 52.532701,
-   "lng": 13.4232129,
-   "location_precise": false,
-   "score": 45,
-   "verdict": "forse",
-   "summary": "Studio di danza di 130 m² in affitto orario a Prenzlauer Berg, con parquet, specchi e due WC, ma non è disponibile per affitto intero.",
-   "pros": [
-    "Spazio ampio e luminoso",
-    "Parquet e specchi di 7,5 m",
-    "Due WC e impianto audio",
-    "Possibilità di affittare serate intere"
-   ],
-   "cons": [
-    "Affitto solo orario, non intero",
-    "Altezza soffitto non specificata",
-    "Nessuna informazione su possibilità di installare pali",
-    "Nessuna indicazione di costi mensili o spese"
-   ],
-   "questions_de": [
-    "Ist die Deckenhöhe im Studio bekannt und erfüllt sie die Mindestanforderung von 2,80 m?",
-    "Können feste Pole‑Stangen installiert werden oder sind nur freistehende Pole möglich?",
-    "Gibt es die Möglichkeit, das gesamte Studio langfristig zu mieten und nicht nur stundenweise?",
-    "Wie hoch sind die monatlichen Nebenkosten bzw. gibt es eine Pauschale für die Nutzung?"
-   ],
-   "contact_message_de": "Guten Tag, ich interessiere mich sehr für Ihr Tanzstudio in der Immanuelkirchstraße. Könnten Sie mir bitte mitteilen, ob die Deckenhöhe für Pole‑Fitness geeignet ist und ob eine langfristige Anmietung des gesamten Raumes möglich wäre? Vielen Dank! Mit freundlichen Grüßen, [Name]",
-   "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 3,
-   "offer_type": "affitto_a_ore",
-   "excluded_reason": "Affitto a ore o a giornata",
-   "sport_use": "possibile",
-   "first_seen": "2026-11-30T15:37:26+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
-   "active": true
-  },
-  {
    "id": "web-pariser8",
    "url": "https://www.immobilienscout24.de/gewerbe-flaechen/de/berlin/berlin/friedrichshain-kreuzberg/loft-mieten/",
    "source": "ImmoScout24",
@@ -6576,7 +6422,7 @@
    "excluded_reason": "Affitto a ore o a giornata",
    "sport_use": "non_detto",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -6641,7 +6487,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-11-30T22:00:04+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -6700,7 +6546,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T11:52:51+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -6760,7 +6606,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:05:28+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -6820,7 +6666,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -6880,7 +6726,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -6944,7 +6790,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-12-03T12:08:26+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -7064,7 +6910,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -7124,7 +6970,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -7183,7 +7029,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:37+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -7242,7 +7088,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -7482,7 +7328,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-04T09:14:54+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -7543,6 +7389,144 @@
    "sport_use": "non_detto",
    "first_seen": "2026-12-04T19:49:56+00:00",
    "last_seen": "2026-12-04T19:49:56+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3592662872",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/historische-buero-remise-mit-dachterrasse-in-berlin-mitte-stilvoll-arbeiten/3592662872-277-9668",
+   "source": "Kleinanzeigen",
+   "title": "Ufficio storico con terrazza di 70 m² a Berlin-Mitte",
+   "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": "Ufficio storico con terrazza di 70 m² a Berlin-Mitte",
+   "postal_code": "10115",
+   "district": "Mitte",
+   "address": "Krausnickstraße, 10115 Berlin - Mitte",
+   "area_m2": 70,
+   "rent_eur": 2000.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 2000.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 28.6,
+   "available_from": "Sofort",
+   "floor": "Souterrain/seminterrato",
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/35/356c2789-a68b-4e32-b35b-efc822f2d5ee?rule=$_59.AUTO",
+   "also_on": [
+    {
+     "source": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/historische-buero-remise-mit-dachterrasse-in-berlin-mitte-stilvoll-arbeiten/3598892158-277-9668"
+    },
+    {
+     "source": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/historische-buero-remise-mit-dachterrasse-in-berlin-mitte-stilvoll-arbeiten/3604730926-277-9668"
+    }
+   ],
+   "description": "Historische Büro-Remise mit Dachterrasse in Berlin-Mitte – stilvoll arbeiten | (Objekt-Nr.: 227835 AH) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: Raum A Beschreibung: Kurz und knapp Sie erhalten: - einen rund 70 qm großen abschließbaren Büroraum - optimal geschnitten, um bis zu 10 Personen bequem aufzunehm... |  (Objekt-Nr.: 227835 AH) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: Raum... 70 m² 2.000 € Bürosuche sharednc.com | 2.000 € | Beschreibung (Objekt-Nr.: 227835 AH) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: Raum A Beschreibung: Kurz und knapp Sie erhalten: - einen rund 70 qm großen abschließbaren Büroraum - optimal geschnitten, um bis zu 10 Personen bequem aufzunehmen - höhenverstellbare Tische und bequeme Bürostühle können auf Wunsch übernommen werden - Inklusive Mitnutzung des ca. 70 qm großen Aufenthalts-/Ess-/Gemeinschafsbereichs, sowie der Küche, des Duschbads und WCs - Inklusive Zugang zur Ca. 200 qm großen Dachterrasse - DV-Verkabelung, separater LAN/W-LAN Anschluss - Fahrradstellplätze auf dem Hof **Flexible Konditionen** Mindestlaufzeit: 12 Monate Kündigungsfrist: 2 Wochen zum Monatsende Verfügbar ab: Sofort Möbliert: Ja Büro-Remise am Monbijoupark – 200 m² für alle, die keine Glasfassade wollen In einer der begehrtesten Straßen Berlin-Mittes, zurückgesetzt in einem liebevoll gepflegten Innenhof, liegt diese exklusive Büro-Remise. Wer sich vom Einheitslook klassischer Bürohäuser abheben will, findet hier das Gegenteil: Sichtmauerwerk aus historischem Ziegel, Gewölbedecken im Lagerbereich, große Fenster und Lichtkuppeln, die trotz Souterrainlage für eine helle, freundliche Arbeitsatmosphäre sorgen. Verglaste Trennwände verbinden Offenheit mit Konzentration. Auf ca. 200 m² verteilen sich ein großzügiges Großraumbüro, drei abgeschlossene Büroräume, ein Lagerraum, eine moderne Küche sowie Duschbad und WC. Dazu kommt die Mitnutzung der ca. 200 m² großen Dachterrasse und Fahrradstellplätze im Hof. Ruhig genug, um sich auf die eigenen Ziele zu konzentrieren. Zentral genug, um Kunden in eines der vielen Restaurants der Umgebung einzuladen – Monbijoupark, Museumsinsel und das Spreeufer liegen fußläufig, U- und S-Bahn in unmittelbarer Nähe. Einen Termin zur Besichtigung vereinbaren Sie am einfachsten direkt über unsere Online-Plattform https://www.shareDnC.com. Folgen Sie einfach dem unten stehenden Link, um weitere Informationen zum Angebot zu erhalten. Über den gelben Button \"Anbieter kontaktie",
+   "lat": 52.530496093749996,
+   "lng": 13.38259453125,
+   "location_precise": false,
+   "score": 45,
+   "verdict": "forse",
+   "summary": "Ufficio storico di 70 m² con cucina, doccia e accesso a una grande terrazza, ma senza informazioni su altezza soffitto né su possibilità di utilizzo sportivo.",
+   "pros": [
+    "Prezzo inferiore al budget (2000 €)",
+    "Inclusi servizi igienici, doccia e cucina",
+    "Accesso a terrazza di 200 m²",
+    "Posizione centrale a Mitte"
+   ],
+   "cons": [
+    "Altezza soffitto non specificata (rischio di non raggiungere i 2,80 m)",
+    "Uso principale ufficio, possibile restrizione per rumore e attività sportive",
+    "Spazio totale limitato a 70 m² (minimo richiesto)",
+    "Mancanza di informazioni su eventuali costi aggiuntivi o commissioni"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Büro?",
+    "Ist die Nutzung als Sport- bzw. Tanzstudio (z.B. Pole Dance) erlaubt?",
+    "Entstehen Nebenkosten, und wenn ja, in welcher Höhe?",
+    "Gibt es eine Maklerprovision für den Mieter?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das historische Büro mit 70 m² in Berlin-Mitte. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank! [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 3,
+   "offer_type": "affitto_locale",
+   "excluded_reason": null,
+   "sport_use": "non_detto",
+   "first_seen": "2026-12-07T22:44:58+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
+   "active": true
+  },
+  {
+   "id": "iw-bc93b6a5-4369-4356-b1ac-1925136cc07b",
+   "url": "https://www.immobilienscout24.de/expose/173459718",
+   "source": "ImmoScout24",
+   "title": "Bar/Café 100 m² in Mitte – affitto 1500 €",
+   "profile": "pole",
+   "kind": "Locale gastronomico",
+   "title_original": "Bar/Café 100 m² in Mitte – affitto 1500 €",
+   "postal_code": "10179",
+   "district": "Mitte",
+   "address": "Café zur Miete 100, 10179 Berlin",
+   "area_m2": 100,
+   "rent_eur": 1500.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 1500.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 15.0,
+   "available_from": null,
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": true,
+   "image": "https://mms.immowelt.de/9/8/2/0/98202fec-2605-4d28-b193-3a9297de52f7.jpg?w=525&h=394",
+   "also_on": [
+    {
+     "source": "Immowelt",
+     "url": "https://www.immowelt.de/expose/6d94332a-4b3f-40f9-9939-9bba72b47b82"
+    },
+    {
+     "source": "Immowelt",
+     "url": "https://www.immowelt.de/expose/bc93b6a5-4369-4356-b1ac-1925136cc07b"
+    }
+   ],
+   "description": "1 / 11 1.500 € Kaltmiete Bar/Café zur Miete 100 m² Gastrofläche Mitte, Berlin (10179) Direkt los legen: Verkauf des Inventars und des Geschäftsbetriebes einer Pizzeria mit Bar. Neues Inventar im Wert von 145.000 Euro zzgl. 3,57% Provision inkl. MwSt – darunter Pizzaofen, Kaffeemaschin... || 1 / 11 Neu 1.500 € Kaltmiete Bar/Café zur Miete 100,1 m² Gastrofläche Mitte, Berlin (10179) Direkt los legen: Verkauf des Inventars und des Geschäftsbetriebes einer Pizzeria mit Bar. Neues Inventar im Wert von 145.000 Euro zzgl. 3,57% Provision inkl. MwSt – darunter Pizzaofen, Kaffeemaschin... || Neon-Bar und Pizzeria in Berlin-Mitte: Betrieb und Inventar zur Übernahme | Kaltmiete 1500 € | Verfügbar ab verfügbar | Provision für Mieter | Direkt los legen:\nVerkauf des Inventars und des Geschäftsbetriebes einer Pizzeria mit Bar.\nNeues Inventar im Wert von 145.000 Euro zzgl. 3,57% Provision inkl. MwSt – darunter Pizzaofen, Kaffeemaschine und Kühlschränke – wurde für diese stilvolle Bar & Café angeschafft. Erneuerte Elektrik, Akustikbeleuchtung und individuelle Farbgestaltung runden das hochwertige Ambiente ab.\nIm attraktiven Umfeld von KitKatClub, Tresor und OHM bietet der gut laufende Betrieb ab 12 Uhr Kaffee, Drinks und Snacks sowie einen Lieferservice.\nAlkoholausschank- und Gesundheitsamtsgenehmigung liegen vor und ermöglichen einen reibungslosen Betrieb.\nWeitere Investitionen sind nicht notwendig: Gastronomen und Investoren können einen etablierten Betrieb übernehmen und das erfolgreiche Geschäft direkt fortführen.\n\nDie 3,57% Provision inkl. MwSt fallen auf den Ablösebetrag an.\n\n🔎 Neugierig? Überzeugen Sie sich selbst und vereinbaren Sie eine unverbindliche Besichtigung!\n\n📊 Energiedaten: Bedarfsausweis, 132,23 kWh/(m²a), Energieklasse E Heizart: Nahversorgung, Heizung von 2007\n\n📞 +49 15888 641365 Davina Walendy VON-OTTO Immobilien Berlin\n\nHinweis: Einzelne Aufnahmen wurden mithilfe von KI digital aufbereitet. Die wesentlichen räumlichen und baulichen Gegebenheiten blieben unverändert. | Mitten im touristisch beliebten Mitte und in direkter Nachbarschaft zu den bekannten und gefragten Clubs KitKatClub, Tresor und OHM bietet dieser Standort ideale Voraussetzungen für dieses moderne Bar- und Café-Konzept.\nSehenswürdigkeiten, Kultur und das lebendige Berliner Nachtleben ziehen Touristen, internationale Gäste und Einheimische an.\nDie zentrale Erreichbarkeit und die Mischung aus Anwohnern, Berlin-Besuchern und Clubpublikum bietet eine vielseitige Kundenbasis.\nOb Kaffee und Sn",
+   "lat": 52.513203125000004,
+   "lng": 13.418730468749999,
+   "location_precise": false,
+   "score": 45,
+   "verdict": "forse",
+   "summary": "Locale di 100 m² a Mitte, affitto 1500 € Kaltmiete, attualmente destinato a bar/café; non ideale per uno studio di pole dance senza ulteriori verifiche.",
+   "pros": [
+    "Prezzo di affitto molto contenuto",
+    "Posizione centrale in zona vivace",
+    "Spazio di 100 m² sufficiente per attività di gruppo",
+    "Impianti elettrici e acustici già rinnovati"
+   ],
+   "cons": [
+    "Destinazione d'uso attuale è gastronomica, potrebbe vietare sport",
+    "Altezza soffitto non specificata, probabile insufficiente per pole",
+    "Mancano spogliatoi/servizi per attività fitness",
+    "Possibile necessità di cambio destinazione d'uso e autorizzazioni"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im gesamten Raum?",
+    "Ist eine Nutzungsänderung zu Sport/Fitness (z.B. Pole Dance) genehmigungsfähig?",
+    "Gibt es tragende Decken oder können freistehende Pole installiert werden?",
+    "Sind Umkleideräume oder Duschen vorhanden bzw. nachrüstbar?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Bar/Café in der Mitte (10179). Könnten wir einen Besichtigungstermin vereinbaren, um Details zur Deckenhöhe und einer möglichen Nutzungsänderung zu besprechen? Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 3,
+   "offer_type": "affitto_locale",
+   "excluded_reason": null,
+   "sport_use": "escluso",
+   "first_seen": "2026-12-07T22:49:34+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -8140,7 +8124,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-21T13:07:05+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -8201,6 +8185,87 @@
    "sport_use": "non_detto",
    "first_seen": "2026-12-22T12:54:40+00:00",
    "last_seen": "2026-12-22T12:54:40+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3580098018",
+   "url": "https://www.immobilienscout24.de/expose/173371458",
+   "source": "ImmoScout24",
+   "title": "Design loft con bagno, 98 m², 3.850 €/mese",
+   "profile": "pole",
+   "kind": "Loft",
+   "title_original": "Design loft con bagno, 98 m², 3.850 €/mese",
+   "postal_code": "10115",
+   "district": "Mitte",
+   "address": "Novalisstraße, 10115 Berlin - Mitte",
+   "area_m2": 98,
+   "rent_eur": 3850.0,
+   "rent_type": "warm",
+   "rent_cold_eur": null,
+   "service_charges_eur": null,
+   "rent_warm_eur": 3850.0,
+   "vat_extra": null,
+   "price_per_m2": 39.3,
+   "available_from": "01.01.2027",
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/33/3351d8c1-f7ec-49f5-9aad-ab7af113e6c8?rule=$_59.AUTO",
+   "also_on": [
+    {
+     "source": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/hochwertiges-designbuero-mit-loft-charme-duschbad-in-berlin-mitte/3592645416-277-9668"
+    },
+    {
+     "source": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/hochwertiges-designbuero-mit-loft-charme-duschbad-in-berlin-mitte/3580098018-277-9668"
+    },
+    {
+     "source": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/hochwertiges-designbuero-mit-loft-charme-duschbad-in-berlin-mitte/3598890619-277-9668"
+    },
+    {
+     "source": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/hochwertiges-designbuero-mit-loft-charme-duschbad-in-berlin-mitte/3604729411-277-9668"
+    },
+    {
+     "source": "ImmoScout24",
+     "url": "https://www.immobilienscout24.de/expose/400419989"
+    }
+   ],
+   "description": "Hochwertiges Designbüro mit Loft-Charme & Duschbad in Berlin Mitte | (Objekt-Nr.: 228423 C) Objektkategorie: Eigene Bürofläche Titel des Angebots: Sorgsam kuratiertes Designstudio - „all inclusive“ Beschreibung: Die Ponybox ist ein sorgsam kuratiertes Designstudio im Herzen von Berlin Mitte. Auf einer Fläche von 98... |  (Objekt-Nr.: 228423 C) Objektkategorie: Eigene Bürofläche Titel des Angebots: Sorgsam kuratiertes... 98 m² 3.850 € Bürosuche sharednc.com | 3.850 € | Beschreibung (Objekt-Nr.: 228423 C) Objektkategorie: Eigene Bürofläche Titel des Angebots: Sorgsam kuratiertes Designstudio - „all inclusive“ Beschreibung: Die Ponybox ist ein sorgsam kuratiertes Designstudio im Herzen von Berlin Mitte. Auf einer Fläche von 98 qm finden sich 10 vollwertige Arbeitsplätze, 3 Steh-Arbeitsmöglichkeiten, ein gläserner Konferenzraum, ein zusätzlicher Meetingraum, Duschbad und Teeküche. Die Raumgestaltung ist außerordentlich effizient, so daß trotz der vielen Möglichkeiten das typische weiträumige Gefühl Berliner Lofts erhalten bleibt. Die Ausstattung mit Vitra 04, System-180, Bene Pixel, Sedus, Herman Miller und dem Erco Lichtschienensystem ist hochwertig und nachhaltig. Der Mietpreis ist all inclusive. D.h. Raummiete, Möbel, Strom, Heizung und W-LAN sind im Preis enthalten. **Flexible Konditionen** Mindestlaufzeit: 3 Monate Kündigungsfrist: 30 Tage zum Monatsende Verfügbar ab: 01.01.2027 Möbliert: Ja Das Objekt ist ein in sich geschlossenes Designstudio zur alleinigen Nutzung durch den Mieter. Kein Teilen von Konferenz- oder Sanitär-Räumen. Kein Wirrwarr von Firmenschildern, sondern echte Exklusivität. Für die Einrichtung stehen Designer wie Charles Eames, George Nelson, Marten van Severin, Eero Aarnio, Rudolf Horn und andere. Ergonomie, Effizienz und der „Wohlfühlfaktor“ waren die Treiber. Hersteller wie Vitra, Bene, Sedus, Erco oder Buzzispace stehen für zeitlose Designqualität und herausragende Nachhaltigkeit. Einen Termin zur Besichtigung vereinbaren Sie am einfachsten direkt über unsere Online-Plattform https://www.shareDnC.com. Folgen Sie einfach dem unten stehenden Link, um weitere Informationen zum Angebot zu erhalten. Über den gelben Button \"Anbieter kontaktieren\" können Sie mit dem Vermieter in Kontakt treten. Link zum Angebot: https://www.sharednc.com/de/berlin/mitte-mieten-buero-228423 shareDnC ist Deutschlands führende Plattform für flexible Büros, Coworking und Shared Offices. Auf https://www.sharednc.com findest du das passende Büro für dein Busines",
+   "lat": 52.531890624999996,
+   "lng": 13.381778125,
+   "location_precise": false,
+   "score": 35,
+   "verdict": "no",
+   "summary": "Loft di design di 98 m² in Berlin Mitte, affitto 3.850 €/mese all‑inclusive, ma non specifica uso sportivo né altezza soffitto adeguata.",
+   "pros": [
+    "Design di alta qualità",
+    "Bagno con doccia",
+    "Arredamento incluso",
+    "Disponibile da 01.01.2027"
+   ],
+   "cons": [
+    "Altezza soffitto non indicata (probabile <2,80 m)",
+    "Nessuna indicazione di uso sport/fitness",
+    "Possibile rumore limitato per attività di pole dance",
+    "Nessun servizio spogliatoio o doccia per clienti"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Raum?",
+    "Ist die Nutzung als Sport- bzw. Tanzstudio (Pole Dance) erlaubt?",
+    "Gibt es eine Möglichkeit, eigene Pole-Stangen zu installieren oder vorhandene zu nutzen?",
+    "Sind Umkleideräume bzw. Duschen für Kunden vorhanden?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Loft in Berlin Mitte (Objekt‑Nr. 228423). Könnten Sie mir bitte weitere Details zur Deckenhöhe und zur Nutzung als Pole‑Dance‑Studio geben? Ich würde das Objekt gern besichtigen. Vielen Dank! [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 3,
+   "offer_type": "affitto_locale",
+   "excluded_reason": null,
+   "sport_use": "non_detto",
+   "first_seen": "2026-11-30T16:12:33+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -8324,7 +8389,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -8397,7 +8462,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:31+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -8455,7 +8520,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -8514,7 +8579,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -8573,7 +8638,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -8632,7 +8697,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -8691,7 +8756,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -8749,7 +8814,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -8807,7 +8872,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -8867,7 +8932,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -8926,7 +8991,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -8985,7 +9050,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -9527,76 +9592,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-05T14:25:22+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
-   "active": true
-  },
-  {
-   "id": "ka-3592662872",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/historische-buero-remise-mit-dachterrasse-in-berlin-mitte-stilvoll-arbeiten/3592662872-277-9668",
-   "source": "Kleinanzeigen",
-   "title": "Ufficio storico con terrazza di 70 m² a Berlin-Mitte",
-   "profile": "pole",
-   "kind": "Ufficio",
-   "title_original": "Ufficio storico con terrazza di 70 m² a Berlin-Mitte",
-   "postal_code": "10115",
-   "district": "Mitte",
-   "address": "Krausnickstraße, 10115 Berlin - Mitte",
-   "area_m2": 70,
-   "rent_eur": 2000.0,
-   "rent_type": "kalt",
-   "rent_cold_eur": 2000.0,
-   "service_charges_eur": null,
-   "rent_warm_eur": null,
-   "vat_extra": null,
-   "price_per_m2": 28.6,
-   "available_from": "Sofort",
-   "floor": "Souterrain/seminterrato",
-   "ceiling_height_m": null,
-   "commission": null,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/35/356c2789-a68b-4e32-b35b-efc822f2d5ee?rule=$_59.AUTO",
-   "also_on": [
-    {
-     "source": "Kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/historische-buero-remise-mit-dachterrasse-in-berlin-mitte-stilvoll-arbeiten/3598892158-277-9668"
-    },
-    {
-     "source": "Kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/historische-buero-remise-mit-dachterrasse-in-berlin-mitte-stilvoll-arbeiten/3604730926-277-9668"
-    }
-   ],
-   "description": "Historische Büro-Remise mit Dachterrasse in Berlin-Mitte – stilvoll arbeiten | (Objekt-Nr.: 227835 AH) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: Raum A Beschreibung: Kurz und knapp Sie erhalten: - einen rund 70 qm großen abschließbaren Büroraum - optimal geschnitten, um bis zu 10 Personen bequem aufzunehm... |  (Objekt-Nr.: 227835 AH) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: Raum... 70 m² 2.000 € Bürosuche sharednc.com | 2.000 € | Beschreibung (Objekt-Nr.: 227835 AH) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: Raum A Beschreibung: Kurz und knapp Sie erhalten: - einen rund 70 qm großen abschließbaren Büroraum - optimal geschnitten, um bis zu 10 Personen bequem aufzunehmen - höhenverstellbare Tische und bequeme Bürostühle können auf Wunsch übernommen werden - Inklusive Mitnutzung des ca. 70 qm großen Aufenthalts-/Ess-/Gemeinschafsbereichs, sowie der Küche, des Duschbads und WCs - Inklusive Zugang zur Ca. 200 qm großen Dachterrasse - DV-Verkabelung, separater LAN/W-LAN Anschluss - Fahrradstellplätze auf dem Hof **Flexible Konditionen** Mindestlaufzeit: 12 Monate Kündigungsfrist: 2 Wochen zum Monatsende Verfügbar ab: Sofort Möbliert: Ja Büro-Remise am Monbijoupark – 200 m² für alle, die keine Glasfassade wollen In einer der begehrtesten Straßen Berlin-Mittes, zurückgesetzt in einem liebevoll gepflegten Innenhof, liegt diese exklusive Büro-Remise. Wer sich vom Einheitslook klassischer Bürohäuser abheben will, findet hier das Gegenteil: Sichtmauerwerk aus historischem Ziegel, Gewölbedecken im Lagerbereich, große Fenster und Lichtkuppeln, die trotz Souterrainlage für eine helle, freundliche Arbeitsatmosphäre sorgen. Verglaste Trennwände verbinden Offenheit mit Konzentration. Auf ca. 200 m² verteilen sich ein großzügiges Großraumbüro, drei abgeschlossene Büroräume, ein Lagerraum, eine moderne Küche sowie Duschbad und WC. Dazu kommt die Mitnutzung der ca. 200 m² großen Dachterrasse und Fahrradstellplätze im Hof. Ruhig genug, um sich auf die eigenen Ziele zu konzentrieren. Zentral genug, um Kunden in eines der vielen Restaurants der Umgebung einzuladen – Monbijoupark, Museumsinsel und das Spreeufer liegen fußläufig, U- und S-Bahn in unmittelbarer Nähe. Einen Termin zur Besichtigung vereinbaren Sie am einfachsten direkt über unsere Online-Plattform https://www.shareDnC.com. Folgen Sie einfach dem unten stehenden Link, um weitere Informationen zum Angebot zu erhalten. Über den gelben Button \"Anbieter kontaktie",
-   "lat": 52.530496093749996,
-   "lng": 13.38259453125,
-   "location_precise": false,
-   "score": 35,
-   "verdict": "no",
-   "summary": "Spazio ufficio di 70 m² con terrazza, ma non specifica altezza soffitto né idoneità per attività sportiva; probabilmente inadatto per uno studio di pole dance.",
-   "pros": [
-    "Affitto entro il budget (2000 €)",
-    "Terrassa di 200 m² a disposizione",
-    "Cucina, doccia e WC inclusi",
-    "Posizione centrale a Mitte"
-   ],
-   "cons": [
-    "Altezza soffitto non indicata (probabile insufficiente)",
-    "Uso sportivo non menzionato, possibile divieto rumore",
-    "Spazio chiuso, non un loft/Altbau tipico per pole",
-    "Possibile presenza di pareti/colonne interne"
-   ],
-   "questions_de": [
-    "Wie hoch ist die Deckenhöhe im Raum A?",
-    "Ist die Decke tragfähig für feste Pole‑Stangen oder gibt es die Möglichkeit, freistehende Pole zu installieren?",
-    "Gibt es Einschränkungen bezüglich Lärm, Musik oder sportlicher Aktivitäten im Raum?",
-    "Ist eine Nutzungsänderung zu \"Sport/Freizeit\" ohne großen Aufwand möglich?"
-   ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für den angebotenen Büroraum in Berlin-Mitte. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zur Möglichkeit einer sportlichen Nutzung (Pole‑Dance) mitteilen? Ich würde gern einen Besichtigungstermin vereinbaren. Vielen Dank! [Name]",
-   "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 3,
-   "offer_type": "affitto_locale",
-   "excluded_reason": null,
-   "sport_use": "non_detto",
-   "first_seen": "2026-12-07T22:44:58+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -9660,7 +9656,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-07T22:49:35+00:00",
-   "last_seen": "2026-12-26T21:01:03+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -9715,7 +9711,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-07T22:49:36+00:00",
-   "last_seen": "2026-12-26T21:01:03+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -10193,7 +10189,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-16T23:35:58+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -10311,7 +10307,7 @@
    "excluded_reason": "Affitto a ore o a giornata",
    "sport_use": "non_detto",
    "first_seen": "2026-12-17T11:48:50+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -10371,7 +10367,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-17T21:21:58+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -10430,7 +10426,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-19T10:54:05+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -10618,6 +10614,79 @@
    "active": true
   },
   {
+   "id": "ka-3508511209",
+   "url": "https://www.immowelt.de/expose/d0e96f01-6996-4454-927d-82a341cc9ccf",
+   "source": "Immowelt",
+   "title": "Studio di danza 130 m² a Prenzlauer Berg (affitto orario)",
+   "profile": "pole",
+   "kind": "Studio",
+   "title_original": "Studio di danza 130 m² a Prenzlauer Berg (affitto orario)",
+   "postal_code": "10405",
+   "district": "Prenzlauer Berg",
+   "address": "Immanuelkirchstraße, Prenzlauer Berg",
+   "area_m2": 130,
+   "rent_eur": 1999,
+   "rent_type": null,
+   "rent_cold_eur": 1999,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 15.4,
+   "available_from": null,
+   "floor": "piano terra",
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bfca15f1-ebf4-4987-9c73-0c234b3211e0?rule=$_59.AUTO",
+   "also_on": [
+    {
+     "source": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/tanzstudio-raum-tanz-yoga-bewegung-sport-in-prenzlauer-berg/3551344997-277-3492"
+    },
+    {
+     "source": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/tanz-yoga-bewegung-sport-tanzstudio-in-prenzlauer-berg/3508511209-277-3492"
+    },
+    {
+     "source": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/tanzstudio-raum-tanz-yoga-bewegung-sport-in-prenzlauer-berg/3601869759-277-3492"
+    }
+   ],
+   "description": "Tanzstudio in der Immanuelkirchstraße (stundenweise) | Tanz Yoga Sport Bewegung Tanzstudio 130 m², stundenweise zu vermieten, langfristige Mieter für regelmäßige Kurse gesucht. Parkett, 7,5 m Spiegelwand, Soundanlage, zwei WCs. Kein eigener Mietvertrag für die ganze Fläche. || Tanzstudio, Raum, Tanz, Yoga, Bewegung, Sport in Prenzlauer Berg | Tanzstudio in Prenzlauer Berg (Winskiez) stundenweise zu vermieten | 130 qm | Workshops & Kurse ✨ Wunderschönes Tanzstudio im Winskiez in Prenzlauer Berg zu vermieten! Unser helles und großzügiges Studio bietet auf 130 qm viel Platz für Tanz, Be... |  Tanzstudio in Prenzlauer Berg (Winskiez) stundenweise zu vermieten | 130 qm | Workshops & Kurse ✨... 130 m² VB Von Privat | VB | Beschreibung Tanzstudio in Prenzlauer Berg (Winskiez) stundenweise zu vermieten | 130 qm | Workshops & Kurse ✨ Wunderschönes Tanzstudio im Winskiez in Prenzlauer Berg zu vermieten! Unser helles und großzügiges Studio bietet auf 130 qm viel Platz für Tanz, Bewegung, Workshops, Seminare und weitere kreative Formate. Ausstattung: * 130 qm großer Raum * Parkettboden * 7,5 Meter lange Spiegelwand * Musikanlage mit Bluetooth * Klavier * 2 Toiletten * Luftentfeuchter & Luftreiniger * ️ Ventilatoren * Getränke zur Selbstbedienung / Selbstzahlung Anmietung: Das Studio kann stundenweise in den jeweils freien Zeiten angemietet werden. Aktuelle Verfügbarkeiten: https://docs.google.com/spreadsheets/d/1nElMzeSqeoHMXD6jURaW44HhxABef0Uxw6Cam7PV224/edit?usp=sharing Anmietungen für Workshops am Wochenende sind ebenfalls möglich. Wir suchen außerdem langfristige Mieter*innen für regelmäßige Tanzkurse, Bewegungsangebote, Seminare oder ähnliche Formate. Ob einzelne Stunden, regelmäßige Termine oder ein Workshop am Wochenende – meldet euch gerne bei Interesse! Wir freuen uns auf eure Nachricht. BEAUTIFUL DANCE STUDIO FOR RENT IN PRENZLAUER BERG (WINSKIEZ) ✨ Beautiful and spacious dance studio available for hourly rental in Berlin Prenzlauer Berg! Our bright 130 sqm studio is perfect for dance classes, workshops, seminars, movement practices and other creative formats. Facilities: * 130 sqm studio * Wooden parquet floor * 7.5-meter-long mirror wall * Sound system with Bluetooth * Piano * 2 toilets * Dehumidifier & air purifier * ️ Fans * Drinks available on a self-service / self-payment basis Rental: The studio is available for hourly rental during the open time slots. Check current availability here: https://docs.google.com/spreadsheets/d/1nElMzeSqeoHMXD6jURaW44HhxA",
+   "lat": 52.532701,
+   "lng": 13.4232129,
+   "location_precise": false,
+   "score": 32,
+   "verdict": "no",
+   "summary": "Studio di danza di 130 m² in affitto orario, con parquet, specchi e due WC, ma non è disponibile per affitto intero mensile.",
+   "pros": [
+    "Spazio ampio (130 m²)",
+    "Parquet e specchi già presenti",
+    "Due WC",
+    "Posizione centrale a Prenzlauer Berg"
+   ],
+   "cons": [
+    "Affitto solo orario, non intero",
+    "Altezza soffitto non specificata",
+    "Nessuna informazione su eventuali costi mensili o spese",
+    "Possibile necessità di cambio destinazione d'uso per pole dance"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Studio?",
+    "Entsteht ein monatlicher Grundmietpreis oder nur Stundenpreise?",
+    "Sind Umbauten für Pole‑Fitness (z. B. tragende Decke) erlaubt?",
+    "Gibt es eine Genehmigung für sportliche Nutzung wie Pole‑Dance?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Tanzstudio in der Immanuelkirchstraße. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank! [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 3,
+   "offer_type": "affitto_a_ore",
+   "excluded_reason": "Affitto a ore o a giornata",
+   "sport_use": "possibile",
+   "first_seen": "2026-11-30T15:37:26+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
+   "active": true
+  },
+  {
    "id": "ka-3548492753",
    "url": "https://www.kleinanzeigen.de/s-anzeige/gut-geschnittene-buero-praxisflaeche-in-ruhiger-prenzlauer-berg-lage-provisionsfrei/3548492753-277-3493",
    "source": "Kleinanzeigen",
@@ -10674,7 +10743,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-11-30T22:07:31+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -10922,7 +10991,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-15T08:48:23+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -11047,7 +11116,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-11-30T16:09:13+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -11172,7 +11241,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -11296,7 +11365,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -11461,33 +11530,32 @@
    "location_precise": false,
    "score": 30,
    "verdict": "no",
-   "summary": "Loft ufficio arredato di 22 m² in Berlin-Mitte, con 4 posti di lavoro, affitto 1.200 €/mese. Spazio troppo piccolo e non adatto a pole dance.",
+   "summary": "Locale di 22 m², troppo piccolo per uno studio di pole dance e non specifica uso sportivo.",
    "pros": [
+    "Affitto molto basso",
     "Altezza soffitto >4 m",
-    "Posizione centrale a Mitte",
-    "Buona connessione con i mezzi pubblici",
-    "WC separati per uomini e donne"
+    "Buona connessione trasporti"
    ],
    "cons": [
-    "Superficie 22 m², inferiore al minimo richiesto di 70 m²",
-    "Non specificato se è consentito l'uso sportivo",
-    "Manca spogliatoio o doccia",
-    "Possibile presenza di attività d'ufficio limitanti per rumore"
+    "Superficie insufficiente (min 70 m²)",
+    "Nessuna indicazione di uso sportivo o cambio destinazione d'uso",
+    "Spazio attualmente arredato come ufficio, potrebbe richiedere rimozione arredi",
+    "Possibili restrizioni per rumore e attività fisica"
    ],
    "questions_de": [
-    "Ist die Nutzung als Sport- bzw. Pole‑Dance‑Studio erlaubt?",
-    "Gibt es Umkleideräume oder eine Dusche?",
-    "Wie hoch sind die Nebenkosten pro Monat?",
-    "Gilt die Kaltmiete ohne Mehrwertsteuer?"
+    "Ist die Nutzung als Sport- oder Tanzstudio (z.B. Pole Dance) erlaubt?",
+    "Gibt es eine Möglichkeit, die vorhandenen Büromöbel zu entfernen?",
+    "Sind Umbaumaßnahmen (z.B. Installation von Pole-Ständern) ohne Genehmigung möglich?",
+    "Wie hoch sind die Nebenkosten (Betriebskosten) pro Monat?"
    ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für das Loft in Berlin-Mitte und würde gern einen Besichtigungstermin vereinbaren. Könnten Sie mir bitte weitere Details zur Nutzung als Pole‑Dance‑Studio und zu den Nebenkosten mitteilen? Vielen Dank! [Name]",
+   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für das Loft in Berlin-Mitte und würde gerne wissen, ob eine Nutzung als Pole‑Dance‑Studio möglich ist. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 3,
    "offer_type": "affitto_locale",
    "excluded_reason": null,
-   "sport_use": "non_detto",
+   "sport_use": "escluso",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -11604,7 +11672,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-11-30T21:56:30+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -11664,7 +11732,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-11-30T21:59:01+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -11823,33 +11891,33 @@
    "location_precise": true,
    "score": 30,
    "verdict": "no",
-   "summary": "Ampio locale al piano terra con carattere storico, ma il prezzo supera il budget e mancano dati cruciali per uno studio di pole dance.",
+   "summary": "Locale ampio al piano terra con 236 m², ma affitto 5 921 € al mese supera il budget di 4 000 € e mancano informazioni critiche come l’altezza del soffitto.",
    "pros": [
-    "Superficie ampia (236 m²)",
-    "Piano terra con vetrine frontali",
-    "Carattere storico e doti architettoniche",
+    "Grande superficie open space",
+    "Carattere storico con pavimenti in legno",
+    "Vetrina frontale molto visibile",
     "Disponibile subito"
    ],
    "cons": [
-    "Affitto mensile 5.921 €, oltre il budget di 4.000 €",
-    "Altezza soffitto principale non indicata",
-    "Nessuna informazione su WC, doccia o spogliatoio",
-    "Uso sportivo non confermato"
+    "Affitto troppo alto rispetto al budget",
+    "Altezza soffitto non specificata (probabile insufficiente)",
+    "Nessuna indicazione su uso sportivo o carico strutturale",
+    "Spese condominiali non indicate"
    ],
    "questions_de": [
-    "Wie hoch ist die Deckenhöhe im Hauptgeschoss?",
-    "Sind WC und ggf. eine Dusche/Umkleide vorhanden?",
-    "Wie hoch sind die Nebenkosten monatlich?",
-    "Ist eine Nutzungsänderung für Sport/Fitness (Pole Dance) möglich?"
+    "Wie hoch ist die Deckenhöhe im Hauptbereich?",
+    "Ist die Decke tragfähig für feste Pole‑Stangen oder können freistehende Pole installiert werden?",
+    "Gibt es eine Genehmigung für sportliche Nutzung (Sport/Freizeit) oder ist eine Nutzungsänderung nötig?",
+    "Wie hoch sind die monatlichen Nebenkosten (Betriebskosten) und sind diese im Preis enthalten?"
    ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für die Gewerbefläche in der Winsstraße 48, Prenzlauer Berg. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
+   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für die Gewerbefläche in der Winsstraße 48, Prenzlauer Berg. Könnten Sie mir bitte weitere Details zur Deckenhöhe, Tragfähigkeit für Pole‑Stangen und zu den Nebenkosten mitteilen? Ich würde die Immobilie gern besichtigen. Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 3,
    "offer_type": "affitto_locale",
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-11-30T22:04:16+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -12033,7 +12101,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-11-30T22:06:04+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -12092,7 +12160,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-11-30T22:07:52+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -12152,7 +12220,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-01T07:45:44+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -12212,7 +12280,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-02T09:03:04+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -12528,7 +12596,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T11:52:07+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -12571,33 +12639,33 @@
    "location_precise": true,
    "score": 30,
    "verdict": "no",
-   "summary": "Locale di 54 m² al piano terra, prezzo 3.250 €/mese più spese, ma troppo piccolo per lo studio di pole dance richiesto.",
+   "summary": "Locale di 54 m² al piano terra, ideale per negozio o ristorante, ma troppo piccolo e senza informazioni sull’altezza del soffitto per uno studio di pole dance.",
    "pros": [
-    "Prezzo entro il budget",
-    "Posizione centrale in Friedrichshain",
+    "Posizione centrale su Frankfurter Allee",
     "Accesso diretto dalla strada",
-    "Spazio già ristrutturato"
+    "Spazio rinnovato con vetrate ampie",
+    "Cucina attrezzata"
    ],
    "cons": [
-    "Superficie insufficiente (minimo 70 m²)",
-    "Altezza soffitto non specificata",
-    "Nessuna indicazione di uso sportivo o isolamento acustico",
-    "Possibile conflitto con attività commerciali rumorose"
+    "Superficie inferiore ai 70 m² richiesti",
+    "Altezza del soffitto non specificata",
+    "Nessuna indicazione su possibilità di utilizzo sportivo",
+    "Possibili restrizioni di rumore in zona commerciale"
    ],
    "questions_de": [
     "Wie hoch ist die Deckenhöhe in diesem Objekt?",
-    "Ist die Nutzung als Sport- oder Tanzstudio laut Mietvertrag erlaubt?",
-    "Gibt es eine Schalldämmung oder Möglichkeiten zur Geräuschreduzierung?",
-    "Wie sind die sanitären Einrichtungen (WC, Umkleide, Dusche) ausgestattet?"
+    "Gibt es tragende Decken oder können freistehende Pole installiert werden?",
+    "Sind sportliche Aktivitäten wie Pole Dance oder laute Musik erlaubt?",
+    "Ist eine Nutzungsänderung zu Sport/Freizeit ohne Auflagen möglich?"
    ],
-   "contact_message_de": "Sehr geehrte Frau Zakai, ich interessiere mich für die Gewerbefläche in der Frankfurter Allee 52 und würde gerne einen Besichtigungstermin vereinbaren. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zur möglichen Nutzung als Pole‑Dance‑Studio mitteilen? Vielen Dank und freundliche Grüße, [Name]",
+   "contact_message_de": "Sehr geehrte Frau Zakai, ich interessiere mich für das Gewerbeobjekt in der Frankfurter Allee 52, 10247 Berlin. Könnten Sie mir bitte weitere Details zur Deckenhöhe, möglichen Sportnutzung und eventuellen Umbauoptionen mitteilen? Ich würde das Objekt gern besichtigen. Vielen Dank! Mit freundlichen Grüßen, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 3,
    "offer_type": "affitto_locale",
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T11:53:34+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -12721,7 +12789,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T11:54:18+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -12780,7 +12848,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-03T12:03:58+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -12958,7 +13026,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-03T12:05:49+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -13017,7 +13085,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:07:19+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -13075,7 +13143,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:07:41+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -13135,7 +13203,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -13195,7 +13263,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:24+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -13264,7 +13332,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-12-03T12:08:27+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -13323,7 +13391,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -13383,7 +13451,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -13622,7 +13690,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:55:15+00:00",
    "active": true
   },
   {
@@ -13681,7 +13749,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:55:37+00:00",
    "active": true
   },
   {
@@ -13741,7 +13809,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:55:37+00:00",
    "active": true
   },
   {
@@ -13800,7 +13868,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:55:37+00:00",
    "active": true
   },
   {
@@ -13859,7 +13927,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:55:37+00:00",
    "active": true
   },
   {
@@ -14155,7 +14223,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -14334,7 +14402,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-03T13:18:36+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -14583,7 +14651,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-12-04T19:47:46+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -14643,7 +14711,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-04T19:48:08+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -14946,7 +15014,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-06T14:29:56+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -15178,33 +15246,33 @@
    "location_precise": false,
    "score": 30,
    "verdict": "no",
-   "summary": "Locale destinato a cucina professionale, non idoneo per uno studio di pole dance per via dell'uso gastronomico e mancanza di informazioni su altezza e isolamento acustico.",
+   "summary": "Locale di 100 m² adibito a cucina professionale, non adatto a uno studio di pole dance per via dell'uso gastronomico e della mancanza di informazioni su altezza soffitto e isolamento acustico.",
    "pros": [
-    "Posizione centrale a Prenzlauer Berg",
-    "Superficie di 100 m²",
-    "Cucina completamente attrezzata",
-    "Spazio per eventi fino a 60 persone"
+    "Posizione centrale a Prenzlauer Berg",
+    "Spazio ampio di 100 m²",
+    "Possibilità di affitto flessibile (giornaliero/settimanalmente)",
+    "Proprietà senza provvigione"
    ],
    "cons": [
-    "Uso previsto per gastronomia, non per sport",
-    "Altezza soffitto non indicata, probabilmente insufficiente",
-    "Possibili restrizioni su rumore e vibrazioni",
-    "Impossibile installare pali senza autorizzazione"
+    "Uso previsto per cucina, non per attività sportiva",
+    "Altezza soffitto non indicata, probabilmente insufficiente per pali",
+    "Possibili restrizioni di rumore e vibrazioni",
+    "Mancano servizi come spogliatoi o docce per attività fitness"
    ],
    "questions_de": [
-    "Wie hoch ist die Deckenhöhe in diesem Objekt?",
-    "Ist eine Nutzung als Sport- oder Tanzstudio, insbesondere mit Pole‑Fitness, erlaubt?",
-    "Dürfen eigenständige Pole‑Stangen installiert werden oder gibt es bauliche Einschränkungen?",
-    "Gibt es Lärmschutzmaßnahmen oder Einschränkungen für laute Musik und Sprünge?"
+    "Wie hoch ist die Deckenhöhe im gesamten Raum?",
+    "Ist eine Nutzung als Sport- bzw. Tanzstudio (Pole‑Dance) zulässig?",
+    "Gibt es eine Möglichkeit, die Decke tragend zu nutzen oder selbsttragende Pole zu installieren?",
+    "Wie ist die Schalldämmung, insbesondere bei lauter Musik und Sprüngen?"
    ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für die Mietküche in Prenzlauer Berg und würde gerne mehr über die Möglichkeit einer Nutzung als Pole‑Fitness‑Studio erfahren. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank! [Name]",
+   "contact_message_de": "Sehr geehrte Damen und Herren,\nich interessiere mich für die Gewerbeeinheit in Prenzlauer Berg. Könnten Sie mir bitte weitere Details zur Deckenhöhe, zur möglichen Nutzung als Pole‑Dance‑Studio und zur Schalldämmung mitteilen? Ich würde die Räumlichkeiten gern besichtigen.\nMit freundlichen Grüßen,\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 3,
    "offer_type": "affitto_locale",
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-06T23:26:45+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -15449,7 +15517,7 @@
    "excluded_reason": "Postazione in coworking, non un locale intero",
    "sport_use": "escluso",
    "first_seen": "2026-12-07T17:05:30+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -15574,7 +15642,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-07T22:44:11+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -15597,7 +15665,7 @@
    "vat_extra": null,
    "price_per_m2": 56.0,
    "available_from": "Sofort",
-   "floor": "Souterrainlage",
+   "floor": "sottoterra",
    "ceiling_height_m": null,
    "commission": null,
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b8/b87db697-a469-4beb-b5e6-e887a392b24b?rule=$_59.AUTO",
@@ -15617,33 +15685,33 @@
    "location_precise": false,
    "score": 30,
    "verdict": "no",
-   "summary": "Locale di 25 m², troppo piccolo per uno studio di pole dance e senza indicazioni sull’altezza del soffitto.",
+   "summary": "Locale di 25 m², troppo piccolo e senza indicazioni sulla possibilità di attività sportive; non adatto a uno studio di pole dance.",
    "pros": [
-    "Posizione centrale a Mitte",
-    "Terrassa di 200 m² in comune",
-    "Cucina, doccia e WC condivisi",
-    "Flessibile durata contratto"
+    "Prezzo molto basso",
+    "Terrassa comune di 200 m²",
+    "Cucina, doccia e WC in uso comune",
+    "Posizione centrale a Mitte"
    ],
    "cons": [
     "Superficie insufficiente (<70 m²)",
-    "Altezza soffitto non specificata",
-    "Probabile presenza di rumore da altri uffici",
-    "Uso principale ufficio, non sportivo"
+    "Altezza soffitto non indicata, probabile insufficiente",
+    "Nessuna indicazione di uso sportivo o cambio destinazione d'uso",
+    "Possibile presenza di rumore/isolamento limitato per attività con musica"
    ],
    "questions_de": [
     "Wie hoch ist die Deckenhöhe im Raum B?",
-    "Ist die Nutzung als Sport- oder Tanzstudio erlaubt?",
-    "Wie hoch sind die Nebenkosten pro Monat?",
-    "Gibt es eine Möglichkeit, den Raum zu erweitern oder einen angrenzenden Bereich zu mieten?"
+    "Ist die Nutzung als Sport- oder Tanzstudio erlaubt bzw. eine Nutzungsänderung möglich?",
+    "Gibt es eine Möglichkeit, die Decke tragend zu nutzen oder eigene Pole zu installieren?",
+    "Wie hoch sind die Nebenkosten pro Monat?"
    ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für den Raum B in Berlin-Mitte und würde gern einen Besichtigungstermin vereinbaren. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zur erlaubten Nutzung als Pole‑Dance‑Studio mitteilen? Vielen Dank! [Name]",
+   "contact_message_de": "Guten Tag, ich interessiere mich für den Raum B in Berlin-Mitte und würde gern einen Besichtigungstermin vereinbaren. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zur möglichen Nutzung als Pole‑Dance‑Studio mitteilen? Vielen Dank!\\n[Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 3,
    "offer_type": "affitto_locale",
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-07T22:45:20+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -15763,7 +15831,7 @@
    "excluded_reason": "Affitto a ore o a giornata",
    "sport_use": "non_detto",
    "first_seen": "2026-12-07T22:46:48+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -15822,7 +15890,7 @@
    "excluded_reason": "Postazione in coworking, non un locale intero",
    "sport_use": "non_detto",
    "first_seen": "2026-12-07T22:47:09+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -15881,7 +15949,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-07T22:47:52+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -15945,7 +16013,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-07T22:48:37+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -16005,76 +16073,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-07T22:49:32+00:00",
-   "last_seen": "2026-12-26T21:01:03+00:00",
-   "active": true
-  },
-  {
-   "id": "iw-bc93b6a5-4369-4356-b1ac-1925136cc07b",
-   "url": "https://www.immobilienscout24.de/expose/173459718",
-   "source": "ImmoScout24",
-   "title": "Bar/Café 100 m² in Mitte – affitto 1500 €",
-   "profile": "pole",
-   "kind": "Locale gastronomico",
-   "title_original": "Bar/Café 100 m² in Mitte – affitto 1500 €",
-   "postal_code": "10179",
-   "district": "Mitte",
-   "address": "Café zur Miete 100, 10179 Berlin",
-   "area_m2": 100,
-   "rent_eur": 1500.0,
-   "rent_type": "kalt",
-   "rent_cold_eur": 1500.0,
-   "service_charges_eur": null,
-   "rent_warm_eur": null,
-   "vat_extra": null,
-   "price_per_m2": 15.0,
-   "available_from": null,
-   "floor": null,
-   "ceiling_height_m": null,
-   "commission": true,
-   "image": "https://mms.immowelt.de/9/8/2/0/98202fec-2605-4d28-b193-3a9297de52f7.jpg?w=525&h=394",
-   "also_on": [
-    {
-     "source": "Immowelt",
-     "url": "https://www.immowelt.de/expose/6d94332a-4b3f-40f9-9939-9bba72b47b82"
-    },
-    {
-     "source": "Immowelt",
-     "url": "https://www.immowelt.de/expose/bc93b6a5-4369-4356-b1ac-1925136cc07b"
-    }
-   ],
-   "description": "1 / 11 1.500 € Kaltmiete Bar/Café zur Miete 100 m² Gastrofläche Mitte, Berlin (10179) Direkt los legen: Verkauf des Inventars und des Geschäftsbetriebes einer Pizzeria mit Bar. Neues Inventar im Wert von 145.000 Euro zzgl. 3,57% Provision inkl. MwSt – darunter Pizzaofen, Kaffeemaschin... || 1 / 11 Neu 1.500 € Kaltmiete Bar/Café zur Miete 100,1 m² Gastrofläche Mitte, Berlin (10179) Direkt los legen: Verkauf des Inventars und des Geschäftsbetriebes einer Pizzeria mit Bar. Neues Inventar im Wert von 145.000 Euro zzgl. 3,57% Provision inkl. MwSt – darunter Pizzaofen, Kaffeemaschin... || Neon-Bar und Pizzeria in Berlin-Mitte: Betrieb und Inventar zur Übernahme | Kaltmiete 1500 € | Verfügbar ab verfügbar | Provision für Mieter | Direkt los legen:\nVerkauf des Inventars und des Geschäftsbetriebes einer Pizzeria mit Bar.\nNeues Inventar im Wert von 145.000 Euro zzgl. 3,57% Provision inkl. MwSt – darunter Pizzaofen, Kaffeemaschine und Kühlschränke – wurde für diese stilvolle Bar & Café angeschafft. Erneuerte Elektrik, Akustikbeleuchtung und individuelle Farbgestaltung runden das hochwertige Ambiente ab.\nIm attraktiven Umfeld von KitKatClub, Tresor und OHM bietet der gut laufende Betrieb ab 12 Uhr Kaffee, Drinks und Snacks sowie einen Lieferservice.\nAlkoholausschank- und Gesundheitsamtsgenehmigung liegen vor und ermöglichen einen reibungslosen Betrieb.\nWeitere Investitionen sind nicht notwendig: Gastronomen und Investoren können einen etablierten Betrieb übernehmen und das erfolgreiche Geschäft direkt fortführen.\n\nDie 3,57% Provision inkl. MwSt fallen auf den Ablösebetrag an.\n\n🔎 Neugierig? Überzeugen Sie sich selbst und vereinbaren Sie eine unverbindliche Besichtigung!\n\n📊 Energiedaten: Bedarfsausweis, 132,23 kWh/(m²a), Energieklasse E Heizart: Nahversorgung, Heizung von 2007\n\n📞 +49 15888 641365 Davina Walendy VON-OTTO Immobilien Berlin\n\nHinweis: Einzelne Aufnahmen wurden mithilfe von KI digital aufbereitet. Die wesentlichen räumlichen und baulichen Gegebenheiten blieben unverändert. | Mitten im touristisch beliebten Mitte und in direkter Nachbarschaft zu den bekannten und gefragten Clubs KitKatClub, Tresor und OHM bietet dieser Standort ideale Voraussetzungen für dieses moderne Bar- und Café-Konzept.\nSehenswürdigkeiten, Kultur und das lebendige Berliner Nachtleben ziehen Touristen, internationale Gäste und Einheimische an.\nDie zentrale Erreichbarkeit und die Mischung aus Anwohnern, Berlin-Besuchern und Clubpublikum bietet eine vielseitige Kundenbasis.\nOb Kaffee und Sn",
-   "lat": 52.513203125000004,
-   "lng": 13.418730468749999,
-   "location_precise": false,
-   "score": 30,
-   "verdict": "no",
-   "summary": "Locale gastro di 100 m² in Mitte, affitto basso ma non adatto per uno studio di pole dance.",
-   "pros": [
-    "Posizione centrale vicino a club famosi",
-    "Affitto mensile di 1500 € (kalt)",
-    "Spazio di 100 m²",
-    "Inventario e attrezzature già presenti"
-   ],
-   "cons": [
-    "Uso previsto per ristorazione, sport non consentito",
-    "Altezza soffitto non indicata (probabile insufficiente)",
-    "Possibile necessità di cambio destinazione d'uso",
-    "Servizi sportivi (spogliatoi, docce) non menzionati"
-   ],
-   "questions_de": [
-    "Ist die Nutzung als Sport- bzw. Pole‑Dance‑Studio erlaubt?",
-    "Wie hoch ist die Deckenhöhe im gesamten Raum?",
-    "Gibt es tragende Decken oder können freistehende Pole installiert werden?",
-    "Ist eine Nutzungsänderung von Gastronomie zu Sport/Fitness möglich und welche Auflagen gibt es?"
-   ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für das Bar/Café in der Mitte (10179). Könnten Sie mir bitte mitteilen, ob eine Nutzung als Pole‑Dance‑Studio möglich ist und welche Deckenhöhe vorliegt? Ich würde gern einen Besichtigungstermin vereinbaren. Vielen Dank!\\n[Name]",
-   "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 3,
-   "offer_type": "cessione_attivita",
-   "excluded_reason": null,
-   "sport_use": "escluso",
-   "first_seen": "2026-12-07T22:49:34+00:00",
-   "last_seen": "2026-12-26T21:01:03+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -16133,7 +16132,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-07T22:49:34+00:00",
-   "last_seen": "2026-12-26T21:01:03+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -18578,7 +18577,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-12T08:54:50+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:55:37+00:00",
    "active": true
   },
   {
@@ -18818,7 +18817,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-13T03:00:24+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -18936,7 +18935,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-13T03:01:30+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -19548,79 +19547,6 @@
    "active": true
   },
   {
-   "id": "imo-GZ4NTG",
-   "url": "https://www.immobilienscout24.de/expose/400048352",
-   "source": "ImmoScout24",
-   "title": "Ufficio privato 34 m² a Mitte",
-   "profile": "pole",
-   "kind": "Ufficio",
-   "title_original": "Ufficio privato 34 m² a Mitte",
-   "postal_code": "10117",
-   "district": "Mitte",
-   "address": "Kronenstraße 63",
-   "area_m2": 34.0,
-   "rent_eur": 1890.0,
-   "rent_type": "kalt",
-   "rent_cold_eur": 1890.0,
-   "service_charges_eur": null,
-   "rent_warm_eur": null,
-   "vat_extra": null,
-   "price_per_m2": 55.6,
-   "available_from": "Sofort",
-   "floor": null,
-   "ceiling_height_m": null,
-   "commission": false,
-   "image": "https://cmcdn.de/img-service/gw613EJG_OCdAHicWKCYOHA_i9iNP51S87dBCmWWDEIVndHAWI94msRL9TL1YlW-LQs2SCgYv1fPsYSKOvgdwy9Q8T51CFzA8lRgVlpYVpWEwfbgiLFKwU20dNLmAqyPyJ3W65dsk_oOT80gr6hIWX0N7utQKbyGQQCPGiD25IgTe0VaFvutmBolotsYwQ9Fo;safescale=543x407,crop=543x407",
-   "also_on": [
-    {
-     "source": "Immowelt",
-     "url": "https://www.immowelt.de/expose/268bl658p7wg"
-    },
-    {
-     "source": "Immowelt",
-     "url": "https://www.immowelt.de/expose/f93c017a-512a-4346-bfb4-df5d0fa24592"
-    },
-    {
-     "source": "ImmoScout24",
-     "url": "https://www.immobilienscout24.de/expose/400419067"
-    }
-   ],
-   "description": "Top Premium 1/10 Privatbüro 34 m² | Berlin-Mitte | jetzt anfragen | provisionsfrei Merken Anzeige melden Quelle: www.immowelt.de Preis auf Anfrage 10117 Berlin Immobilientyp: Praxis, Praxishaus, Praxisfläche, Büro/Praxis, Bürogebäude, Bürofläche Die Büroimmobilie Kronenstraße 63 ist ein historisches Kontorhaus, das den architektonischen Charakter der Berliner Geschäftsbauten der 1920er Jahre bewahrt und mit zeitgemäßen Arbeitswelten verbindet. Das Gebäude wurde umfassend saniert und ... präsentiert sich heute als hochwertig revitalisierte Büroimmobilie mit offen gestalteten, lichtdurchfluteten Flächen. Historische Substanz trifft auf moderne, industriell geprägte Gestaltungselemente und schafft eine ausgewogene Verbindung aus Tradition und zeitgemäßem Design. Das Raumkonzept wird durch miteinander verbundene Gebäudeteile, großzügige Treppenanlagen sowie sorgfältig gestaltete Gemeinschaftsbereiche geprägt. Diese architektonischen Elemente fördern Austausch, Orientierung und eine angenehme Aufenthaltsqualität im Arbeitsalltag. Am Standort ist FORA als Coworking- und Büroanbieter vertreten und bietet flexible Arbeitslösungen für Einzelpersonen, Teams und Unternehmen. Das Angebot umfasst private Büros, offene Arbeitsbereiche, Meeting- [Mehr anzeigen] [Weniger anzeigen] || Modernes All-Inclusive Eckbüro für 3-6 Plätze in Berlin Mitte | Kaltmiete 1890 € | Verfügbar ab Sofort | provisionsfrei | (Objekt-Nr.: 228258 I)\n\nObjektkategorie: Abgeschlossener Büroraum\n\nTitel des Angebots: Friedrichstraße: Repräsentatives Eckbüro für 3–6 Personen | All-Inclusive\n\nBeschreibung: Helles Eckbüro mit Ausblick zum ruhigen Innenhof. Der Raum bietet Platz für 6 Arbeitsplätze und wurde im Jahr 2023 modernisiert . Die Pauschalmiete deckt die Nebenkosten ab, inklusive Strom, Reinigung sowie die Mitnutzung der Teeküche und des Flurbereichs.\n\n\n***Flexible Konditionen***\nMindestlaufzeit: 1 Monat\nKündigungsfrist: 30 Tage zum Monatsende\nVerfügbar ab: Sofort\n\nMöbliert: Ja\n\t\t\t\t\nACHTUNG: Die hier angegebene Fläche von 35qm, entspricht der kalkulatorischen Gesamtfläche inkl. der gemeinsam genutzten Gemeinschaftsflächen (ggf. Küche + Toiletten). \nDie reine Arbeitsfläche des hier angebotenen Büros beträgt 23qm.\n\t\t\t\t\nWir bieten in zentralster Lage direkt am Bahnhof Friedrichstraße ein bezugsfertiges, hochwertiges Eckbüro zur Untermiete an. Wir vergeben aktuell noch ein weiteres Büro an ein passendes Team. Hauptangebot: Büroraum 4 (Eckbüro) - Ideal für 3 bis 6 Arbeitsplätze. Alternative Option fü",
-   "lat": 52.5112731,
-   "lng": 13.3889185,
-   "location_precise": true,
-   "score": 30,
-   "verdict": "no",
-   "summary": "Ufficio chiuso di 34 m² in un edificio storico di Mitte, affitto freddo 1.890 €, ma troppo piccolo e non adatto a uno studio di pole dance.",
-   "pros": [
-    "Posizione centrale in Mitte",
-    "Spazio già ristrutturato e luminoso",
-    "Provisionsfrei (senza provvigione)",
-    "Disponibile subito"
-   ],
-   "cons": [
-    "Superficie solo 34 m² (meno del minimo richiesto)",
-    "Altezza soffitto non indicata, probabilmente insufficiente",
-    "Uso sportivo non menzionato, probabilmente vietato",
-    "Nessuna informazione su servizi igienici o docce"
-   ],
-   "questions_de": [
-    "Wie hoch ist die Deckenhöhe im Büro?",
-    "Ist die Nutzung für Sport, Tanz oder Pole‑Fitness erlaubt?",
-    "Gibt es eigene Toiletten und eine Dusche im Objekt?",
-    "Ist das Gebäude barrierefrei und gibt es einen Aufzug?"
-   ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für das Büro in der Kronenstraße 63. Könnten Sie mir bitte weitere Details zur Deckenhöhe, zur Nutzung für Pole‑Fitness und zu den sanitären Einrichtungen mitteilen? Ich würde das Objekt gern besichtigen. Vielen Dank! [Name]",
-   "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 3,
-   "offer_type": "affitto_locale",
-   "excluded_reason": null,
-   "sport_use": "escluso",
-   "first_seen": "2026-12-14T10:58:13+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
-   "active": true
-  },
-  {
    "id": "imo-H9Y4Z3",
    "url": "https://www.regionalimmobilien24.de/immobilien/expose/?id=108052487",
    "source": "regionalimmobilien24",
@@ -19676,7 +19602,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-15T08:49:07+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -20901,7 +20827,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-16T05:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -22083,7 +22009,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-17T21:22:41+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:55:37+00:00",
    "active": true
   },
   {
@@ -22541,33 +22467,33 @@
    "location_precise": true,
    "score": 30,
    "verdict": "no",
-   "summary": "Locale di alto livello con ampie superfici e soffitto alto, ma situato al sesto piano di un edificio ad uso ufficio, non adatto per attività sportive rumorose.",
+   "summary": "Locale di alto livello, 106 m², 3,1 m di altezza, ma destinato a uso ufficio e non consente attività sportive rumorose.",
    "pros": [
-    "Soffitto 3,1 m soddisfa l'altezza minima",
-    "Superficie 106 m² entro i limiti richiesti",
-    "Prezzo entro il budget (2500 €/mese)",
-    "Spese condominiali chiare (250 €/mese)"
+    "Altezza soffitto adeguata",
+    "Spazio ampio e luminoso",
+    "Prezzo entro il budget",
+    "Fornito di parcheggio e servizi di alta tecnologia"
    ],
    "cons": [
-    "Situato al 6° piano, difficile per attività con pole e rumore",
-    "Uso previsto per ufficio, non indicato per sport/fitness",
-    "Possibile necessità di cambio destinazione d'uso (costi e tempi)",
-    "Nessuna informazione su spogliatoi, docce o WC adeguati"
+    "Uso consentito solo per ufficio/buro",
+    "Possibili restrizioni per rumore e attività sportive",
+    "Piano alto, non ideale per accesso diretto pubblico",
+    "Nessuna informazione su spogliatoi o docce"
    ],
    "questions_de": [
-    "Ist die Nutzung als Sport- oder Tanzstudio (Pole Dance) zulässig?",
-    "Gibt es Möglichkeiten, die Deckenhöhe weiter zu erhöhen oder tragende Strukturen für Pole zu installieren?",
-    "Sind Umkleideräume, Duschen oder separate Toiletten vorhanden?",
-    "Wie hoch sind die Nebenkosten pro Quadratmeter und sind sie fix?"
+    "Ist die Nutzung als Sport- oder Tanzstudio im Mietvertrag zulässig?",
+    "Gibt es eine Möglichkeit, die Deckenhöhe für Pole-Installationen zu nutzen?",
+    "Sind Umbaumaßnahmen für ein Umkleide- und Duschbereich erlaubt?",
+    "Wie ist die Schallisolierung gegenüber den darüberliegenden bzw. darunterliegenden Einheiten?"
    ],
-   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für das Penthouse in der Döringstraße 2 und würde gerne einen Besichtigungstermin vereinbaren, um die Möglichkeiten einer Nutzung als Pole‑Dance‑Studio zu prüfen. Mit freundlichen Grüßen, [Name]",
+   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für das Penthouse in der Döringstraße 2 und würde gerne wissen, ob eine Nutzung als Pole‑Dance‑Studio möglich ist. Könnten wir einen Besichtigungstermin vereinbaren? Vielen Dank und freundliche Grüße, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 3,
    "offer_type": "affitto_locale",
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-18T21:22:32+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:55:37+00:00",
    "active": true
   },
   {
@@ -22627,7 +22553,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-19T02:16:01+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -22926,7 +22852,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-19T10:55:52+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:55:37+00:00",
    "active": true
   },
   {
@@ -22986,7 +22912,7 @@
    "excluded_reason": null,
    "sport_use": "possibile",
    "first_seen": "2026-12-20T20:43:56+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -23046,7 +22972,7 @@
    "excluded_reason": "Postazione in coworking, non un locale intero",
    "sport_use": "non_detto",
    "first_seen": "2026-12-21T13:06:22+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -23106,7 +23032,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-21T13:06:44+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -23165,7 +23091,7 @@
    "excluded_reason": "Affitto a ore o a giornata",
    "sport_use": "possibile",
    "first_seen": "2026-12-21T23:43:19+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -23230,7 +23156,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-22T12:50:43+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -23663,7 +23589,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-22T22:06:34+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -23728,7 +23654,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-22T22:06:55+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -24266,7 +24192,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-25T12:19:53+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -24503,7 +24429,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-25T12:21:18+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:55:37+00:00",
    "active": true
   },
   {
@@ -24622,7 +24548,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-25T22:05:48+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -24681,7 +24607,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-25T22:06:09+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -24740,7 +24666,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-26T21:01:24+00:00",
-   "last_seen": "2026-12-26T21:01:24+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -24864,6 +24790,65 @@
    "active": true
   },
   {
+   "id": "imo-HBKVH9",
+   "url": "https://www.immowelt.de/expose/26b6ewulv7h6",
+   "source": "Immowelt",
+   "title": "Ufficio ristrutturato a Prenzlauer Berg, 27 m², 1.090 € warm",
+   "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": "Riesiger, frisch renovierter Büroraum – Prenzlauer Berg, möbliert & 24/7",
+   "postal_code": "10439",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": 27.0,
+   "rent_eur": 1090.0,
+   "rent_type": "warm",
+   "rent_cold_eur": null,
+   "service_charges_eur": null,
+   "rent_warm_eur": 1090.0,
+   "vat_extra": true,
+   "price_per_m2": 40.4,
+   "available_from": "Sofort",
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://cmcdn.de/img-service/gw613EJG_OCdAHicWKCYOHHs7JRFzKsOtWanyACVhinLrJrJ7iSH1TH6w2jJBMufYkx9Paa3xfUPNexG_yu0KfWQhaPloEmXc_Zx3i9D4f-EyN3Y72QERmNsZTOIw_PiaFRlTes7N1E-O4SWgyw6KrQNMkXqlnKmAqycs1mxOjEa7N_Tc78R9hCqm50XkH8EM;safescale=543x407,crop=543x407",
+   "also_on": [],
+   "description": "Top Premium Neu 1/10 Riesiger, frisch renovierter Büroraum – Prenzlauer Berg, möbliert & 24/7 Merken Anzeige melden Quelle: www.immowelt.de 1.090,00 € Warmmiete 10439 Berlin Immobilientyp: Praxis, Praxishaus, Praxisfläche, Büro/Praxis, Bürogebäude, Bürofläche (Objekt-Nr.: 224720 JP) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: Office 1 ***Flexible Konditionen*** Mindestlaufzeit: Keine Kündigungsfrist: 30 Tage zum Monatsende Verfügbar ab: Sofort Möbliert: Ja ACHTUNG: Die hier ... angegebene Fläche von 27qm, entspricht der kalkulatorischen Gesamtfläche inkl. der gemeinsam genutzten Gemeinschaftsflächen (ggf. Küche + Toiletten). Die reine Arbeitsfläche des hier angebotenen Büros beträgt 18qm. Unser frisch renoviertes Büro in Prenzlauer Berg (Nähe S-Bahn Schönhauser Allee) liegt in einer ruhigen Seitenstraße und bietet Cafés, Restaurants und Geschäfte in der Nähe. Inkl. Möblierung, 1000 Mbit-Internet, Meetingraum, wöchentlicher Reinigung und optionalem Stauraum. Je Raum: 1090€ + 19% Mwst. (Office 1 und Office 2 sind aktuell verfügbar), max. 4 Personen (jede weitere Person: 150€ zzgl. Mwst.) Einen Termin zur Besichtigung vereinbaren Sie am einfachsten direkt über unsere Online-Plattform https://www.shareDnC.com. [Mehr anzeigen] [Weniger anzeigen] | Warmmiete",
+   "lat": 52.5482109375,
+   "lng": 13.41494140625,
+   "location_precise": false,
+   "score": 30,
+   "verdict": "no",
+   "summary": "Ufficio ristrutturato di 27 m² a Prenzlauer Berg, affitto 1.090 € warm, ma troppo piccolo e non adatto a uno studio di pole dance.",
+   "pros": [
+    "Posizione centrale vicino S‑Bahn",
+    "Ristrutturato e arredato",
+    "Disponibilità immediata"
+   ],
+   "cons": [
+    "Superficie solo 27 m² (meno del minimo richiesto)",
+    "Altezza soffitto non indicata, probabilmente insufficiente",
+    "Uso commerciale di tipo ufficio, non sport/fitness",
+    "Prezzo include IVA, ma non sono note spese aggiuntive"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe im Büro?",
+    "Gibt es die Möglichkeit, die Räumlichkeiten für sportliche Aktivitäten wie Pole Dance zu nutzen?",
+    "Sind bauliche Veränderungen, z. B. das Anbringen von Pole-Ständern, erlaubt?",
+    "Wie hoch sind die Nebenkosten bzw. die Warmmiete inklusive aller Betriebskosten?"
+   ],
+   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für das angebotene Büro in Prenzlauer Berg und würde gerne einen Besichtigungstermin vereinbaren. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zu möglichen Nutzungsänderungen für sportliche Aktivitäten mitteilen? Vielen Dank und freundliche Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 3,
+   "offer_type": "affitto_locale",
+   "excluded_reason": null,
+   "sport_use": "escluso",
+   "first_seen": "2026-12-27T11:55:37+00:00",
+   "last_seen": "2026-12-27T11:55:37+00:00",
+   "active": true
+  },
+  {
    "id": "ka-3567388955",
    "url": "https://www.kleinanzeigen.de/s-anzeige/praxisraum-studio-fuer-yoga-koerperarbeit-therapie/3567388955-277-3353",
    "source": "Kleinanzeigen",
@@ -24920,7 +24905,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-11-30T21:55:47+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -24989,7 +24974,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-11-30T22:06:26+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -25047,7 +25032,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:38+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:55:37+00:00",
    "active": true
   },
   {
@@ -25783,7 +25768,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-18T02:26:16+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -26020,7 +26005,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-11-30T16:12:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -26203,7 +26188,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-04T19:51:45+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -26460,7 +26445,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-07T22:47:30+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -27210,7 +27195,7 @@
    "title_original": "Ufficio chiuso con soffitti alti e fascino storico a Prenzlauer Berg",
    "postal_code": "10405",
    "district": "Prenzlauer Berg",
-   "address": null,
+   "address": "Saarbrücker Straße, 10405 Pankow - Prenzlauer Berg",
    "area_m2": 12.0,
    "rent_eur": 750.0,
    "rent_type": "kalt",
@@ -27261,7 +27246,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-14T10:54:14+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -27926,7 +27911,7 @@
    "excluded_reason": "Postazione in coworking, non un locale intero",
    "sport_use": "non_detto",
    "first_seen": "2026-12-21T13:05:39+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -28113,7 +28098,7 @@
    "excluded_reason": "Postazione in coworking, non un locale intero",
    "sport_use": "escluso",
    "first_seen": "2026-12-22T22:05:52+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -28410,7 +28395,80 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-11-30T22:06:47+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
+   "active": true
+  },
+  {
+   "id": "ka-3587618587",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/high-end-songwriting-und-recording-studio-in-berlin-abgeschlossener-bueroraum/3587618587-277-3519",
+   "source": "Kleinanzeigen",
+   "title": "Studio di registrazione 15 m² in Brunnenstraße",
+   "profile": "pole",
+   "kind": "Studio",
+   "title_original": "Studio di registrazione 15 m² in Brunnenstraße",
+   "postal_code": "10119",
+   "district": "Mitte",
+   "address": "Brunnenstraße",
+   "area_m2": 15,
+   "rent_eur": 800.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 800.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": false,
+   "price_per_m2": 53.3,
+   "available_from": "Sofort",
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/46/469f0f87-3dd0-4e09-832c-bf0035077a61?rule=$_59.AUTO",
+   "also_on": [
+    {
+     "source": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/high-end-songwriting-und-recording-studio-in-berlin-abgeschlossener-bueroraum/3592661647-277-3519"
+    },
+    {
+     "source": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/high-end-songwriting-und-recording-studio-in-berlin-abgeschlossener-bueroraum/3598890992-277-3519"
+    },
+    {
+     "source": "Kleinanzeigen",
+     "url": "https://www.kleinanzeigen.de/s-anzeige/high-end-songwriting-und-recording-studio-in-berlin-abgeschlossener-bueroraum/3604729852-277-3519"
+    }
+   ],
+   "description": "High-End Songwriting und Recording Studio in Berlin: abgeschlossener Büroraum | (Objekt-Nr.: 226300 BI) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: kleines Studio Flexible Konditionen Mindestlaufzeit: Keine Kündigungsfrist: 2 Wochen zum Monatsende Verfügbar ab: Sofort Möbliert: Ja Unsere Studios sind Hi... |  (Objekt-Nr.: 226300 BI) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: kleines... 15 m² 800 € Bürosuche sharednc.com | 800 € | Beschreibung (Objekt-Nr.: 226300 BI) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: kleines Studio **Flexible Konditionen** Mindestlaufzeit: Keine Kündigungsfrist: 2 Wochen zum Monatsende Verfügbar ab: Sofort Möbliert: Ja Unsere Studios sind High End Songwriting und Recording Studios, die sich auch wunderbar zum produzieren und mischen eignen. Gelegen in der Brunnenstraße, fußläufig von der Rosenthaler und der Torstraße entfernt und mit einem wunderschönen Blick auf den idyllischen Weinbergspark, versprühen die Studios einen einzigartigen Vibe, der alle Kreativen sofort in seinen Bann zieht. Es erwarten Euch ein Studio, zwei Bäder mit Dusche, eine Küche und auf Wunsch ein extra Meetingraum. Das Ganze verteilt auf zwei Etagen, mit Café, Tee und Wasser inklusive. Egal ob Mac oder PC: wir sind auf alle Anschlüsse vorbereitet. Einfach Rechner mitbringen, anschließen und gib ihm! Das Studio kostet 150€ pro Tag. Der Meetingraum kann bei Bedarf für 50€ dazugebucht werden. Wir freuen uns auf Euch! Einen Termin zur Besichtigung vereinbaren Sie am einfachsten direkt über unsere Online-Plattform https://www.shareDnC.com. Folgen Sie einfach dem unten stehenden Link, um weitere Informationen zum Angebot zu erhalten. Über den gelben Button \"Anbieter kontaktieren\" können Sie mit dem Vermieter in Kontakt treten. Link zum Angebot: https://www.sharednc.com/de/berlin/High-End-Songwriting-und-Recording-Studio shareDnC ist Deutschlands führende Plattform für flexible Büros, Coworking und Shared Offices. Auf https://www.sharednc.com findest du das passende Büro für dein Business. Die größte Auswahl an flexiblen Büros, Coworking Spaces oder Bürogemeinschaften - vom einzelnen Schreibtischplatz bis zum kompletten Büro. Alle Büros 100% provisionsfrei, mit All-in-Mieten, sofort verfügbar und mit flexiblen Vertragslaufzeiten! # Ausstattung Es erwarten Euch ein Studio, zwei Bäder mit Dusche, eine Küche und auf Wunsch ein extra Meetingraum. Das Ganze verteilt auf zwei Etagen, mit Café, Tee und Wasser inklusiv",
+   "lat": 52.52674609375,
+   "lng": 13.410554687500001,
+   "location_precise": false,
+   "score": 22,
+   "verdict": "no",
+   "summary": "Locale di 15 m², troppo piccolo e senza informazioni su altezza soffitto o capacità di supportare pali per pole dance.",
+   "pros": [
+    "Prezzo mensile basso",
+    "Disponibilità immediata",
+    "Arredato e pronto all'uso",
+    "Posizione centrale (Mitte)"
+   ],
+   "cons": [
+    "Superficie insufficiente (minimo 70 m²)",
+    "Altezza soffitto non indicata, probabilmente insufficiente",
+    "Nessuna indicazione su struttura portante per pali",
+    "Uso previsto per registrazione, non per attività sportiva"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe des Raumes?",
+    "Ist die Decke tragfähig bzw. können dort freistehende Pole installiert werden?",
+    "Gibt es Lärmschutzmaßnahmen, sodass laute Musik und Sprünge erlaubt sind?",
+    "Ist eine Umnutzung zu Sport/Fitness (Nutzungsänderung) möglich?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das angebotene Studio in der Brunnenstraße und würde gerne mehr über die Deckenhöhe und die Möglichkeit einer Sportnutzung erfahren. Könnten wir einen Besichtigungstermin vereinbaren? Viele Grüße, [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 3,
+   "offer_type": "affitto_locale",
+   "excluded_reason": null,
+   "sport_use": "non_detto",
+   "first_seen": "2026-12-02T09:04:07+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -28469,7 +28527,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:02+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -28545,15 +28603,15 @@
    "address": "10117 Berlin - Mitte",
    "area_m2": 310.87,
    "rent_eur": 18500.0,
-   "rent_type": "kalt",
-   "rent_cold_eur": 18500.0,
+   "rent_type": "warm",
+   "rent_cold_eur": null,
    "service_charges_eur": null,
-   "rent_warm_eur": null,
+   "rent_warm_eur": 18500.0,
    "vat_extra": null,
    "price_per_m2": 59.5,
    "available_from": null,
    "floor": "piano terra e 1° piano",
-   "ceiling_height_m": null,
+   "ceiling_height_m": 4.0,
    "commission": null,
    "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/ba0907ff-a1c1-4cee-a9c4-760c8962619c?rule=$_59.AUTO",
    "also_on": [
@@ -28576,33 +28634,33 @@
    "location_precise": false,
    "score": 22,
    "verdict": "no",
-   "summary": "Spazio loft di 310 m² in zona Mitte, troppo grande e costoso per il budget di 4 000 €/mese richiesto per uno studio di pole dance.",
+   "summary": "Spazio loft di 310 m² in zona Mitte, con due livelli, altezza fino a 4 m, ma prezzo molto al di sopra del budget (18.500 €/mese) e superficie superiore al massimo richiesto.",
    "pros": [
     "Posizione centrale in Mitte",
     "Altezza soffitto fino a 4 m",
-    "Ampia superficie open‑space",
-    "Design industriale di pregio"
+    "Design industriale con ampie vetrate",
+    "Due livelli flessibili"
    ],
    "cons": [
-    "Superficie 310 m² supera il massimo richiesto (250 m²)",
-    "Affitto 18 500 €/mese molto oltre il budget di 4 000 €/mese",
-    "Uso previsto per retail/brand, non indicato per sport o danza",
-    "Nessuna informazione su servizi come spogliatoi o docce"
+    "Affitto 18.500 €/mese, ben oltre il budget di 4.000 €/mese",
+    "Superficie 310 m² supera il massimo richiesto di 250 m²",
+    "Nessuna indicazione di uso sportivo o possibilità di installare pali",
+    "Possibili restrizioni d'uso per attività di fitness"
    ],
    "questions_de": [
-    "Ist die Fläche für sportliche Aktivitäten wie Pole‑Dance zulässig?",
-    "Gibt es Umkleideräume bzw. Duschen?",
-    "Wie hoch ist die Deckenhöhe im Erdgeschoss und im 1. Obergeschoss genau?",
-    "Sind Nebenkosten (Betriebskosten) separat zu zahlen und wie hoch sind sie?"
+    "Ist die Nutzung als Sport- bzw. Tanzstudio (Pole Dance) zulässig?",
+    "Sind Umbauten wie das Anbringen von freistehenden Pole-Stangen ohne bauliche Änderungen möglich?",
+    "Wie hoch sind die Nebenkosten bzw. Betriebskosten pro Monat?",
+    "Gibt es eine Mindestmietdauer oder Kündigungsfristen?"
    ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für die Loft‑Fläche in Mitte (310 m²). Könnten Sie mir bitte weitere Details zu den Nebenkosten, den vorhandenen Sanitäranlagen und der zulässigen Nutzung für Pole‑Dance mitteilen? Ich würde die Immobilie gern besichtigen. Vielen Dank! [Name]",
+   "contact_message_de": "Sehr geehrte Damen und Herren, ich interessiere mich für das Loft in Mitte (310 m²). Könnten wir einen Besichtigungstermin vereinbaren? Mit freundlichen Grüßen, [Name]",
    "analyzed_by": "ai:openai/gpt-oss-120b",
    "analysis_version": 3,
    "offer_type": "affitto_locale",
    "excluded_reason": null,
-   "sport_use": "escluso",
+   "sport_use": "non_detto",
    "first_seen": "2026-12-06T23:26:01+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -29324,7 +29382,7 @@
    "excluded_reason": "Postazione in coworking, non un locale intero",
    "sport_use": "escluso",
    "first_seen": "2026-12-21T13:06:01+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -29501,7 +29559,7 @@
    "excluded_reason": "Postazione in coworking, non un locale intero",
    "sport_use": "escluso",
    "first_seen": "2026-12-22T22:07:58+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -29561,7 +29619,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-22T22:08:19+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:55:37+00:00",
    "active": true
   },
   {
@@ -29620,79 +29678,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-11-30T22:07:09+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
-   "active": true
-  },
-  {
-   "id": "ka-3587618587",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/high-end-songwriting-und-recording-studio-in-berlin-abgeschlossener-bueroraum/3587618587-277-3519",
-   "source": "Kleinanzeigen",
-   "title": "Studio di registrazione 15 m² in Brunnenstraße",
-   "profile": "pole",
-   "kind": "Studio",
-   "title_original": "Studio di registrazione 15 m² in Brunnenstraße",
-   "postal_code": "10119",
-   "district": "Mitte",
-   "address": "Brunnenstraße",
-   "area_m2": 15,
-   "rent_eur": 800.0,
-   "rent_type": "kalt",
-   "rent_cold_eur": 800.0,
-   "service_charges_eur": null,
-   "rent_warm_eur": null,
-   "vat_extra": null,
-   "price_per_m2": 53.3,
-   "available_from": "Sofort",
-   "floor": null,
-   "ceiling_height_m": null,
-   "commission": false,
-   "image": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/46/469f0f87-3dd0-4e09-832c-bf0035077a61?rule=$_59.AUTO",
-   "also_on": [
-    {
-     "source": "Kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/high-end-songwriting-und-recording-studio-in-berlin-abgeschlossener-bueroraum/3592661647-277-3519"
-    },
-    {
-     "source": "Kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/high-end-songwriting-und-recording-studio-in-berlin-abgeschlossener-bueroraum/3598890992-277-3519"
-    },
-    {
-     "source": "Kleinanzeigen",
-     "url": "https://www.kleinanzeigen.de/s-anzeige/high-end-songwriting-und-recording-studio-in-berlin-abgeschlossener-bueroraum/3604729852-277-3519"
-    }
-   ],
-   "description": "High-End Songwriting und Recording Studio in Berlin: abgeschlossener Büroraum | (Objekt-Nr.: 226300 BI) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: kleines Studio Flexible Konditionen Mindestlaufzeit: Keine Kündigungsfrist: 2 Wochen zum Monatsende Verfügbar ab: Sofort Möbliert: Ja Unsere Studios sind Hi... |  (Objekt-Nr.: 226300 BI) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: kleines... 15 m² 800 € Bürosuche sharednc.com | 800 € | Beschreibung (Objekt-Nr.: 226300 BI) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: kleines Studio **Flexible Konditionen** Mindestlaufzeit: Keine Kündigungsfrist: 2 Wochen zum Monatsende Verfügbar ab: Sofort Möbliert: Ja Unsere Studios sind High End Songwriting und Recording Studios, die sich auch wunderbar zum produzieren und mischen eignen. Gelegen in der Brunnenstraße, fußläufig von der Rosenthaler und der Torstraße entfernt und mit einem wunderschönen Blick auf den idyllischen Weinbergspark, versprühen die Studios einen einzigartigen Vibe, der alle Kreativen sofort in seinen Bann zieht. Es erwarten Euch ein Studio, zwei Bäder mit Dusche, eine Küche und auf Wunsch ein extra Meetingraum. Das Ganze verteilt auf zwei Etagen, mit Café, Tee und Wasser inklusive. Egal ob Mac oder PC: wir sind auf alle Anschlüsse vorbereitet. Einfach Rechner mitbringen, anschließen und gib ihm! Das Studio kostet 150€ pro Tag. Der Meetingraum kann bei Bedarf für 50€ dazugebucht werden. Wir freuen uns auf Euch! Einen Termin zur Besichtigung vereinbaren Sie am einfachsten direkt über unsere Online-Plattform https://www.shareDnC.com. Folgen Sie einfach dem unten stehenden Link, um weitere Informationen zum Angebot zu erhalten. Über den gelben Button \"Anbieter kontaktieren\" können Sie mit dem Vermieter in Kontakt treten. Link zum Angebot: https://www.sharednc.com/de/berlin/High-End-Songwriting-und-Recording-Studio shareDnC ist Deutschlands führende Plattform für flexible Büros, Coworking und Shared Offices. Auf https://www.sharednc.com findest du das passende Büro für dein Business. Die größte Auswahl an flexiblen Büros, Coworking Spaces oder Bürogemeinschaften - vom einzelnen Schreibtischplatz bis zum kompletten Büro. Alle Büros 100% provisionsfrei, mit All-in-Mieten, sofort verfügbar und mit flexiblen Vertragslaufzeiten! # Ausstattung Es erwarten Euch ein Studio, zwei Bäder mit Dusche, eine Küche und auf Wunsch ein extra Meetingraum. Das Ganze verteilt auf zwei Etagen, mit Café, Tee und Wasser inklusiv",
-   "lat": 52.52674609375,
-   "lng": 13.410554687500001,
-   "location_precise": false,
-   "score": 20,
-   "verdict": "no",
-   "summary": "Locale di 15 m², troppo piccolo e senza informazioni su altezza soffitto o possibilità di installare pali per pole dance.",
-   "pros": [
-    "Prezzo mensile basso",
-    "Disponibilità immediata",
-    "Arredato e pronto all'uso"
-   ],
-   "cons": [
-    "Superficie insufficiente (minimo 70 m² richiesto)",
-    "Altezza soffitto non indicata",
-    "Nessuna indicazione su uso sportivo o rumore",
-    "Possibile limitazione d'uso a studio audio"
-   ],
-   "questions_de": [
-    "Wie hoch ist die Deckenhöhe im Raum?",
-    "Ist die Nutzung als Sport- oder Tanzstudio (z.B. Pole Dance) erlaubt?",
-    "Gibt es tragende Decken oder können freistehende Pole installiert werden?",
-    "Wie ist die Schalldämmung gegenüber angrenzenden Räumen?"
-   ],
-   "contact_message_de": "Guten Tag, ich interessiere mich für das Studio in der Brunnenstraße und würde gerne einen Besichtigungstermin vereinbaren. Könnten Sie mir bitte weitere Details zur Deckenhöhe und zur Nutzung für Pole‑Dance‑Aktivitäten mitteilen? Vielen Dank! [Name]",
-   "analyzed_by": "ai:openai/gpt-oss-120b",
-   "analysis_version": 3,
-   "offer_type": "affitto_locale",
-   "excluded_reason": null,
-   "sport_use": "non_detto",
-   "first_seen": "2026-12-02T09:04:07+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -29756,7 +29742,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-03T11:51:45+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -29816,7 +29802,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-12-03T12:08:33+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -31289,6 +31275,79 @@
    "sport_use": "escluso",
    "first_seen": "2026-12-14T10:57:30+00:00",
    "last_seen": "2026-12-25T03:12:15+00:00",
+   "active": true
+  },
+  {
+   "id": "imo-GZ4NTG",
+   "url": "https://www.immobilienscout24.de/expose/400048352",
+   "source": "ImmoScout24",
+   "title": "Ufficio privato 34 m² a Mitte",
+   "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": "Ufficio privato 34 m² a Mitte",
+   "postal_code": "10117",
+   "district": "Mitte",
+   "address": "Kronenstraße 63",
+   "area_m2": 34.0,
+   "rent_eur": 1890.0,
+   "rent_type": "kalt",
+   "rent_cold_eur": 1890.0,
+   "service_charges_eur": null,
+   "rent_warm_eur": null,
+   "vat_extra": null,
+   "price_per_m2": 55.6,
+   "available_from": "Sofort",
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": false,
+   "image": "https://cmcdn.de/img-service/gw613EJG_OCdAHicWKCYOHA_i9iNP51S87dBCmWWDEIVndHAWI94msRL9TL1YlW-LQs2SCgYv1fPsYSKOvgdwy9Q8T51CFzA8lRgVlpYVpWEwfbgiLFKwU20dNLmAqyPyJ3W65dsk_oOT80gr6hIWX0N7utQKbyGQQCPGiD25IgTe0VaFvutmBolotsYwQ9Fo;safescale=543x407,crop=543x407",
+   "also_on": [
+    {
+     "source": "Immowelt",
+     "url": "https://www.immowelt.de/expose/268bl658p7wg"
+    },
+    {
+     "source": "Immowelt",
+     "url": "https://www.immowelt.de/expose/f93c017a-512a-4346-bfb4-df5d0fa24592"
+    },
+    {
+     "source": "ImmoScout24",
+     "url": "https://www.immobilienscout24.de/expose/400419067"
+    }
+   ],
+   "description": "Top Premium 1/10 Privatbüro 34 m² | Berlin-Mitte | jetzt anfragen | provisionsfrei Merken Anzeige melden Quelle: www.immowelt.de Preis auf Anfrage 10117 Berlin Immobilientyp: Praxis, Praxishaus, Praxisfläche, Büro/Praxis, Bürogebäude, Bürofläche Die Büroimmobilie Kronenstraße 63 ist ein historisches Kontorhaus, das den architektonischen Charakter der Berliner Geschäftsbauten der 1920er Jahre bewahrt und mit zeitgemäßen Arbeitswelten verbindet. Das Gebäude wurde umfassend saniert und ... präsentiert sich heute als hochwertig revitalisierte Büroimmobilie mit offen gestalteten, lichtdurchfluteten Flächen. Historische Substanz trifft auf moderne, industriell geprägte Gestaltungselemente und schafft eine ausgewogene Verbindung aus Tradition und zeitgemäßem Design. Das Raumkonzept wird durch miteinander verbundene Gebäudeteile, großzügige Treppenanlagen sowie sorgfältig gestaltete Gemeinschaftsbereiche geprägt. Diese architektonischen Elemente fördern Austausch, Orientierung und eine angenehme Aufenthaltsqualität im Arbeitsalltag. Am Standort ist FORA als Coworking- und Büroanbieter vertreten und bietet flexible Arbeitslösungen für Einzelpersonen, Teams und Unternehmen. Das Angebot umfasst private Büros, offene Arbeitsbereiche, Meeting- [Mehr anzeigen] [Weniger anzeigen] || Modernes All-Inclusive Eckbüro für 3-6 Plätze in Berlin Mitte | Kaltmiete 1890 € | Verfügbar ab Sofort | provisionsfrei | (Objekt-Nr.: 228258 I)\n\nObjektkategorie: Abgeschlossener Büroraum\n\nTitel des Angebots: Friedrichstraße: Repräsentatives Eckbüro für 3–6 Personen | All-Inclusive\n\nBeschreibung: Helles Eckbüro mit Ausblick zum ruhigen Innenhof. Der Raum bietet Platz für 6 Arbeitsplätze und wurde im Jahr 2023 modernisiert . Die Pauschalmiete deckt die Nebenkosten ab, inklusive Strom, Reinigung sowie die Mitnutzung der Teeküche und des Flurbereichs.\n\n\n***Flexible Konditionen***\nMindestlaufzeit: 1 Monat\nKündigungsfrist: 30 Tage zum Monatsende\nVerfügbar ab: Sofort\n\nMöbliert: Ja\n\t\t\t\t\nACHTUNG: Die hier angegebene Fläche von 35qm, entspricht der kalkulatorischen Gesamtfläche inkl. der gemeinsam genutzten Gemeinschaftsflächen (ggf. Küche + Toiletten). \nDie reine Arbeitsfläche des hier angebotenen Büros beträgt 23qm.\n\t\t\t\t\nWir bieten in zentralster Lage direkt am Bahnhof Friedrichstraße ein bezugsfertiges, hochwertiges Eckbüro zur Untermiete an. Wir vergeben aktuell noch ein weiteres Büro an ein passendes Team. Hauptangebot: Büroraum 4 (Eckbüro) - Ideal für 3 bis 6 Arbeitsplätze. Alternative Option fü",
+   "lat": 52.5112731,
+   "lng": 13.3889185,
+   "location_precise": true,
+   "score": 20,
+   "verdict": "no",
+   "summary": "Ufficio chiuso di 34 m² in centro Mitte, troppo piccolo e non adatto a uno studio di pole dance.",
+   "pros": [
+    "Posizione centrale a Mitte",
+    "Affitto caldo incluso",
+    "Provisionsfrei (senza provvigione)",
+    "Disponibilità immediata"
+   ],
+   "cons": [
+    "Superficie insufficiente (minimo 70 m² richiesti)",
+    "Altezza soffitto non indicata, probabilmente inferiore a 2,80 m",
+    "Uso ufficio, non previsto per attività sportiva",
+    "Nessuna informazione su servizi igienici o spogliatoi"
+   ],
+   "questions_de": [
+    "Wie hoch ist die Deckenhöhe in diesem Büro?",
+    "Ist eine Nutzung als Sport- oder Tanzstudio (z. B. Pole Dance) erlaubt?",
+    "Gibt es separate Toiletten und Umkleideräume im Gebäude?",
+    "Wie hoch sind die Nebenkosten, falls sie nicht in der Warmmiete enthalten sind?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Büro in der Kronenstraße 63 (10117 Berlin). Könnten Sie mir bitte weitere Details zur Deckenhöhe, möglichen Nutzung als Pole‑Dance‑Studio und den vorhandenen Sanitäranlagen mitteilen? Ich würde das Objekt gern besichtigen. Vielen Dank! [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 3,
+   "offer_type": "affitto_locale",
+   "excluded_reason": null,
+   "sport_use": "escluso",
+   "first_seen": "2026-12-14T10:58:13+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -33104,7 +33163,7 @@
    "excluded_reason": "Postazione in coworking, non un locale intero",
    "sport_use": "escluso",
    "first_seen": "2026-12-22T22:06:13+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -33162,7 +33221,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-22T22:07:16+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -33409,6 +33468,66 @@
    "active": true
   },
   {
+   "id": "imo-HBKVLM",
+   "url": "https://www.immowelt.de/expose/26thzb491c5x",
+   "source": "Immowelt",
+   "title": "Ufficio chiuso con alti soffitti e fascino storico a Prenzlauer Berg",
+   "profile": "pole",
+   "kind": "Ufficio",
+   "title_original": "Abgeschlossenes Büro mit hohen Decken und historischem Flair in Prenzlauer Berg",
+   "postal_code": "10405",
+   "district": "Prenzlauer Berg",
+   "address": null,
+   "area_m2": 18.0,
+   "rent_eur": 750.0,
+   "rent_type": "warm",
+   "rent_cold_eur": null,
+   "service_charges_eur": null,
+   "rent_warm_eur": 750.0,
+   "vat_extra": null,
+   "price_per_m2": 41.7,
+   "available_from": "01.02.2027",
+   "floor": null,
+   "ceiling_height_m": null,
+   "commission": null,
+   "image": "https://cmcdn.de/img-service/gw613EJG_OCdAHicWKCYOHADDF7YuCvEmcuswDqNH2q6YnHPEV6OC_4HwrP2mRGmXn1M-B5h__kQYHxQvfK48tp_whbUU8AnDJhpzpToTYmVDjVrCLqg2dwKhwWe1ZSF3jBjlMZlXZYRj6Uv-zX1XSMKc44s82Nm-b6gHuz4twPH4awR9GW32LUB21qQhrzF5;safescale=543x407,crop=543x407",
+   "also_on": [],
+   "description": "Top Premium Neu 1/10 Abgeschlossenes Büro mit hohen Decken und historischem Flair in Prenzlauer Berg Merken Anzeige melden Quelle: www.immowelt.de 750,00 € Warmmiete 10405 Berlin Immobilientyp: Praxis, Praxishaus, Praxisfläche, Büro/Praxis, Bürogebäude, Bürofläche (Objekt-Nr.: 229308 C) Objektkategorie: Abgeschlossener Büroraum Titel des Angebots: Eigenes Büro in einer Design-Location | Berlin-Mitte Beschreibung: Eigenes, ruhiges und abschließbares Büro in einer hochwertigen Design-Location direkt am ... Senefelderplatz. Individuell einrichtbar, optional möbliert. ***Flexible Konditionen*** Mindestlaufzeit: 3 Monate Kündigungsfrist: 2 Monate zum Monatsende Verfügbar ab: 01.02.2027 Möbliert: Nein ACHTUNG: Die hier angegebene Fläche von 18qm, entspricht der kalkulatorischen Gesamtfläche inkl. der gemeinsam genutzten Gemeinschaftsflächen (ggf. Küche + Toiletten). Die reine Arbeitsfläche des hier angebotenen Büros beträgt 12qm. Das Atelier ist eine hochwertige Design-Location auf 113 m² in einem historischen Berliner Altbau. Hohe Decken, Stuck und ausgewähltes Interior schaffen ein repräsentatives, kreatives Umfeld. Teeküche und zwei WCs werden gemeinsam genutzt. Einen Termin zur Besichtigung vereinbaren Sie am einfachsten direkt übe [Mehr anzeigen] [Weniger anzeigen] | Warmmiete",
+   "lat": 52.53401171875,
+   "lng": 13.423109375000001,
+   "location_precise": false,
+   "score": 20,
+   "verdict": "no",
+   "summary": "Ufficio chiuso di 18 m² con alti soffitti, ma troppo piccolo per uno studio di pole dance e senza informazioni su altezza reale del soffitto.",
+   "pros": [
+    "Affitto molto basso",
+    "Alti soffitti dichiarati",
+    "Posizione centrale a Prenzlauer Berg",
+    "Disponibile a breve"
+   ],
+   "cons": [
+    "Superficie molto inferiore al minimo richiesto (70 m²)",
+    "Altezza reale del soffitto non specificata",
+    "Spazio condiviso per WC e cucina, possibile rumore",
+    "Nessuna informazione su uso sportivo o cambio destinazione d'uso"
+   ],
+   "questions_de": [
+    "Wie hoch ist die tatsächliche Deckenhöhe im Büro?",
+    "Ist eine Nutzung als Sport- oder Tanzstudio (z.B. Pole Dance) zulässig?",
+    "Gibt es die Möglichkeit, die Decken zu verstärken oder eigene Pole zu installieren?",
+    "Wie groß ist die reine Nutzfläche ohne Gemeinschaftsbereiche?"
+   ],
+   "contact_message_de": "Guten Tag, ich interessiere mich für das Büro in Prenzlauer Berg und würde gerne einen Besichtigungstermin vereinbaren. Könnten Sie mir bitte die genaue Deckenhöhe und die Möglichkeiten zur Nutzung als Pole‑Dance‑Studio mitteilen? Vielen Dank! [Name]",
+   "analyzed_by": "ai:openai/gpt-oss-120b",
+   "analysis_version": 3,
+   "offer_type": "affitto_locale",
+   "excluded_reason": null,
+   "sport_use": "non_detto",
+   "first_seen": "2026-12-27T11:55:15+00:00",
+   "last_seen": "2026-12-27T11:55:15+00:00",
+   "active": true
+  },
+  {
    "id": "is24-173278875",
    "url": "https://www.immobilienscout24.de/expose/173278875",
    "source": "ImmoScout24",
@@ -33592,7 +33711,7 @@
    "excluded_reason": null,
    "sport_use": "non_detto",
    "first_seen": "2026-11-30T21:56:52+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -34155,7 +34274,7 @@
    "excluded_reason": null,
    "sport_use": "escluso",
    "first_seen": "2026-12-22T22:05:31+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
@@ -34214,7 +34333,7 @@
    "excluded_reason": "Postazione in coworking, non un locale intero",
    "sport_use": "escluso",
    "first_seen": "2026-12-22T22:07:37+00:00",
-   "last_seen": "2026-12-27T02:41:37+00:00",
+   "last_seen": "2026-12-27T11:54:54+00:00",
    "active": true
   },
   {
