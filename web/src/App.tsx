@@ -64,17 +64,7 @@ export default function App() {
         if (!r.ok) throw new Error(`Il file dei dati ha risposto ${r.status}`)
         return r.json() as Promise<Dataset>
       })
-      .then(async (data) => {
-        // Solo anteprima: aggiunge il progetto pasticceria con annunci di esempio
-        try {
-          const r = await fetch(`./esempio-pasticceria.json?t=${Date.now()}`)
-          if (r.ok) {
-            const demo = (await r.json()) as Pick<Dataset, 'profiles' | 'listings'>
-            data = { ...data, profiles: { ...data.profiles, ...demo.profiles }, listings: [...data.listings, ...demo.listings] }
-          }
-        } catch {
-          /* niente esempio */
-        }
+      .then((data) => {
         setLoad({ status: 'ok', data })
       })
       .catch((e: Error) => setLoad({ status: 'error', message: e.message }))
@@ -217,12 +207,9 @@ export default function App() {
 
       <main className="body">
         <section className="list-pane" aria-label="Annunci">
-          {project !== 'pole' && (
-            <p className="demo-note">Anteprima: gli annunci con fonte "Esempio" sono inventati e servono solo a vedere la struttura.</p>
-          )}
           {visible.length === 0 ? (
             <div className="empty">
-              <p>{emptyText[filters.view]}</p>
+              <p>{project !== 'all' && !data?.profiles[project] ? "L'agente comincia a cercare per questo progetto al prossimo giro: torna tra qualche ora." : emptyText[filters.view]}</p>
             </div>
           ) : (
             <ul className="cards">
