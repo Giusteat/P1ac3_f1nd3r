@@ -9,11 +9,12 @@ interface Props {
   selected: boolean
   isNew: boolean
   favorite: boolean
+  alsoFor: string[]
   onSelect: (id: string) => void
-  onFavorite: (id: string) => void
+  onFavorite: () => void
 }
 
-export function ListingCard({ listing: l, selected, isNew, favorite, onSelect, onFavorite }: Props) {
+export function ListingCard({ listing: l, selected, isNew, favorite, alsoFor, onSelect, onFavorite }: Props) {
   const [imgOk, setImgOk] = useState(true)
   const facts = [sqm(l.area_m2), euro(coldRent(l)), ppm(l.price_per_m2)]
   return (
@@ -40,11 +41,14 @@ export function ListingCard({ listing: l, selected, isNew, favorite, onSelect, o
             {facts.map((f, i) => <span key={i} className={f ? '' : 'muted'}>{f ?? MISSING}</span>)}
             {l.ceiling_height_m != null && <span className="muted">soffitto {meters(l.ceiling_height_m)}</span>}
           </span>
-          <span className="card__where">{l.district ?? 'Berlino'} {l.postal_code}</span>
+          <span className="card__where">
+            {l.district ?? 'Berlino'} {l.postal_code}
+            {alsoFor.length > 0 && <span className="tag tag--also">Anche per: {alsoFor.join(', ')}</span>}
+          </span>
         </span>
       </button>
       <span className="card__actions">
-        <Heart on={favorite} onToggle={() => onFavorite(l.id)} />
+        <Heart on={favorite} onToggle={onFavorite} />
         <OpenLink url={l.url} source={l.source} />
       </span>
     </li>

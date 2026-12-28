@@ -27,6 +27,16 @@ export interface Listing {
   offer_type?: string | null
   excluded_reason?: string | null
   sport_use?: 'possibile' | 'escluso' | 'non_detto' | null
+  // pasticceria
+  kitchen?: boolean | null          // cucina o impianti gastro presenti
+  gastro_license?: boolean | null   // licenza / uso gastro già autorizzato
+  exhaust?: boolean | null          // cappa e scarico fumi (Abluft)
+  grease_trap?: boolean | null      // separatore di grassi (Fettabscheider)
+  three_phase?: boolean | null      // corrente trifase (Starkstrom)
+  shopfront?: boolean | null        // vetrina su strada
+  outdoor?: boolean | null          // spazio esterno
+  ablose_eur?: number | null        // buonuscita
+  hourly_eur?: number | null        // prezzo a ore (cucine condivise)
   also_on?: { source: string; url: string }[]
   description: string
   lat: number | null
@@ -47,6 +57,7 @@ export interface Listing {
 
 export interface ProfileInfo {
   name: string
+  short?: string
   postal_codes: Record<string, string[]>
   area_m2: { min: number | null; ideal: number | null; max: number | null }
   max_rent_eur: number | null
@@ -74,5 +85,7 @@ export interface Filters {
   maxRent: number | null
   minArea: number | null
   sport: 'all' | 'not_excluded' | 'yes'
+  offer: 'all' | 'affitto' | 'cessione' | 'ore'
+  kitchenOnly: boolean
   sort: SortKey
 }

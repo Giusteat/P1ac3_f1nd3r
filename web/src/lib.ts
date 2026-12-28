@@ -52,15 +52,25 @@ export const withinBudget = (l: Listing, max: number | null | undefined) => {
 }
 
 /** "Nuovo" = non ancora aperto da te. */
-export const isNew = (l: Listing, p: Personal) => !p.seen[l.id]
+export const isNew = (l: Listing, p: Personal) => !p.seen[`${l.profile}/${l.id}`]
 
 const KEY = 'place-finder:personal:v2'
 const empty: Personal = { favorites: {}, notes: {}, seen: {} }
 
+/** Chiave personale di un annuncio dentro un progetto: preferiti, note e "visto" sono separati per progetto. */
+export const pkey = (l: { profile: string; id: string }) => `${l.profile}/${l.id}`
+
+function migrate(rec: Record<string, any>) {
+  // preferiti salvati prima dei progetti multipli: erano tutti della palestra
+  return Object.fromEntries(Object.entries(rec).map(([k, v]) => [k.includes('/') ? k : `pole/${k}`, v]))
+}
+
 function load(): Personal {
   try {
     const raw = localStorage.getItem(KEY)
-    return raw ? { ...empty, ...JSON.parse(raw) } : empty
+    if (!raw) return empty
+    const p = { ...empty, ...JSON.parse(raw) }
+    return { favorites: migrate(p.favorites), notes: migrate(p.notes), seen: migrate(p.seen) }
   } catch {
     return empty
   }
@@ -93,22 +103,26 @@ export function usePersonal() {
   return { personal, toggleFavorite, setNote, markSeen }
 }
 
-/** Rotta minima: #/l/<id> apre un annuncio (link dalle notifiche Telegram). */
-export function useHashSelection(): [string | null, (id: string | null) => void] {
-  const read = () => {
-    const m = location.hash.match(/^#\/l\/(.+)$/)
-    return m ? decodeURIComponent(m[1]) : null
+/** Indirizzi: #/pole, #/pasticceria, #/pasticceria/l/<id>. Il vecchio #/l/<id> apre nella palestra. */
+export function useRoute(defaultProfile: string): [string, string | null, (profile: string, id: string | null) => void] {
+  const read = (): [string, string | null] => {
+    const h = location.hash
+    let m = h.match(/^#\/l\/(.+)$/)
+    if (m) return ['pole', decodeURIComponent(m[1])]
+    m = h.match(/^#\/([\w-]+)(?:\/l\/(.+))?$/)
+    if (m) return [m[1], m[2] ? decodeURIComponent(m[2]) : null]
+    return [defaultProfile, null]
   }
-  const [id, setId] = useState<string | null>(read)
+  const [route, setRoute] = useState<[string, string | null]>(read)
   useEffect(() => {
-    const on = () => setId(read())
+    const on = () => setRoute(read())
     window.addEventListener('hashchange', on)
     return () => window.removeEventListener('hashchange', on)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
-  const select = useCallback((next: string | null) => {
-    if (next) location.hash = `#/l/${encodeURIComponent(next)}`
-    else history.pushState('', document.title, location.pathname + location.search)
-    setId(next)
+  const go = useCallback((profile: string, id: string | null) => {
+    location.hash = id ? `#/${profile}/l/${encodeURIComponent(id)}` : `#/${profile}`
+    setRoute([profile, id])
   }, [])
-  return [id, select]
+  return [route[0], route[1], go]
 }
