@@ -1,37 +1,60 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
-import type { Dataset, Filters, Listing, SortKey, View } from './types'
-import { ago, isExcluded, isNew, pkey, rentForBudget, usePersonal, useRoute, withinBudget } from './lib'
+import type { Dataset, Filters, Item, Listing, SortKey, View } from './types'
+import { ago, isNew, rentForBudget, usePersonal, useRoute, withinBudget } from './lib'
+import { DEFAULT_FILTERS, passes } from './filters'
 import { ListingCard } from './components/ListingCard'
 import { MapView } from './components/MapView'
 import { Detail } from './components/Detail'
 import { SyncPanel } from './components/SyncPanel'
+import { FiltersPanel } from './components/FiltersPanel'
 
-const DEFAULT_FILTERS: Filters = { view: 'all', district: 'all', maxRent: null, minArea: null, sport: 'all', offer: 'all', kitchenOnly: false, sort: 'recent' }
-
-const OFFER_OF = (l: Listing) => (l.offer_type === 'cessione_attivita' ? 'cessione' : l.offer_type === 'affitto_a_ore' ? 'ore' : 'affitto')
-
-const SORTS: Record<SortKey, { label: string; fn: (a: Listing, b: Listing) => number }> = {
-  recent: { label: 'Più recenti', fn: (a, b) => (b.first_seen ?? '').localeCompare(a.first_seen ?? '') },
-  rent: { label: 'Affitto più basso', fn: (a, b) => (rentForBudget(a) ?? 1e9) - (rentForBudget(b) ?? 1e9) },
-  ppm: { label: '€/m² più basso', fn: (a, b) => (a.price_per_m2 ?? 1e9) - (b.price_per_m2 ?? 1e9) },
-  area: { label: 'Più grandi', fn: (a, b) => (b.area_m2 ?? 0) - (a.area_m2 ?? 0) },
+const SORTS: Record<SortKey, { label: string; fn: (a: Item, b: Item) => number }> = {
+  recent: { label: 'Più recenti', fn: (a, b) => (b.l.first_seen ?? '').localeCompare(a.l.first_seen ?? '') },
+  rent: { label: 'Affitto più basso', fn: (a, b) => (rentForBudget(a.l) ?? 1e9) - (rentForBudget(b.l) ?? 1e9) },
+  ppm: { label: '€/m² più basso', fn: (a, b) => (a.l.price_per_m2 ?? 1e9) - (b.l.price_per_m2 ?? 1e9) },
+  area: { label: 'Più grandi', fn: (a, b) => (b.l.area_m2 ?? 0) - (a.l.area_m2 ?? 0) },
 }
+
+const PROJECTS: { id: string; label: string }[] = [
+  { id: 'all', label: 'Tutto' },
+  { id: 'pole', label: 'Pole dance' },
+  { id: 'pasticceria', label: 'Pasticceria' },
+]
 
 type LoadState = { status: 'loading' } | { status: 'error'; message: string } | { status: 'ok'; data: Dataset }
 
+/** Raggruppa gli annunci per locale: lo stesso annuncio trovato per due progetti diventa una voce sola. */
+function buildItems(data: Dataset): Item[] {
+  const groups = new Map<string, Listing[]>()
+  for (const l of data.listings) {
+    if (!withinBudget(l, data.profiles[l.profile]?.max_rent_eur)) continue
+    groups.set(l.id, [...(groups.get(l.id) ?? []), l])
+  }
+  const order = (p: string) => (p === 'pole' ? 0 : 1)
+  return [...groups.entries()].map(([id, ls]) => {
+    ls.sort((a, b) => order(a.profile) - order(b.profile))
+    const by = Object.fromEntries(ls.map((l) => [l.profile, l]))
+    const valid = ls.filter((l) => !l.excluded_reason).map((l) => l.profile)
+    // dati comuni: la versione più completa, con le foto e i prezzi di tutte
+    const base = { ...ls[0] }
+    for (const l of ls.slice(1)) for (const [k, v] of Object.entries(l)) if ((base as any)[k] == null && v != null) (base as any)[k] = v
+    return {
+      id, l: base, by,
+      projects: valid,
+      allProjects: ls.map((l) => l.profile),
+      active: ls.some((l) => l.active),
+      excluded: valid.length === 0,
+    }
+  })
+}
+
 export default function App() {
   const [load, setLoad] = useState<LoadState>({ status: 'loading' })
-  const [profileId, selectedId, go] = useRoute('pole')
+  const [project, selectedId, go] = useRoute('all')
   const [filters, setFilters] = useState<Filters>(DEFAULT_FILTERS)
   const [mobileView, setMobileView] = useState<'list' | 'map'>('list')
-  const select = useCallback((id: string | null) => go(profileId, id), [go, profileId])
-  const switchProfile = useCallback(
-    (p: string) => {
-      setFilters((f) => ({ ...DEFAULT_FILTERS, view: f.view === 'excluded' ? 'all' : f.view }))
-      go(p, null)
-    },
-    [go],
-  )
+  const select = useCallback((id: string | null) => go(project, id), [go, project])
+  const switchProject = useCallback((p: string) => go(p, null), [go])
   const { personal, toggleFavorite, setNote, markSeen, sync } = usePersonal()
   const [syncOpen, setSyncOpen] = useState(false)
 
@@ -47,91 +70,78 @@ export default function App() {
           const r = await fetch(`./esempio-pasticceria.json?t=${Date.now()}`)
           if (r.ok) {
             const demo = (await r.json()) as Pick<Dataset, 'profiles' | 'listings'>
-            if (data.profiles.pole) data.profiles.pole.short = 'Pole dance'
             data = { ...data, profiles: { ...data.profiles, ...demo.profiles }, listings: [...data.listings, ...demo.listings] }
           }
         } catch {
           /* niente esempio */
         }
         setLoad({ status: 'ok', data })
-        const ids = Object.keys(data.profiles)
-        if (ids.length && !ids.includes(profileId)) go(ids[0], null)
       })
       .catch((e: Error) => setLoad({ status: 'error', message: e.message }))
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   const data = load.status === 'ok' ? load.data : null
-  const profile = data?.profiles[profileId]
-  const all = useMemo(
+  const items = useMemo(() => (data ? buildItems(data) : []), [data])
+
+  // Locali del progetto scelto; in un progetto "escluso" vale per quel progetto
+  const inProject = useMemo(
     () =>
-      (data?.listings ?? []).filter(
-        (l) => l.profile === profileId && withinBudget(l, data?.profiles[profileId]?.max_rent_eur),
-      ),
-    [data, profileId],
+      items
+        .filter((i) => project === 'all' || i.by[project])
+        .map((i) => (project === 'all' ? i : { ...i, excluded: !!i.by[project].excluded_reason, active: i.by[project].active })),
+    [items, project],
   )
 
-  // Filtri comuni (zona, affitto, metratura, uso sportivo): valgono sia per la lista sia per i numeri sulle schede
-  const filtered = useMemo(() => {
-    const f = filters
-    return all
-      .filter((l) => f.district === 'all' || l.district === f.district)
-      .filter((l) => withinBudget(l, f.maxRent))
-      .filter((l) => f.minArea == null || l.area_m2 == null || l.area_m2 >= f.minArea)
-      .filter((l) => profileId !== 'pole' || f.sport === 'all' || (f.sport === 'yes' ? l.sport_use === 'possibile' : l.sport_use !== 'escluso'))
-      .filter((l) => profileId !== 'pasticceria' || f.offer === 'all' || OFFER_OF(l) === f.offer)
-      .filter((l) => profileId !== 'pasticceria' || !f.kitchenOnly || l.kitchen === true)
-  }, [all, filters, profileId])
+  const filtered = useMemo(() => inProject.filter((i) => passes(i, filters, project)), [inProject, filters, project])
 
   const counts = useMemo(
     () => ({
-      all: filtered.filter((l) => l.active && !isExcluded(l)).length,
-      new: filtered.filter((l) => l.active && !isExcluded(l) && isNew(l, personal)).length,
-      favorites: filtered.filter((l) => personal.favorites[pkey(l)]).length,
-      archive: filtered.filter((l) => !l.active && !isExcluded(l)).length,
-      excluded: filtered.filter((l) => isExcluded(l)).length,
+      all: filtered.filter((i) => i.active && !i.excluded).length,
+      new: filtered.filter((i) => i.active && !i.excluded && isNew(i, personal)).length,
+      favorites: filtered.filter((i) => personal.favorites[i.id]).length,
+      archive: filtered.filter((i) => !i.active && !i.excluded).length,
+      excluded: filtered.filter((i) => i.excluded).length,
     }),
     [filtered, personal],
   )
 
   const visible = useMemo(() => {
-    const f = filters
+    const v = filters.view
     return filtered
-      .filter((l) =>
-        f.view === 'excluded' ? isExcluded(l)
-        : f.view === 'archive' ? !l.active && !isExcluded(l)
-        : f.view === 'favorites' ? !!personal.favorites[pkey(l)]
-        : f.view === 'new' ? l.active && !isExcluded(l) && isNew(l, personal)
-        : l.active && !isExcluded(l),
+      .filter((i) =>
+        v === 'excluded' ? i.excluded
+        : v === 'archive' ? !i.active && !i.excluded
+        : v === 'favorites' ? !!personal.favorites[i.id]
+        : v === 'new' ? i.active && !i.excluded && isNew(i, personal)
+        : i.active && !i.excluded,
       )
-      .sort(SORTS[f.sort].fn)
-  }, [filtered, filters, personal])
+      .sort(SORTS[filters.sort].fn)
+  }, [filtered, filters.view, filters.sort, personal])
 
-  const selected = useMemo(() => all.find((l) => l.id === selectedId) ?? null, [all, selectedId])
-  // Le frecce del dettaglio seguono l'ordine della lista che stai guardando
-  const index = selected ? visible.findIndex((l) => l.id === selected.id) : -1
+  const selected = useMemo(() => inProject.find((i) => i.id === selectedId) ?? null, [inProject, selectedId])
+  const index = selected ? visible.findIndex((i) => i.id === selected.id) : -1
   const prevId = index > 0 ? visible[index - 1].id : null
   const nextId = index >= 0 && index < visible.length - 1 ? visible[index + 1].id : null
   useEffect(() => {
-    if (selected) markSeen(pkey(selected))
+    if (selected) markSeen(selected.id)
   }, [selected, markSeen])
 
-  const districts = profile ? Object.keys(profile.postal_codes) : []
+  const districts = useMemo(() => {
+    const ps = Object.values(data?.profiles ?? {})
+    return [...new Set(ps.flatMap((p) => Object.keys(p.postal_codes)))]
+  }, [data])
+  const sources = useMemo(() => {
+    const n = new Map<string, number>()
+    for (const i of inProject) n.set(i.l.source, (n.get(i.l.source) ?? 0) + 1)
+    return [...n.entries()].sort((a, b) => b[1] - a[1]).map(([s]) => s)
+  }, [inProject])
+
   const set = useCallback(<K extends keyof Filters>(k: K, v: Filters[K]) => setFilters((f) => ({ ...f, [k]: v })), [])
+  const reset = useCallback(() => setFilters((f) => ({ ...DEFAULT_FILTERS, view: f.view, sort: f.sort })), [])
   const onSelect = useCallback((id: string) => select(id), [select])
   const closeDetail = useCallback(() => select(null), [select])
-  const pinNew = useCallback((l: Listing) => l.active && isNew(l, personal), [personal])
-  const pinFav = useCallback((l: Listing) => !!personal.favorites[pkey(l)], [personal])
-  // Lo stesso locale è interessante anche per un altro progetto?
-  const alsoFor = useMemo(() => {
-    const m = new Map<string, string[]>()
-    for (const l of data?.listings ?? []) {
-      if (!l.active || isExcluded(l)) continue
-      m.set(l.id, [...(m.get(l.id) ?? []), l.profile])
-    }
-    return (l: Listing) =>
-      (m.get(l.id) ?? []).filter((p) => p !== l.profile).map((p) => data?.profiles[p]?.short ?? data?.profiles[p]?.name ?? p)
-  }, [data])
+  const pinNew = useCallback((i: Item) => i.active && isNew(i, personal), [personal])
+  const pinFav = useCallback((i: Item) => !!personal.favorites[i.id], [personal])
 
   if (load.status === 'loading') return <div className="splash">Carico gli annunci…</div>
   if (load.status === 'error')
@@ -152,139 +162,80 @@ export default function App() {
 
   const emptyText: Record<View, string> = {
     all: 'Nessun annuncio con questi filtri.',
-    new: 'Hai già aperto tutti gli annunci. I nuovi arrivano 4 volte al giorno.',
+    new: 'Hai già aperto tutti gli annunci. I nuovi arrivano più volte al giorno.',
     favorites: 'Nessun preferito. Tocca il cuore su un annuncio per salvarlo qui.',
     archive: 'Nessun annuncio chiuso per ora. Quando un annuncio viene tolto dal sito resta qui, con il suo prezzo.',
-    excluded: profileId === 'pasticceria'
-      ? "Nessun annuncio escluso. Qui finiscono solo vendite, annunci \"cerco\" e postazioni in coworking, ognuno con il motivo."
-      : "Nessun annuncio escluso. Qui finiscono solo vendite, annunci \"cerco\", postazioni in coworking e affitti a ore, ognuno con il motivo.",
+    excluded: 'Nessun annuncio escluso. Qui finiscono solo vendite, annunci "cerco" e simili, ognuno con il motivo.',
   }
 
   return (
-    <div className={`app view-${mobileView}${selected ? ' has-detail' : ''}`}>
+    <div className={`app view-${mobileView}${selected ? ' has-detail' : ''} project-${project}`}>
       <header className="top">
         <div className="brand">
           <h1>Place Finder</h1>
-          {Object.keys(data!.profiles).length > 1 ? (
-            <div className="projects" role="tablist" aria-label="Progetto">
-              {Object.entries(data!.profiles).map(([id, p]) => (
-                <button key={id} role="tab" aria-selected={id === profileId} className={id === profileId ? 'is-on' : ''} onClick={() => switchProfile(id)}>
-                  {p.short ?? p.name}
-                </button>
-              ))}
-            </div>
-          ) : (
-            <span className="profile">{profile?.name}</span>
-          )}
+          <div className="projects" role="tablist" aria-label="Progetto">
+            {PROJECTS.map((p) => (
+              <button key={p.id} role="tab" aria-selected={p.id === project} className={`projects__b projects__b--${p.id}${p.id === project ? ' is-on' : ''}`} onClick={() => switchProject(p.id)}>
+                {p.id !== 'all' && <span className={`dot dot--${p.id}`} aria-hidden>{p.id === 'pole' ? 'PO' : 'PA'}</span>}
+                {p.label}
+              </button>
+            ))}
+          </div>
         </div>
-        <button className={`syncbtn syncbtn--${sync.status.state}`} onClick={() => setSyncOpen(true)}>
-          {sync.config
-            ? sync.status.state === 'error' ? 'Preferiti: errore di salvataggio' : 'Preferiti online'
-            : 'Preferiti solo su questo dispositivo'}
-        </button>
-        <p className="status">Locali in affitto a {districts.join(', ')}. Aggiornato {ago(data!.meta.updated_at)}.</p>
+        <div className="top__side">
+          <button className={`syncbtn syncbtn--${sync.status.state}`} onClick={() => setSyncOpen(true)}>
+            {sync.config
+              ? sync.status.state === 'error' ? 'Preferiti: errore di salvataggio' : 'Preferiti online'
+              : 'Preferiti solo su questo dispositivo'}
+          </button>
+          <p className="status">Aggiornato {ago(data!.meta.updated_at)}.</p>
+        </div>
       </header>
 
       <nav className="filters" aria-label="Filtri">
-        <div className="tabs" role="tablist" aria-label="Elenco">
-          {VIEWS.map((v) => (
-            <button
-              key={v.id}
-              role="tab"
-              aria-selected={filters.view === v.id}
-              className={filters.view === v.id ? 'is-on' : ''}
-              onClick={() => set('view', v.id)}
-            >
-              {v.label} <span className="tabs__n">{v.n}</span>
-            </button>
-          ))}
+        <div className="filters__row">
+          <div className="tabs" role="tablist" aria-label="Elenco">
+            {VIEWS.map((v) => (
+              <button key={v.id} role="tab" aria-selected={filters.view === v.id} className={filters.view === v.id ? 'is-on' : ''} onClick={() => set('view', v.id)}>
+                {v.label} <span className="tabs__n">{v.n}</span>
+              </button>
+            ))}
+          </div>
         </div>
-        <div className="controls">
-          <label>
-            <span>Zona</span>
-            <select value={filters.district} onChange={(e) => set('district', e.target.value)}>
-              <option value="all">Tutte</option>
-              {districts.map((d) => <option key={d} value={d}>{d}</option>)}
-            </select>
-          </label>
-          <label>
-            <span>Affitto max</span>
-            <select value={filters.maxRent ?? ''} onChange={(e) => set('maxRent', e.target.value ? Number(e.target.value) : null)}>
-              <option value="">Fino a 4.000 €</option>
-              {[1500, 2000, 2500, 3000, 3500].map((v) => <option key={v} value={v}>{v.toLocaleString('it-IT')} €</option>)}
-            </select>
-          </label>
-          <label>
-            <span>Almeno</span>
-            <select value={filters.minArea ?? ''} onChange={(e) => set('minArea', e.target.value ? Number(e.target.value) : null)}>
-              <option value="">Qualsiasi m²</option>
-              {[60, 80, 100, 120, 150].map((v) => <option key={v} value={v}>{v} m²</option>)}
-            </select>
-          </label>
-          {profileId === 'pasticceria' && (
-            <>
-              <label>
-                <span>Tipo di offerta</span>
-                <select value={filters.offer} onChange={(e) => set('offer', e.target.value as Filters['offer'])}>
-                  <option value="all">Tutte</option>
-                  <option value="affitto">Affitto</option>
-                  <option value="cessione">Cessione con buonuscita</option>
-                  <option value="ore">Cucina a ore</option>
-                </select>
-              </label>
-              <label className="check">
-                <input type="checkbox" checked={filters.kitchenOnly} onChange={(e) => set('kitchenOnly', e.target.checked)} />
-                <span>Solo con cucina</span>
-              </label>
-            </>
-          )}
-          {profileId === 'pole' && <label>
-            <span>Uso sportivo</span>
-            <select value={filters.sport} onChange={(e) => set('sport', e.target.value as Filters['sport'])}>
-              <option value="all">Tutti</option>
-              <option value="not_excluded">Non escluso</option>
-              <option value="yes">Solo se dichiarato possibile</option>
-            </select>
-          </label>}
-          <label>
-            <span>Ordina per</span>
-            <select value={filters.sort} onChange={(e) => set('sort', e.target.value as SortKey)}>
-              {Object.entries(SORTS).map(([k, s]) => <option key={k} value={k}>{s.label}</option>)}
-            </select>
-          </label>
-        </div>
+        <FiltersPanel
+          filters={filters} project={project} districts={districts} sources={sources} set={set} reset={reset}
+          sort={
+            <label className="sort">
+              <span>Ordina</span>
+              <select value={filters.sort} onChange={(e) => set('sort', e.target.value as SortKey)}>
+                {Object.entries(SORTS).map(([k, s]) => <option key={k} value={k}>{s.label}</option>)}
+              </select>
+            </label>
+          }
+        />
       </nav>
 
       <main className="body">
         <section className="list-pane" aria-label="Annunci">
-          {profileId === 'pasticceria' && (
-            <p className="demo-note">Anteprima: gli annunci "Esempio" sono inventati e servono solo a vedere la struttura. Gli altri sono locali veri presi dalla lista della palestra.</p>
-          )}
-          {(filters.district !== 'all' || filters.maxRent || filters.minArea || filters.sport !== 'all' || filters.offer !== 'all' || filters.kitchenOnly) && (
-            <p className="filters-on">
-              Filtri attivi: i numeri e la lista tengono conto dei filtri.{' '}
-              <button className="linkbtn" onClick={() => setFilters((f) => ({ ...DEFAULT_FILTERS, view: f.view, sort: f.sort }))}>Togli i filtri</button>
-            </p>
+          {project !== 'pole' && (
+            <p className="demo-note">Anteprima: gli annunci con fonte "Esempio" sono inventati e servono solo a vedere la struttura.</p>
           )}
           {visible.length === 0 ? (
             <div className="empty">
               <p>{emptyText[filters.view]}</p>
-              {(filters.district !== 'all' || filters.maxRent || filters.minArea || filters.sport !== 'all' || filters.offer !== 'all' || filters.kitchenOnly) && (
-                <button className="btn" onClick={() => setFilters((f) => ({ ...DEFAULT_FILTERS, view: f.view }))}>Togli i filtri</button>
-              )}
             </div>
           ) : (
             <ul className="cards">
-              {visible.map((l) => (
+              {visible.map((i) => (
                 <ListingCard
-                  key={l.id}
-                  listing={l}
-                  selected={l.id === selectedId}
-                  isNew={l.active && isNew(l, personal)}
-                  favorite={!!personal.favorites[pkey(l)]}
-                  alsoFor={alsoFor(l)}
+                  key={i.id}
+                  item={i}
+                  project={project}
+                  selected={i.id === selectedId}
+                  isNew={i.active && isNew(i, personal)}
+                  favorite={!!personal.favorites[i.id]}
                   onSelect={onSelect}
-                  onFavorite={() => toggleFavorite(pkey(l))}
+                  onFavorite={() => toggleFavorite(i.id)}
                 />
               ))}
             </ul>
@@ -293,7 +244,8 @@ export default function App() {
 
         <section className="map-pane" aria-label="Mappa">
           <MapView
-            listings={visible}
+            items={visible}
+            project={project}
             selected={selected}
             onSelect={onSelect}
             visibleKey={`${mobileView}-${!!selected}`}
@@ -301,24 +253,26 @@ export default function App() {
             isFavorite={pinFav}
           />
           <div className="legend" aria-hidden>
-            <span className="lg lg--new">Nuovo</span>
+            {project !== 'pasticceria' && <span className="lg lg--pole">Pole</span>}
+            {project !== 'pole' && <span className="lg lg--pasticceria">Pasticceria</span>}
+            {project === 'all' && <span className="lg lg--both">Tutti e due</span>}
+            <span className="lg lg--seen">Già visto</span>
             <span className="lg lg--fav">Preferito</span>
-            <span className="lg">Già visto</span>
           </div>
         </section>
 
         {selected && (
           <aside className="detail-pane">
             <Detail
-              listing={selected}
+              item={selected}
+              project={project}
               position={index >= 0 ? { index, total: visible.length } : null}
               onPrev={prevId ? () => select(prevId) : null}
               onNext={nextId ? () => select(nextId) : null}
-              favorite={!!personal.favorites[pkey(selected)]}
-              note={personal.notes[pkey(selected)] ?? ''}
-              alsoFor={alsoFor(selected)}
-              onFavorite={() => toggleFavorite(pkey(selected))}
-              onNote={(n) => setNote(pkey(selected), n)}
+              favorite={!!personal.favorites[selected.id]}
+              note={personal.notes[selected.id] ?? ''}
+              onFavorite={() => toggleFavorite(selected.id)}
+              onNote={(n) => setNote(selected.id, n)}
               onClose={closeDetail}
             />
           </aside>

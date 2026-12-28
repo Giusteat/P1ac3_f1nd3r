@@ -36,9 +36,9 @@ export function saveConfig(cfg: SyncConfig | null) {
 type Field = 'favorites' | 'notes' | 'seen'
 const FIELDS: Field[] = ['favorites', 'notes', 'seen']
 
-/** Le voci salvate prima dei progetti multipli erano tutte della palestra: diventano "pole/<id>". */
+/** Le voci valgono per il locale: un eventuale prefisso di progetto ("pole/<id>") si toglie. */
 export function normalize(p: Partial<Personal>): Personal {
-  const fix = (k: string) => (k.includes('/') ? k : `pole/${k}`)
+  const fix = (k: string) => k.replace(/^(pole|pasticceria)\//, '')
   const map = (rec: Record<string, any> = {}) => Object.fromEntries(Object.entries(rec).map(([k, v]) => [fix(k), v]))
   const stamps = Object.fromEntries(
     Object.entries(p.stamps ?? {}).map(([k, v]) => {

@@ -53,13 +53,13 @@ export const withinBudget = (l: Listing, max: number | null | undefined) => {
 }
 
 /** "Nuovo" = non ancora aperto da te. */
-export const isNew = (l: Listing, p: Personal) => !p.seen[`${l.profile}/${l.id}`]
+export const isNew = (l: { id: string }, p: Personal) => !p.seen[l.id]
 
 const KEY = 'place-finder:personal:v2'
 const empty: Personal = { favorites: {}, notes: {}, seen: {}, stamps: {} }
 
-/** Chiave personale di un annuncio dentro un progetto: preferiti, note e "visto" sono separati per progetto. */
-export const pkey = (l: { profile: string; id: string }) => `${l.profile}/${l.id}`
+/** Preferiti, note e "visto" valgono per il locale, in tutti i progetti. */
+export const pkey = (l: { id: string }) => l.id
 
 function load(): Personal {
   try {
@@ -152,12 +152,12 @@ export function usePersonal() {
   return { personal, toggleFavorite, setNote, markSeen, sync: { config, status, connect, now: () => doSync() } }
 }
 
-/** Indirizzi: #/pole, #/pasticceria, #/pasticceria/l/<id>. Il vecchio #/l/<id> apre nella palestra. */
+/** Indirizzi: #/all, #/pole, #/pasticceria, con /l/<id> per un annuncio. Il vecchio #/l/<id> apre in "Tutto". */
 export function useRoute(defaultProfile: string): [string, string | null, (profile: string, id: string | null) => void] {
   const read = (): [string, string | null] => {
     const h = location.hash
     let m = h.match(/^#\/l\/(.+)$/)
-    if (m) return ['pole', decodeURIComponent(m[1])]
+    if (m) return ['all', decodeURIComponent(m[1])]
     m = h.match(/^#\/([\w-]+)(?:\/l\/(.+))?$/)
     if (m) return [m[1], m[2] ? decodeURIComponent(m[2]) : null]
     return [defaultProfile, null]

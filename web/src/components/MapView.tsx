@@ -2,25 +2,27 @@ import { useEffect, useMemo } from 'react'
 import { MapContainer, Marker, TileLayer, useMap } from 'react-leaflet'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
-import type { Listing } from '../types'
+import type { Item } from '../types'
 
 const BERLIN_CENTER: [number, number] = [52.527, 13.42]
 
 const HEART = '<svg viewBox="0 0 24 24" width="14" height="14"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.9 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.9 1.4-1.8 3-2.9 5-2.9 3.4 0 5.5 3.4 4.3 6.6-1.8 4.8-9.3 9.4-9.3 9.4z" fill="currentColor"/></svg>'
 
-function pinIcon(l: Listing, selected: boolean, isNew: boolean, favorite: boolean) {
-  const cls = ['pin', favorite ? 'is-fav' : isNew ? 'is-new' : '', !l.active ? 'is-closed' : '', selected ? 'is-selected' : '']
+function pinIcon(projects: string[], active: boolean, selected: boolean, isNew: boolean, favorite: boolean) {
+  const both = projects.length > 1
+  const cls = ['pin', both ? 'pin--both' : `pin--${projects[0] ?? 'pole'}`, isNew ? 'is-new' : 'is-seen', !active ? 'is-closed' : '', selected ? 'is-selected' : '']
     .filter(Boolean)
     .join(' ')
+  const size = isNew || selected ? 26 : 20
   return L.divIcon({
     className: 'pin-wrap',
-    html: `<span class="${cls}">${favorite ? HEART : ''}</span>`,
-    iconSize: [26, 26],
-    iconAnchor: [13, 13],
+    html: `<span class="${cls}">${favorite ? `<span class="pin__fav">${HEART}</span>` : ''}</span>`,
+    iconSize: [size, size],
+    iconAnchor: [size / 2, size / 2],
   })
 }
 
-function FlyTo({ listing }: { listing: Listing | null }) {
+function FlyTo({ listing }: { listing: Item['l'] | null }) {
   const map = useMap()
   useEffect(() => {
     if (!listing?.lat || !listing?.lng) return
@@ -50,16 +52,17 @@ function Resize({ watch }: { watch: unknown }) {
 }
 
 interface Props {
-  listings: Listing[]
-  selected: Listing | null
+  items: Item[]
+  project: string
+  selected: Item | null
   onSelect: (id: string) => void
   visibleKey: unknown
-  isNew: (l: Listing) => boolean
-  isFavorite: (l: Listing) => boolean
+  isNew: (i: Item) => boolean
+  isFavorite: (i: Item) => boolean
 }
 
-export function MapView({ listings, selected, onSelect, visibleKey, isNew, isFavorite }: Props) {
-  const placed = useMemo(() => listings.filter((l) => l.lat != null && l.lng != null), [listings])
+export function MapView({ items, project, selected, onSelect, visibleKey, isNew, isFavorite }: Props) {
+  const placed = useMemo(() => items.filter((i) => i.l.lat != null && i.l.lng != null), [items])
   return (
     <MapContainer center={BERLIN_CENTER} zoom={13} className="map" zoomControl={false} attributionControl>
       <TileLayer
@@ -67,17 +70,17 @@ export function MapView({ listings, selected, onSelect, visibleKey, isNew, isFav
         url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
         maxZoom={19}
       />
-      {placed.map((l) => (
+      {placed.map((i) => (
         <Marker
-          key={l.id}
-          position={[l.lat!, l.lng!]}
-          icon={pinIcon(l, selected?.id === l.id, isNew(l), isFavorite(l))}
-          zIndexOffset={selected?.id === l.id ? 1000 : isFavorite(l) ? 500 : isNew(l) ? 200 : 0}
-          eventHandlers={{ click: () => onSelect(l.id) }}
-          title={l.title}
+          key={i.id}
+          position={[i.l.lat!, i.l.lng!]}
+          icon={pinIcon(project === 'all' ? (i.excluded ? i.allProjects : i.projects) : [project], i.active, selected?.id === i.id, isNew(i), isFavorite(i))}
+          zIndexOffset={selected?.id === i.id ? 1000 : isFavorite(i) ? 500 : isNew(i) ? 200 : 0}
+          eventHandlers={{ click: () => onSelect(i.id) }}
+          title={i.l.kind ?? i.l.title}
         />
       ))}
-      <FlyTo listing={selected} />
+      <FlyTo listing={selected?.l ?? null} />
       <Resize watch={visibleKey} />
     </MapContainer>
   )
