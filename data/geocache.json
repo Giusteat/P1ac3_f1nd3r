@@ -457,5 +457,22 @@
  "Münzstraße 19, 10178 Berlin": [
   52.5244103,
   13.4069079
- ]
+ ],
+ "Neue Bahnhofstraße 21, 10245 Berlin": [
+  52.5074052,
+  13.4711984
+ ],
+ "Linienstraße 113, 10115 Berlin": [
+  52.5274648,
+  13.3925097
+ ],
+ "Friedrichstraße 189, 10117 Berlin, 10117 Berlin": null,
+ "Wassergasse 1, 10179 Berlin, 10179 Berlin": null,
+ "Veteranenstraße 16, 10119 Berlin, 10119 Berlin": null,
+ "Stargarder Straße 13, 10437 Berlin, 10437 Berlin": null,
+ "Kuglerstraße 9, 10439 Berlin, 10439 Berlin": null,
+ "Kuglerstraße 6, 10439 Berlin, 10439 Berlin": null,
+ "Cantianstraße 18, 10437 Berlin, 10437 Berlin": null,
+ "Schönhauser Allee 51, 10437 Berlin, 10437 Berlin": null,
+ "Prenzlauer Allee 240, 10405 Berlin, 10405 Berlin": null
 }
