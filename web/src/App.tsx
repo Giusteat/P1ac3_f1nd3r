@@ -49,20 +49,30 @@ export default function App() {
     [data, profileId],
   )
 
+  // Filtri comuni (zona, affitto, metratura, uso sportivo): valgono sia per la lista sia per i numeri sulle schede
+  const filtered = useMemo(() => {
+    const f = filters
+    return all
+      .filter((l) => f.district === 'all' || l.district === f.district)
+      .filter((l) => withinBudget(l, f.maxRent))
+      .filter((l) => f.minArea == null || l.area_m2 == null || l.area_m2 >= f.minArea)
+      .filter((l) => f.sport === 'all' || (f.sport === 'yes' ? l.sport_use === 'possibile' : l.sport_use !== 'escluso'))
+  }, [all, filters])
+
   const counts = useMemo(
     () => ({
-      all: all.filter((l) => l.active && !isExcluded(l)).length,
-      new: all.filter((l) => l.active && !isExcluded(l) && isNew(l, personal)).length,
-      favorites: all.filter((l) => personal.favorites[l.id]).length,
-      archive: all.filter((l) => !l.active && !isExcluded(l)).length,
-      excluded: all.filter((l) => isExcluded(l)).length,
+      all: filtered.filter((l) => l.active && !isExcluded(l)).length,
+      new: filtered.filter((l) => l.active && !isExcluded(l) && isNew(l, personal)).length,
+      favorites: filtered.filter((l) => personal.favorites[l.id]).length,
+      archive: filtered.filter((l) => !l.active && !isExcluded(l)).length,
+      excluded: filtered.filter((l) => isExcluded(l)).length,
     }),
-    [all, personal],
+    [filtered, personal],
   )
 
   const visible = useMemo(() => {
     const f = filters
-    return all
+    return filtered
       .filter((l) =>
         f.view === 'excluded' ? isExcluded(l)
         : f.view === 'archive' ? !l.active && !isExcluded(l)
@@ -70,12 +80,8 @@ export default function App() {
         : f.view === 'new' ? l.active && !isExcluded(l) && isNew(l, personal)
         : l.active && !isExcluded(l),
       )
-      .filter((l) => f.district === 'all' || l.district === f.district)
-      .filter((l) => withinBudget(l, f.maxRent))
-      .filter((l) => f.minArea == null || l.area_m2 == null || l.area_m2 >= f.minArea)
-      .filter((l) => f.sport === 'all' || (f.sport === 'yes' ? l.sport_use === 'possibile' : l.sport_use !== 'escluso'))
       .sort(SORTS[f.sort].fn)
-  }, [all, filters, personal])
+  }, [filtered, filters, personal])
 
   const selected = useMemo(() => all.find((l) => l.id === selectedId) ?? null, [all, selectedId])
   // Le frecce del dettaglio seguono l'ordine della lista che stai guardando
@@ -189,6 +195,12 @@ export default function App() {
 
       <main className="body">
         <section className="list-pane" aria-label="Annunci">
+          {(filters.district !== 'all' || filters.maxRent || filters.minArea || filters.sport !== 'all') && (
+            <p className="filters-on">
+              Filtri attivi: i numeri e la lista tengono conto dei filtri.{' '}
+              <button className="linkbtn" onClick={() => setFilters((f) => ({ ...DEFAULT_FILTERS, view: f.view, sort: f.sort }))}>Togli i filtri</button>
+            </p>
+          )}
           {visible.length === 0 ? (
             <div className="empty">
               <p>{emptyText[filters.view]}</p>
