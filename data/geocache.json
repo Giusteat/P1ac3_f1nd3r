@@ -474,5 +474,13 @@
  "Kuglerstraße 6, 10439 Berlin, 10439 Berlin": null,
  "Cantianstraße 18, 10437 Berlin, 10437 Berlin": null,
  "Schönhauser Allee 51, 10437 Berlin, 10437 Berlin": null,
- "Prenzlauer Allee 240, 10405 Berlin, 10405 Berlin": null
+ "Prenzlauer Allee 240, 10405 Berlin, 10405 Berlin": null,
+ "Alexanderstraße 5, 10178 Berlin - Mitte, 10178 Berlin": null,
+ "Landsberger Allee 117A, 10407 Pankow - Prenzlauer Berg, 10407 Berlin": null,
+ "Littenstraße 108, 10179 Berlin": [
+  52.5159408,
+  13.4147295
+ ],
+ "Greifswalder Straße 226, 10405 Pankow - Prenzlauer Berg, 10405 Berlin": null,
+ "Alten Jakobstr. 77, 10179 Berlin": null
 }
