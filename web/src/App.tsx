@@ -4,6 +4,7 @@ import { ago, isExcluded, isNew, rentForBudget, useHashSelection, usePersonal, w
 import { ListingCard } from './components/ListingCard'
 import { MapView } from './components/MapView'
 import { Detail } from './components/Detail'
+import { SyncPanel } from './components/SyncPanel'
 
 const DEFAULT_FILTERS: Filters = { view: 'all', district: 'all', maxRent: null, minArea: null, sport: 'all', sort: 'recent' }
 
@@ -22,7 +23,8 @@ export default function App() {
   const [filters, setFilters] = useState<Filters>(DEFAULT_FILTERS)
   const [mobileView, setMobileView] = useState<'list' | 'map'>('list')
   const [selectedId, select] = useHashSelection()
-  const { personal, toggleFavorite, setNote, markSeen } = usePersonal()
+  const { personal, toggleFavorite, setNote, markSeen, sync } = usePersonal()
+  const [syncOpen, setSyncOpen] = useState(false)
 
   useEffect(() => {
     fetch(`./listings.json?t=${Date.now()}`)
@@ -137,6 +139,11 @@ export default function App() {
             <span className="profile">{profile?.name}</span>
           )}
         </div>
+        <button className={`syncbtn syncbtn--${sync.status.state}`} onClick={() => setSyncOpen(true)}>
+          {sync.config
+            ? sync.status.state === 'error' ? 'Preferiti: errore di salvataggio' : 'Preferiti online'
+            : 'Preferiti solo su questo dispositivo'}
+        </button>
         <p className="status">Locali in affitto a {districts.join(', ')}. Aggiornato {ago(data!.meta.updated_at)}.</p>
       </header>
 
@@ -257,6 +264,17 @@ export default function App() {
           </aside>
         )}
       </main>
+
+      {syncOpen && (
+        <SyncPanel
+          config={sync.config}
+          status={sync.status}
+          favorites={Object.keys(personal.favorites).length}
+          onConnect={(cfg) => sync.connect(cfg)}
+          onSyncNow={sync.now}
+          onClose={() => setSyncOpen(false)}
+        />
+      )}
 
       <div className="switch" role="group" aria-label="Vista">
         <button className={mobileView === 'list' ? 'is-on' : ''} aria-pressed={mobileView === 'list'} onClick={() => setMobileView('list')}>Lista</button>

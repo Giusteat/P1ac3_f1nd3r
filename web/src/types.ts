@@ -63,6 +63,8 @@ export interface Personal {
   favorites: Record<string, true>
   notes: Record<string, string>
   seen: Record<string, true>
+  /** orario dell'ultima modifica di ogni voce ("favorites:<id>"), serve a unire più dispositivi */
+  stamps?: Record<string, number>
 }
 
 export type SortKey = 'recent' | 'rent' | 'ppm' | 'area'

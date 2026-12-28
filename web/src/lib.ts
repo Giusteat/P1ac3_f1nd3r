@@ -1,4 +1,5 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { SyncError, loadConfig, merge, saveConfig, syncNow, type SyncConfig } from './sync'
 import type { Listing, Personal } from './types'
 
 const nf = new Intl.NumberFormat('it-IT', { maximumFractionDigits: 0 })
@@ -55,7 +56,7 @@ export const withinBudget = (l: Listing, max: number | null | undefined) => {
 export const isNew = (l: Listing, p: Personal) => !p.seen[l.id]
 
 const KEY = 'place-finder:personal:v2'
-const empty: Personal = { favorites: {}, notes: {}, seen: {} }
+const empty: Personal = { favorites: {}, notes: {}, seen: {}, stamps: {} }
 
 function load(): Personal {
   try {
@@ -66,8 +67,20 @@ function load(): Personal {
   }
 }
 
+export type SyncStatus =
+  | { state: 'off' }
+  | { state: 'syncing' }
+  | { state: 'ok'; at: number }
+  | { state: 'error'; message: string }
+
 export function usePersonal() {
   const [personal, setPersonal] = useState<Personal>(load)
+  const [config, setConfig] = useState<SyncConfig | null>(loadConfig)
+  const [status, setStatus] = useState<SyncStatus>(config ? { state: 'syncing' } : { state: 'off' })
+  const latest = useRef(personal)
+  latest.current = personal
+  const dirty = useRef(false)
+
   useEffect(() => {
     try {
       localStorage.setItem(KEY, JSON.stringify(personal))
@@ -76,21 +89,63 @@ export function usePersonal() {
     }
   }, [personal])
 
+  const doSync = useCallback(async (cfg: SyncConfig | null = config) => {
+    if (!cfg) return
+    setStatus({ state: 'syncing' })
+    try {
+      const merged = await syncNow(cfg, latest.current)
+      dirty.current = false
+      setPersonal((p) => merge(p, merged)) // tiene anche le modifiche fatte mentre salvava
+      setStatus({ state: 'ok', at: Date.now() })
+    } catch (e) {
+      setStatus({ state: 'error', message: e instanceof SyncError ? e.message : 'Connessione non riuscita.' })
+    }
+  }, [config])
+
+  // all'apertura, quando torni sulla pagina, e poco dopo ogni modifica
+  useEffect(() => {
+    if (!config) return
+    doSync()
+    const onFocus = () => doSync()
+    window.addEventListener('focus', onFocus)
+    return () => window.removeEventListener('focus', onFocus)
+  }, [config, doSync])
+  useEffect(() => {
+    if (!config || !dirty.current) return
+    const t = setTimeout(() => doSync(), 1500)
+    return () => clearTimeout(t)
+  }, [personal, config, doSync])
+
+  const stamp = (p: Personal, key: string) => ({ ...(p.stamps ?? {}), [key]: Date.now() })
+
   const toggleFavorite = useCallback((id: string) => {
+    dirty.current = true
     setPersonal((p) => {
       const favorites = { ...p.favorites }
       if (favorites[id]) delete favorites[id]
       else favorites[id] = true
-      return { ...p, favorites }
+      return { ...p, favorites, stamps: stamp(p, `favorites:${id}`) }
     })
   }, [])
   const setNote = useCallback((id: string, note: string) => {
-    setPersonal((p) => ({ ...p, notes: { ...p.notes, [id]: note } }))
+    dirty.current = true
+    setPersonal((p) => ({ ...p, notes: { ...p.notes, [id]: note }, stamps: stamp(p, `notes:${id}`) }))
   }, [])
   const markSeen = useCallback((id: string) => {
-    setPersonal((p) => (p.seen[id] ? p : { ...p, seen: { ...p.seen, [id]: true } }))
+    setPersonal((p) => {
+      if (p.seen[id]) return p
+      dirty.current = true
+      return { ...p, seen: { ...p.seen, [id]: true }, stamps: stamp(p, `seen:${id}`) }
+    })
   }, [])
-  return { personal, toggleFavorite, setNote, markSeen }
+
+  const connect = useCallback(async (cfg: SyncConfig | null) => {
+    saveConfig(cfg)
+    setConfig(cfg)
+    if (!cfg) setStatus({ state: 'off' })
+  }, [])
+
+  return { personal, toggleFavorite, setNote, markSeen, sync: { config, status, connect, now: () => doSync() } }
 }
 
 /** Rotta minima: #/l/<id> apre un annuncio (link dalle notifiche Telegram). */
