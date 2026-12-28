@@ -561,3 +561,7 @@ select.profile { border-bottom: 1.5px solid var(--line); cursor: pointer; }
   .fbase__end { flex-wrap: wrap; gap: 10px; }
   .brand h1 { font-size: 24px; }
 }
+/* il colore del progetto vince sulle vecchie regole "nuovo/preferito" */
+.pin.pin--pole { background: var(--pole); }
+.pin.pin--pasticceria { background: var(--pa); }
+.pin.pin--both { background: linear-gradient(90deg, var(--pole) 50%, var(--pa) 50%); }
