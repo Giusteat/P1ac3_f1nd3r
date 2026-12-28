@@ -11,14 +11,17 @@ interface Props {
   onNext: (() => void) | null
   favorite: boolean
   note: string
+  alsoFor?: string[]
   onFavorite: () => void
   onNote: (note: string) => void
   onClose: () => void
 }
 
 const dash = (v: string | null | undefined) => v ?? MISSING
+const yesno = (v: boolean | null | undefined) => (v == null ? MISSING : v ? 'Sì' : 'No')
+const yesClass = (v: boolean | null | undefined) => (v === true ? 'good' : '')
 
-export function Detail({ listing: l, position, onPrev, onNext, favorite, note, onFavorite, onNote, onClose }: Props) {
+export function Detail({ listing: l, position, onPrev, onNext, favorite, note, alsoFor = [], onFavorite, onNote, onClose }: Props) {
   const [copied, setCopied] = useState(false)
   const [imgOk, setImgOk] = useState(true)
   const closeRef = useRef<HTMLButtonElement>(null)
@@ -99,6 +102,7 @@ export function Detail({ listing: l, position, onPrev, onNext, favorite, note, o
             ))}
           </p>
         )}
+        {alsoFor.length > 0 && <p className="detail__also">Interessante anche per: {alsoFor.join(', ')}</p>}
         <p className="detail__where">
           {l.address && l.postal_code && l.address.includes(l.postal_code)
             ? l.address
@@ -113,12 +117,32 @@ export function Detail({ listing: l, position, onPrev, onNext, favorite, note, o
       <dl className="facts">
         <div><dt>Affitto freddo</dt><dd>{dash(euro(coldRent(l)))}{coldRent(l) != null && vat}</dd></div>
         <div><dt>Affitto caldo</dt><dd>{dash(euro(l.rent_warm_eur ?? null))}{l.rent_warm_eur != null && vat}</dd></div>
+        {l.profile === 'pasticceria' && l.offer_type === 'cessione_attivita' && (
+          <div><dt>Buonuscita</dt><dd>{dash(euro(l.ablose_eur ?? null))}</dd></div>
+        )}
+        {l.profile === 'pasticceria' && l.offer_type === 'affitto_a_ore' && (
+          <div><dt>Prezzo a ore</dt><dd>{l.hourly_eur != null ? `${euro(l.hourly_eur)}/ora` : MISSING}</dd></div>
+        )}
         <div><dt>Superficie</dt><dd>{dash(sqm(l.area_m2))}</dd></div>
         <div><dt>Prezzo al m²</dt><dd>{dash(ppm(l.price_per_m2))}</dd></div>
-        <div><dt>Soffitto</dt><dd>{dash(meters(l.ceiling_height_m))}</dd></div>
+        {l.profile === 'pasticceria' ? (
+          <>
+            <div><dt>Cucina</dt><dd className={yesClass(l.kitchen)}>{yesno(l.kitchen)}</dd></div>
+            <div><dt>Uso gastro autorizzato</dt><dd className={yesClass(l.gastro_license)}>{yesno(l.gastro_license)}</dd></div>
+            <div><dt>Cappa e scarico fumi</dt><dd className={yesClass(l.exhaust)}>{yesno(l.exhaust)}</dd></div>
+            <div><dt>Separatore di grassi</dt><dd className={yesClass(l.grease_trap)}>{yesno(l.grease_trap)}</dd></div>
+            <div><dt>Corrente trifase</dt><dd className={yesClass(l.three_phase)}>{yesno(l.three_phase)}</dd></div>
+            <div><dt>Vetrina su strada</dt><dd>{yesno(l.shopfront)}</dd></div>
+            <div><dt>Spazio esterno</dt><dd>{yesno(l.outdoor)}</dd></div>
+          </>
+        ) : (
+          <div><dt>Soffitto</dt><dd>{dash(meters(l.ceiling_height_m))}</dd></div>
+        )}
         <div><dt>Piano</dt><dd>{dash(l.floor)}</dd></div>
         <div><dt>Disponibile</dt><dd>{dash(l.available_from)}</dd></div>
-        <div><dt>Uso sportivo</dt><dd className={l.sport_use === 'escluso' ? 'bad' : l.sport_use === 'possibile' ? 'good' : ''}>{SPORT_LABEL[l.sport_use ?? 'non_detto']}</dd></div>
+        {l.profile === 'pole' && (
+          <div><dt>Uso sportivo</dt><dd className={l.sport_use === 'escluso' ? 'bad' : l.sport_use === 'possibile' ? 'good' : ''}>{SPORT_LABEL[l.sport_use ?? 'non_detto']}</dd></div>
+        )}
         <div><dt>Provvigione</dt><dd>{l.commission == null ? MISSING : l.commission ? 'Sì' : 'No'}</dd></div>
       </dl>
 

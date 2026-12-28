@@ -4,6 +4,7 @@ import { ago, isExcluded, isNew, pkey, rentForBudget, usePersonal, useRoute, wit
 import { ListingCard } from './components/ListingCard'
 import { MapView } from './components/MapView'
 import { Detail } from './components/Detail'
+import { SyncPanel } from './components/SyncPanel'
 
 const DEFAULT_FILTERS: Filters = { view: 'all', district: 'all', maxRent: null, minArea: null, sport: 'all', offer: 'all', kitchenOnly: false, sort: 'recent' }
 
@@ -31,7 +32,8 @@ export default function App() {
     },
     [go],
   )
-  const { personal, toggleFavorite, setNote, markSeen } = usePersonal()
+  const { personal, toggleFavorite, setNote, markSeen, sync } = usePersonal()
+  const [syncOpen, setSyncOpen] = useState(false)
 
   useEffect(() => {
     fetch(`./listings.json?t=${Date.now()}`)
@@ -39,7 +41,18 @@ export default function App() {
         if (!r.ok) throw new Error(`Il file dei dati ha risposto ${r.status}`)
         return r.json() as Promise<Dataset>
       })
-      .then((data) => {
+      .then(async (data) => {
+        // Solo anteprima: aggiunge il progetto pasticceria con annunci di esempio
+        try {
+          const r = await fetch(`./esempio-pasticceria.json?t=${Date.now()}`)
+          if (r.ok) {
+            const demo = (await r.json()) as Pick<Dataset, 'profiles' | 'listings'>
+            if (data.profiles.pole) data.profiles.pole.short = 'Pole dance'
+            data = { ...data, profiles: { ...data.profiles, ...demo.profiles }, listings: [...data.listings, ...demo.listings] }
+          }
+        } catch {
+          /* niente esempio */
+        }
         setLoad({ status: 'ok', data })
         const ids = Object.keys(data.profiles)
         if (ids.length && !ids.includes(profileId)) go(ids[0], null)
@@ -58,20 +71,32 @@ export default function App() {
     [data, profileId],
   )
 
+  // Filtri comuni (zona, affitto, metratura, uso sportivo): valgono sia per la lista sia per i numeri sulle schede
+  const filtered = useMemo(() => {
+    const f = filters
+    return all
+      .filter((l) => f.district === 'all' || l.district === f.district)
+      .filter((l) => withinBudget(l, f.maxRent))
+      .filter((l) => f.minArea == null || l.area_m2 == null || l.area_m2 >= f.minArea)
+      .filter((l) => profileId !== 'pole' || f.sport === 'all' || (f.sport === 'yes' ? l.sport_use === 'possibile' : l.sport_use !== 'escluso'))
+      .filter((l) => profileId !== 'pasticceria' || f.offer === 'all' || OFFER_OF(l) === f.offer)
+      .filter((l) => profileId !== 'pasticceria' || !f.kitchenOnly || l.kitchen === true)
+  }, [all, filters, profileId])
+
   const counts = useMemo(
     () => ({
-      all: all.filter((l) => l.active && !isExcluded(l)).length,
-      new: all.filter((l) => l.active && !isExcluded(l) && isNew(l, personal)).length,
-      favorites: all.filter((l) => personal.favorites[pkey(l)]).length,
-      archive: all.filter((l) => !l.active && !isExcluded(l)).length,
-      excluded: all.filter((l) => isExcluded(l)).length,
+      all: filtered.filter((l) => l.active && !isExcluded(l)).length,
+      new: filtered.filter((l) => l.active && !isExcluded(l) && isNew(l, personal)).length,
+      favorites: filtered.filter((l) => personal.favorites[pkey(l)]).length,
+      archive: filtered.filter((l) => !l.active && !isExcluded(l)).length,
+      excluded: filtered.filter((l) => isExcluded(l)).length,
     }),
-    [all, personal],
+    [filtered, personal],
   )
 
   const visible = useMemo(() => {
     const f = filters
-    return all
+    return filtered
       .filter((l) =>
         f.view === 'excluded' ? isExcluded(l)
         : f.view === 'archive' ? !l.active && !isExcluded(l)
@@ -79,14 +104,8 @@ export default function App() {
         : f.view === 'new' ? l.active && !isExcluded(l) && isNew(l, personal)
         : l.active && !isExcluded(l),
       )
-      .filter((l) => f.district === 'all' || l.district === f.district)
-      .filter((l) => withinBudget(l, f.maxRent))
-      .filter((l) => f.minArea == null || l.area_m2 == null || l.area_m2 >= f.minArea)
-      .filter((l) => f.sport === 'all' || (f.sport === 'yes' ? l.sport_use === 'possibile' : l.sport_use !== 'escluso'))
-      .filter((l) => f.offer === 'all' || OFFER_OF(l) === f.offer)
-      .filter((l) => !f.kitchenOnly || l.kitchen === true)
       .sort(SORTS[f.sort].fn)
-  }, [all, filters, personal])
+  }, [filtered, filters, personal])
 
   const selected = useMemo(() => all.find((l) => l.id === selectedId) ?? null, [all, selectedId])
   // Le frecce del dettaglio seguono l'ordine della lista che stai guardando
@@ -158,6 +177,11 @@ export default function App() {
             <span className="profile">{profile?.name}</span>
           )}
         </div>
+        <button className={`syncbtn syncbtn--${sync.status.state}`} onClick={() => setSyncOpen(true)}>
+          {sync.config
+            ? sync.status.state === 'error' ? 'Preferiti: errore di salvataggio' : 'Preferiti online'
+            : 'Preferiti solo su questo dispositivo'}
+        </button>
         <p className="status">Locali in affitto a {districts.join(', ')}. Aggiornato {ago(data!.meta.updated_at)}.</p>
       </header>
 
@@ -233,6 +257,15 @@ export default function App() {
 
       <main className="body">
         <section className="list-pane" aria-label="Annunci">
+          {profileId === 'pasticceria' && (
+            <p className="demo-note">Anteprima: gli annunci "Esempio" sono inventati e servono solo a vedere la struttura. Gli altri sono locali veri presi dalla lista della palestra.</p>
+          )}
+          {(filters.district !== 'all' || filters.maxRent || filters.minArea || filters.sport !== 'all' || filters.offer !== 'all' || filters.kitchenOnly) && (
+            <p className="filters-on">
+              Filtri attivi: i numeri e la lista tengono conto dei filtri.{' '}
+              <button className="linkbtn" onClick={() => setFilters((f) => ({ ...DEFAULT_FILTERS, view: f.view, sort: f.sort }))}>Togli i filtri</button>
+            </p>
+          )}
           {visible.length === 0 ? (
             <div className="empty">
               <p>{emptyText[filters.view]}</p>
@@ -291,6 +324,17 @@ export default function App() {
           </aside>
         )}
       </main>
+
+      {syncOpen && (
+        <SyncPanel
+          config={sync.config}
+          status={sync.status}
+          favorites={Object.keys(personal.favorites).length}
+          onConnect={(cfg) => sync.connect(cfg)}
+          onSyncNow={sync.now}
+          onClose={() => setSyncOpen(false)}
+        />
+      )}
 
       <div className="switch" role="group" aria-label="Vista">
         <button className={mobileView === 'list' ? 'is-on' : ''} aria-pressed={mobileView === 'list'} onClick={() => setMobileView('list')}>Lista</button>
