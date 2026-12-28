@@ -27,6 +27,16 @@ export interface Listing {
   offer_type?: string | null
   excluded_reason?: string | null
   sport_use?: 'possibile' | 'escluso' | 'non_detto' | null
+  // pasticceria
+  kitchen?: boolean | null          // cucina o impianti gastro presenti
+  gastro_license?: boolean | null   // licenza / uso gastro già autorizzato
+  exhaust?: boolean | null          // cappa e scarico fumi (Abluft)
+  grease_trap?: boolean | null      // separatore di grassi (Fettabscheider)
+  three_phase?: boolean | null      // corrente trifase (Starkstrom)
+  shopfront?: boolean | null        // vetrina su strada
+  outdoor?: boolean | null          // spazio esterno
+  ablose_eur?: number | null        // buonuscita
+  hourly_eur?: number | null        // prezzo a ore (cucine condivise)
   also_on?: { source: string; url: string }[]
   description: string
   lat: number | null
@@ -47,6 +57,7 @@ export interface Listing {
 
 export interface ProfileInfo {
   name: string
+  short?: string
   postal_codes: Record<string, string[]>
   area_m2: { min: number | null; ideal: number | null; max: number | null }
   max_rent_eur: number | null
@@ -70,11 +81,43 @@ export interface Personal {
 export type SortKey = 'recent' | 'rent' | 'ppm' | 'area'
 export type View = 'all' | 'new' | 'favorites' | 'archive' | 'excluded'
 
+export type Range = [number | null, number | null]
+
+/** Un locale: può interessare uno o più progetti (lo stesso annuncio trovato per pole e per pasticceria). */
+export interface Item {
+  id: string
+  l: Listing                       // versione con i dati comuni
+  by: Record<string, Listing>      // versione di ogni progetto (riassunto, pro e contro, campi propri)
+  projects: string[]               // progetti per cui il locale è valido (non escluso)
+  allProjects: string[]
+  active: boolean
+  excluded: boolean
+}
+
 export interface Filters {
   view: View
-  district: string | 'all'
-  maxRent: number | null
-  minArea: number | null
-  sport: 'all' | 'not_excluded' | 'yes'
+  districts: string[]              // vuoto = tutte
+  rent: Range
+  area: Range
   sort: SortKey
+  // avanzati comuni
+  ppm: Range
+  floor: 'all' | 'terra' | 'sotto' | 'alto'
+  availBy: string                  // aaaa-mm-gg, vuoto = qualsiasi
+  noCommission: boolean
+  sources: string[]                // vuoto = tutte
+  photoOnly: boolean
+  // pole
+  ceiling: Range
+  sport: 'all' | 'not_excluded' | 'yes'
+  // pasticceria
+  offer: 'all' | 'affitto' | 'cessione' | 'ore'
+  ablose: Range
+  kitchen: boolean
+  gastro: boolean
+  exhaust: boolean
+  grease: boolean
+  threePhase: boolean
+  shopfront: boolean
+  outdoor: boolean
 }

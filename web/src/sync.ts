@@ -36,8 +36,23 @@ export function saveConfig(cfg: SyncConfig | null) {
 type Field = 'favorites' | 'notes' | 'seen'
 const FIELDS: Field[] = ['favorites', 'notes', 'seen']
 
+/** Le voci valgono per il locale: un eventuale prefisso di progetto ("pole/<id>") si toglie. */
+export function normalize(p: Partial<Personal>): Personal {
+  const fix = (k: string) => k.replace(/^(pole|pasticceria)\//, '')
+  const map = (rec: Record<string, any> = {}) => Object.fromEntries(Object.entries(rec).map(([k, v]) => [fix(k), v]))
+  const stamps = Object.fromEntries(
+    Object.entries(p.stamps ?? {}).map(([k, v]) => {
+      const i = k.indexOf(':')
+      return [`${k.slice(0, i)}:${fix(k.slice(i + 1))}`, v]
+    }),
+  )
+  return { favorites: map(p.favorites), notes: map(p.notes), seen: map(p.seen), stamps }
+}
+
 /** Unisce due stati: per ogni voce vince la modifica più recente; senza orario si tiene ciò che c'è. */
-export function merge(a: Personal, b: Personal): Personal {
+export function merge(a0: Personal, b0: Personal): Personal {
+  const a = normalize(a0)
+  const b = normalize(b0)
   const out: Personal = { favorites: {}, notes: {}, seen: {}, stamps: {} }
   for (const f of FIELDS) {
     const keys = new Set([...Object.keys(a[f] ?? {}), ...Object.keys(b[f] ?? {}),
