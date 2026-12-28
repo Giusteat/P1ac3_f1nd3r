@@ -101,7 +101,7 @@ def collect(profile: Profile, known_ids: set[str], pages: int = 3) -> list[RawLi
         total = 0
         for page in range(1, pages + 1):
             url = f"{BASE}/{search}" + (f"?page={page}" if page > 1 else "")
-            r = polite_get(url, min_delay=3)
+            r = polite_get(url, min_delay=3, cache=True)
             if r is None:
                 break
             results = parse_results(r.text)

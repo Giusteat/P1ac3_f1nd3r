@@ -56,10 +56,12 @@ Un prezzo mancante o "su richiesta" NON rende l'annuncio diverso da affitto_loca
 def _user_prompt(raw: RawListing, profile: Profile) -> str:
     return f"""PROGETTO: {profile.name}
 Zone e CAP ammessi: {json.dumps(profile.postal_codes, ensure_ascii=False)}
-Superficie: minimo {profile.area_min} m², ideale {profile.area_ideal} m², massimo {profile.area_max} m²
+{f"Superficie: minimo {profile.area_min} m², ideale {profile.area_ideal} m², massimo {profile.area_max} m²" if profile.area_min else "Superficie: nessuna preferenza"}
 Affitto massimo: {profile.max_rent_eur} €/mese
 Requisiti:
 {profile.requirements}
+
+{("ALTRE CHIAVI DA AGGIUNGERE AL JSON PER QUESTO PROGETTO:" + chr(10) + profile.ai_extra) if profile.ai_extra else ""}
 
 ANNUNCIO ({raw.source}) {raw.url}
 Titolo: {raw.title}
@@ -177,7 +179,68 @@ BAD = {
 }
 
 
+PASTRY_GOOD = {
+    r"gastro\w*|café|cafe|bistro|restaurant|imbiss|bäcker|backstube|konditor|patisserie": ("Già pensato per la gastronomia", 12),
+    r"fettabscheider": ("Separatore di grassi presente", 8),
+    r"abluft|dunstabzug|lüftungsanlage": ("Cappa / scarico fumi citato", 8),
+    r"starkstrom|drehstrom|kraftstrom|400\s?v": ("Corrente trifase", 5),
+    r"schaufenster|ladenlokal|verkaufsfläche": ("Vetrina / spazio vendita", 6),
+    r"terrasse|außenfläche|außenbereich|freisitz": ("Spazio esterno", 3),
+    r"erdgeschoss|\beg\b|ebenerdig": ("Piano terra", 5),
+    r"provisionsfrei|ohne makler": ("Senza provvigione", 3),
+}
+PASTRY_BAD = {
+    r"zu verkaufen|kaufpreis|verkaufe|rendite|kapitalanlage": ("Sembra una vendita, non un affitto", 40),
+    r"\bsuchen? (eine?n? |nach )?(gewerbe|laden|r(ä|a)um|fläche|büro|immobilie|location|objekt)|(fläche|laden|raum|räume|location|immobilie|objekt) gesucht": ("Sembra un annuncio 'cerco'", 40),
+    r"coworking|schreibtisch|arbeitsplatz": ("Posto in coworking, non un locale", 35),
+    r"keine gastro|gastronomie (ist )?(nicht|ausgeschlossen)|kein\w* geruch": ("Il proprietario esclude la gastronomia", 30),
+    r"obergeschoss|\d\.\s?og\b": ("Ai piani alti: difficile per un laboratorio", 8),
+}
+
+
+def _rule_score_pastry(raw: RawListing, profile: Profile) -> dict:
+    text = f"{raw.title} {raw.text}".lower()
+    score, pros, cons = 45, [], []
+    text_no_neg = re.sub(r"kein\w*\s+[\w-]+", " ", text)
+    for pattern, (label, pts) in PASTRY_GOOD.items():
+        if re.search(pattern, text_no_neg):
+            score += pts
+            pros.append(label)
+    for pattern, (label, pts) in PASTRY_BAD.items():
+        if re.search(pattern, text):
+            score -= pts
+            cons.append(label)
+    if re.search(r"abl(ö|oe)se|übernahme|nachfolger", text):
+        cons.append("Cessione: c'è una buonuscita da capire")
+    if not re.search(r"küche|backstube|gastro", text):
+        cons.append("Cucina e impianti da verificare")
+    if raw.rent_eur and profile.max_rent_eur and raw.rent_eur > profile.max_rent_eur:
+        score -= 15
+        cons.append(f"Sopra il budget: {raw.rent_eur:,.0f} €".replace(",", "."))
+    if not raw.rent_eur:
+        cons.append("Affitto non indicato")
+    score = max(0, min(100, score))
+    verdict = "top" if score >= 80 else "buono" if score >= 60 else "forse" if score >= 40 else "no"
+    return {
+        "score": score, "verdict": verdict, "summary": None, "pros": pros[:4], "cons": cons[:4],
+        "questions_de": [
+            "Ist eine gastronomische Nutzung (Konditorei / Café) genehmigt oder möglich?",
+            "Sind Abluftanlage, Fettabscheider und Starkstrom vorhanden?",
+            "Gibt es eine Ablöse, und was ist darin enthalten?",
+            "Wie hoch sind die Nebenkosten und ab wann ist die Fläche frei?",
+        ],
+        "contact_message_de": (
+            "Guten Tag,\n\nich interessiere mich für Ihre Fläche und suche Räume für eine kleine Konditorei "
+            "(Produktion und Verkauf, eventuell mit Café). Wäre eine Besichtigung möglich? Mich interessieren besonders "
+            "die vorhandene Küchentechnik (Abluft, Fettabscheider, Starkstrom) und ob eine gastronomische Nutzung "
+            "genehmigt ist.\n\nViele Grüße\n[Name]"
+        ),
+    }
+
+
 def rule_score(raw: RawListing, profile: Profile) -> dict:
+    if profile.id == "pasticceria":
+        return _rule_score_pastry(raw, profile)
     text = f"{raw.title} {raw.text}".lower()
     score, pros, cons = 45, [], []
     for pattern, (label, pts) in GOOD.items():

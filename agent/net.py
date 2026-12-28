@@ -44,9 +44,15 @@ def client() -> httpx.Client:
     return _client
 
 
-def polite_get(url: str, min_delay: float = 2.0, **kwargs) -> httpx.Response | None:
-    """GET con pausa tra le richieste. Restituisce None se la pagina non è raggiungibile."""
+_PAGE_CACHE: dict[str, httpx.Response] = {}
+
+
+def polite_get(url: str, min_delay: float = 2.0, cache: bool = False, **kwargs) -> httpx.Response | None:
+    """GET con pausa tra le richieste. Restituisce None se la pagina non è raggiungibile.
+    Con cache=True la stessa pagina letta per un progetto si riusa per l'altro nello stesso giro."""
     global _last_request
+    if cache and url in _PAGE_CACHE:
+        return _PAGE_CACHE[url]
     wait = min_delay + random.uniform(0, 1.2) - (time.monotonic() - _last_request)
     if wait > 0:
         time.sleep(wait)
@@ -57,6 +63,8 @@ def polite_get(url: str, min_delay: float = 2.0, **kwargs) -> httpx.Response | N
         if r.status_code != 200:
             log.warning("HTTP %s per %s", r.status_code, url)
             return None
+        if cache and len(_PAGE_CACHE) < 600:
+            _PAGE_CACHE[url] = r
         return r
     except httpx.HTTPError as e:
         _last_request = time.monotonic()

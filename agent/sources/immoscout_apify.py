@@ -166,9 +166,14 @@ def to_raw(item: dict) -> RawListing | None:
 
 
 def collect(profile: Profile, token: str | None, every_hours: int, max_usd: float) -> list[RawListing]:
+    allowed = profile.all_postal_codes
+    return [x for x in collect_urls(profile.immoscout_urls, token, every_hours, max_usd) if x.postal_code in allowed]
+
+
+def collect_urls(urls: list[str], token: str | None, every_hours: int, max_usd: float) -> list[RawListing]:
+    """Tutte le ricerche di tutti i progetti in una lettura sola (il filtro per CAP lo fa ogni progetto)."""
     if not token:
         return []
-    urls = profile.immoscout_urls
     if not urls or not _due(every_hours):
         return []
     # Ogni ricerca nuova scarica una volta gli annunci già pubblicati; poi solo le novità.
@@ -212,8 +217,6 @@ def collect(profile: Profile, token: str | None, every_hours: int, max_usd: floa
     if items and not listings and isinstance(items[0], dict):
         note(f"Apify/ImmoScout24: nessun annuncio; chiavi: {sorted(items[0])[:15]}")
     out = [x for x in (to_raw(i) for i in listings) if x]
-    allowed = profile.all_postal_codes
-    kept = [x for x in out if x.postal_code in allowed]
-    log.info("ImmoScout24 (Apify): %d annunci nuovi, %d nei CAP", len(out), len(kept))
-    note(f"ImmoScout24 (Apify): {len(out)} annunci nuovi, {len(kept)} nei CAP")
-    return kept
+    log.info("ImmoScout24 (Apify): %d annunci nuovi", len(out))
+    note(f"ImmoScout24 (Apify): {len(out)} annunci nuovi")
+    return out

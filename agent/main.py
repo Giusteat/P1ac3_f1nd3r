@@ -15,7 +15,7 @@ from . import config
 from .config import Profile, Settings, load_profiles
 from .geocode import Geocoder
 from . import liveness
-from .classify import excluded_reason, offer_type_by_rules, sport_use_by_rules
+from .classify import excluded_reason, offer_type_by_rules, pastry_facts_by_rules, sport_use_by_rules
 from .kind import kind_of
 from .rents import resolve as resolve_rents
 from .models import Listing, RawListing
@@ -91,7 +91,17 @@ def evaluate(raw: RawListing, profile: Profile, ai: AIAnalyzer) -> tuple[dict, s
     return rule_score(raw, profile), "regole"
 
 
-def classify(listing: Listing, analysis: dict | None) -> None:
+PASTRY_BOOL = ("kitchen", "gastro_license", "exhaust", "grease_trap", "three_phase", "shopfront", "outdoor")
+
+
+def _num(v) -> float | None:
+    try:
+        return float(v) if v is not None and str(v).strip() != "" else None
+    except (TypeError, ValueError):
+        return None
+
+
+def classify(listing: Listing, analysis: dict | None, profile: Profile | None = None) -> None:
     """Tipo di offerta, motivo di esclusione e uso sportivo: AI se c'è, altrimenti regole."""
     original = listing.title_original or listing.description.split(" | ", 1)[0]
     a = analysis or {}
@@ -99,16 +109,24 @@ def classify(listing: Listing, analysis: dict | None) -> None:
     offer = offer_ai if offer_ai in VALID_OFFER else offer_type_by_rules(original, listing.description or "")
     # Sicurezza: l'AI può escludere solo se anche il testo lo conferma o se è chiaramente vendita/cerco/coworking/ore
     listing.offer_type = offer
-    listing.excluded_reason = excluded_reason(offer)
+    listing.excluded_reason = excluded_reason(offer, profile.exclude_offer_types if profile else None)
+    if listing.profile == "pasticceria":
+        rules = pastry_facts_by_rules(f"{original} | {listing.description}")
+        for k in PASTRY_BOOL:
+            v = a.get(k)
+            setattr(listing, k, v if isinstance(v, bool) else rules[k])
+        for k in ("ablose_eur", "hourly_eur"):
+            setattr(listing, k, _num(a.get(k)) or rules[k])
     sport_ai = a.get("sport_use") if isinstance(a.get("sport_use"), str) else None
     sport = sport_ai if sport_ai in VALID_SPORT else None
     rules_sport = sport_use_by_rules(listing.description or "")
     listing.sport_use = sport if sport and sport != "non_detto" else rules_sport
 
 
-def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyzer, geo: Geocoder, use_web: bool) -> dict:
+def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyzer, geo: Geocoder, use_web: bool,
+                is24: list[RawListing] | None = None) -> dict:
     store.set_profile(profile)
-    known = store.ids()
+    known = store.ids(profile.id)
     raws: list[RawListing] = []
     raws += kleinanzeigen.collect(profile, settings.kleinanzeigen_pages, known, settings.max_new_per_run)
     for source in (immowelt, immobilo):
@@ -118,7 +136,9 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
             log.warning("Fonte %s non riuscita: %s", source.__name__, e)
             from .net import note
             note(f"Fonte {source.__name__.rsplit('.', 1)[-1]}: errore {type(e).__name__}: {e}"[:200])
-    raws += immoscout_apify.collect(profile, settings.apify_token, settings.apify_every_hours, settings.apify_max_usd)
+    if is24 is None:
+        is24 = immoscout_apify.collect_urls(profile.immoscout_urls, settings.apify_token, settings.apify_every_hours, settings.apify_max_usd)
+    raws += [x for x in is24 if x.postal_code in profile.all_postal_codes]
     if use_web and settings.web_discovery:
         raws += web.collect(profile, known, max_new=10)
 
@@ -127,16 +147,18 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
     ai_used = 0
     seen_ids: set[str] = set()
     for raw in raws:
-        if raw.id in store.listings:
-            existing = store.listings[raw.id]
+        existing = store.get(profile.id, raw.id)
+        if existing:
             # annunci immobilo salvati prima: ora puntano direttamente al sito d'origine
             if existing.url != raw.url and "immobilo.de" in existing.url and "immobilo.de" not in raw.url:
                 existing.url, existing.source = raw.url, raw.source
-            store.touch(raw.id)
+            store.touch(existing)
             seen_ids.add(raw.id)
             seen += 1
             continue
         if raw.postal_code not in profile.all_postal_codes:
+            continue
+        if not profile.matches(raw.title, raw.text):
             continue
         if len(new) >= settings.max_new_total:
             break
@@ -144,7 +166,7 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
         if dup:
             log.info("Doppione di %s: %s", dup.id, raw.url)
             store.merge_duplicate(dup, raw)
-            store.touch(dup.id)
+            store.touch(dup)
             seen_ids.add(dup.id)
             continue
         # Oltre la quota AI del giro l'annuncio entra subito con i dati letti dalla pagina;
@@ -157,12 +179,12 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
                 analysis, by = rule_score(raw, profile), "regole"
             try:
                 listing = build_listing(raw, profile, analysis, by)
-                classify(listing, analysis if by.startswith("ai:") else None)
+                classify(listing, analysis if by.startswith("ai:") else None, profile)
             except Exception as e:  # noqa: BLE001 - risposta AI strana: si ripiega sulle regole
                 note_error(f"Analisi AI scartata per {raw.id}", e)
                 analysis, by = rule_score(raw, profile), "regole"
                 listing = build_listing(raw, profile, analysis, by)
-                classify(listing, None)
+                classify(listing, None, profile)
             listing.lat, listing.lng, listing.location_precise = geo.locate(listing.id, listing.address, listing.postal_code)
             store.add(listing)
             new.append(listing)
@@ -174,8 +196,8 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
     upgraded = 0
     # Rivalutazioni a ogni giro: prima gli annunci esclusi (per non perdere niente), poi i più recenti
     budget = max(20, settings.max_new_per_run - ai_used)
-    stale = [x for x in store.listings.values()
-             if x.profile == profile.id and x.active and (x.analyzed_by == "regole" or x.analysis_version < 3)]
+    stale = [x for x in store.of(profile.id)
+             if x.active and (x.analyzed_by == "regole" or x.analysis_version < 3)]
     stale.sort(key=lambda x: x.first_seen or "", reverse=True)
     stale.sort(key=lambda x: 0 if (x.score == 0 or x.excluded_reason) else 1)  # ordinamento stabile
     for listing in stale:
@@ -194,7 +216,7 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
             better = build_listing(raw, profile, result, f"ai:{result.get('_model')}")
             better.first_seen, better.last_seen, better.active = listing.first_seen, listing.last_seen, listing.active
             better.also_on, better.source, better.url = listing.also_on, listing.source, listing.url
-            classify(better, result)
+            classify(better, result, profile)
         except Exception as e:  # noqa: BLE001
             note_error(f"Rivalutazione saltata {listing.id}", e)
             listing.analysis_version = 3  # non riprovare all'infinito sullo stesso annuncio
@@ -207,7 +229,7 @@ def run_profile(profile: Profile, settings: Settings, store: Store, ai: AIAnalyz
 
     # Annunci non ricomparsi nelle ricerche: si apre la loro pagina per sapere se sono chiusi
     alive = liveness.check(
-        [x for x in store.listings.values() if x.profile == profile.id],
+        store.of(profile.id),
         seen_ids | {x.id for x in new},
         limit=settings.liveness_checks,
         apply=settings.liveness_apply,
@@ -240,10 +262,18 @@ def main() -> None:
     log.info("AI: %s", f"attiva ({settings.model})" if ai.enabled else "non configurata, uso le regole")
 
     stats, fresh = [], []
-    for profile in load_profiles(args.profile):
+    profiles = load_profiles(args.profile)
+    # ImmoScout24 (a pagamento con credito gratuito): una sola lettura per tutte le ricerche dei progetti
+    urls = list(dict.fromkeys(u for p in profiles for u in p.immoscout_urls))
+    try:
+        is24 = immoscout_apify.collect_urls(urls, settings.apify_token, settings.apify_every_hours, settings.apify_max_usd)
+    except Exception as e:  # noqa: BLE001
+        note_error("ImmoScout24 non riuscito", e)
+        is24 = []
+    for profile in profiles:
         log.info("== Profilo %s ==", profile.name)
         try:
-            s = run_profile(profile, settings, store, ai, geo, use_web=not args.no_web)
+            s = run_profile(profile, settings, store, ai, geo, use_web=not args.no_web, is24=is24)
             fresh += s.pop("_new")
             stats.append(s)
         except Exception as e:  # noqa: BLE001 - si salva quello che c'è e si registra l'errore
@@ -251,11 +281,12 @@ def main() -> None:
             stats.append({"profile": profile.id, "error": f"{type(e).__name__}: {e}"[:200]})
 
     # Campi calcolati per tutti (anche gli annunci salvati prima che esistessero)
+    profiles_by_id = {p.id: p for p in load_profiles(None)}
     for listing in store.listings.values():
         original = listing.title_original or listing.description.split(" | ", 1)[0]
         listing.kind = kind_of(original, listing.description)
         if listing.offer_type is None:
-            classify(listing, None)  # le regole subito; l'AI rivede al giro successivo
+            classify(listing, None, profiles_by_id.get(listing.profile))  # le regole subito; l'AI rivede al giro successivo
         if listing.rent_cold_eur is None and listing.rent_warm_eur is None:
             r = resolve_rents({}, listing.description, listing.area_m2, listing.rent_eur, listing.rent_type)
             listing.rent_cold_eur, listing.service_charges_eur = r.cold, r.charges

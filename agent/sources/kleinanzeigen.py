@@ -146,7 +146,7 @@ def collect(profile: Profile, pages: int, known_ids: set[str], max_new: int) -> 
     found: dict[str, RawListing] = {}
     for q in profile.kleinanzeigen_queries:
         for page in range(1, pages + 1):
-            r = polite_get(search_url(q, page))
+            r = polite_get(search_url(q, page), cache=True)
             if r is None:
                 break
             results = parse_results(r.text)
@@ -167,7 +167,7 @@ def collect(profile: Profile, pages: int, known_ids: set[str], max_new: int) -> 
     new = [x for x in found.values() if x.id not in known_ids][:max_new]
     dumped = False
     for item in new:
-        r = polite_get(item.url)
+        r = polite_get(item.url, cache=True)
         if r is None:
             continue
         if not dumped and config.DEBUG_DUMP:

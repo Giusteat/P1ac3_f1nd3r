@@ -108,6 +108,14 @@ def test_full_run_offline(tmp_path, monkeypatch):
     assert len(data2["listings"]) == 2
     assert data2["meta"]["last_run"]["profiles"][0]["seen_again"] == 2
 
+    # Tutti i progetti insieme: la pasticceria prende solo gli annunci che parlano di gastronomia
+    monkeypatch.setattr("sys.argv", ["x", "--no-web", "--no-notify"])
+    main_mod.main()
+    data3 = json.loads((tmp_path / "listings.json").read_text())
+    assert set(data3["profiles"]) == {"pole", "pasticceria"}
+    assert all("error" not in p for p in data3["meta"]["last_run"]["profiles"])
+    assert {x["profile"] for x in data3["listings"]} <= {"pole", "pasticceria"}
+
 
 def test_duplicate_detection(tmp_path):
     store = Store(tmp_path / "l.json")
@@ -294,3 +302,32 @@ def test_classify_rules():
     assert sport_use_by_rules("Ideal für Yoga, Pilates oder Tanzkurse") == "possibile"
     assert sport_use_by_rules("Ehemaliges Fitnessstudio im EG") == "possibile"
     assert sport_use_by_rules("Helle Fläche im Erdgeschoss") == "non_detto"
+
+
+def test_pastry_profile_and_rules():
+    from agent.config import load_profiles
+    from agent.classify import excluded_reason, offer_type_by_rules, pastry_facts_by_rules
+    profiles = {p.id: p for p in load_profiles(None)}
+    pa = profiles["pasticceria"]
+    assert pa.short == "Pasticceria" and pa.area_min is None
+    assert excluded_reason("affitto_a_ore", pa.exclude_offer_types) is None      # cucine a ore: tenute
+    assert excluded_reason("affitto_a_ore", profiles["pole"].exclude_offer_types)  # palestra: escluse
+    assert excluded_reason("vendita", pa.exclude_offer_types)
+    assert pa.matches("Café zu übergeben", "") and not pa.matches("Büro 3. OG", "mit Teeküche")
+    assert offer_type_by_rules("Café", "Nachfolger gesucht, Ablöse 30.000 €") == "cessione_attivita"
+    assert offer_type_by_rules("Laden", "ablösefrei, Kaltmiete 2.000 €") == "affitto_locale"
+    f = pastry_facts_by_rules("Gastroküche, Fettabscheider vorhanden, kein Starkstrom. Große Schaufensterfront. Ablöse 35.000 €")
+    assert f["kitchen"] and f["grease_trap"] and f["three_phase"] is False and f["shopfront"] and f["ablose_eur"] == 35000
+    assert f["exhaust"] is None and f["outdoor"] is None
+    assert pastry_facts_by_rules("Mietküche 25 € pro Stunde")["hourly_eur"] == 25
+
+
+def test_store_keeps_one_entry_per_project(tmp_path):
+    from agent.models import Listing
+    store = Store(tmp_path / "l.json")
+    store.add(Listing(id="is24-1", url="u", source="ImmoScout24", title="t", profile="pole"))
+    store.add(Listing(id="is24-1", url="u", source="ImmoScout24", title="t", profile="pasticceria"))
+    assert len(store.listings) == 2 and store.ids("pole") == {"is24-1"}
+    store.save({})
+    again = Store(tmp_path / "l.json")
+    assert again.get("pasticceria", "is24-1") is not None and again.get("pole", "is24-1") is not None

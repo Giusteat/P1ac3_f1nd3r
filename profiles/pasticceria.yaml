@@ -1,0 +1,119 @@
+# Profilo di ricerca: laboratorio di pasticceria (produzione e vendita, anche café)
+# Modifica questo file per cambiare cosa cerca l'agente.
+
+id: pasticceria
+name: Laboratorio di pasticceria
+short: Pasticceria
+active: true
+
+postal_codes:
+  Mitte: ["10115", "10117", "10119", "10178", "10179"]
+  Prenzlauer Berg: ["10405", "10407", "10409", "10435", "10437", "10439"]
+  Friedrichshain: ["10243", "10245", "10247", "10249"]
+
+# Nessuna preferenza di metratura: si filtra nell'app
+area_m2:
+  min: null
+  ideal: null
+  max: null
+
+# Affitto mensile (caldo se disponibile, altrimenti freddo). La buonuscita non ha limite.
+max_rent_eur: 4000
+
+# Qui si tengono cessioni e cucine a ore: si nascondono solo vendite, "cerco" e postazioni in coworking
+exclude_offer_types: [vendita, cerco, postazione_coworking]
+
+# Un annuncio entra nella pasticceria solo se parla di gastronomia, cucina o vendita al pubblico
+match_keywords:
+  - gastro
+  - café
+  - cafe
+  - kaffee
+  - bistro
+  - restaurant
+  - imbiss
+  - bäcker
+  - backstube
+  - backshop
+  - konditor
+  - patisserie
+  - gastroküche
+  - großküche
+  - gewerbeküche
+  - produktionsküche
+  - mietküche
+  - profiküche
+  - kitchen
+  - lebensmittel
+  - manufaktur
+  - fettabscheider
+  - abluft
+  - ablöse
+  - übernahme
+  - nachfolger
+  - inventar
+  - laden
+  - einzelhandel
+  - verkaufsfläche
+  - schaufenster
+  - eisdiele
+  - eiscafé
+  - catering
+  - feinkost
+
+kleinanzeigen_queries:
+  - café
+  - cafe
+  - bäckerei
+  - backstube
+  - konditorei
+  - gastronomie
+  - gastro
+  - bistro
+  - imbiss
+  - restaurant
+  - gewerbeküche
+  - produktionsküche
+  - mietküche
+  - küche stundenweise
+  - ghost kitchen
+  - übernahme
+  - nachfolger
+  - ablöse
+  - ladenlokal
+  - ladenfläche
+  - eiscafé
+  - catering
+
+immoscout_urls:
+  - https://www.immobilienscout24.de/Suche/de/berlin/berlin/gastronomie-mieten?price=-4000.0&sorting=2
+  - https://www.immobilienscout24.de/Suche/de/berlin/berlin/einzelhandel-mieten?price=-4000.0&sorting=2
+
+web_search_queries:
+  - Gastronomiefläche mieten Prenzlauer Berg Café Übernahme
+  - Backstube Konditorei mieten Berlin Friedrichshain Mitte
+  - Mietküche Gewerbeküche stundenweise Berlin
+
+requirements: |
+  Un laboratorio di pasticceria: produzione e vendita, va bene anche un piccolo café. Non limitarsi.
+  Vanno bene: locali in affitto, cessioni di attività con buonuscita (Ablöse), cucine condivise affittate a ore.
+  Conta molto:
+  - Uso gastronomico già autorizzato o fattibile (ex café, panetteria, bistro, ristorante sono ottimi segnali).
+  - Impianti: cucina, cappa e scarico fumi (Abluft), separatore di grassi (Fettabscheider), corrente trifase (Starkstrom), acqua.
+  - Piano terra, meglio con vetrina su strada se si vende; per sola produzione va bene anche un cortile o un Gewerbehof.
+  Plus: spazio esterno per tavolini, buona visibilità, arredi e macchinari inclusi nella cessione.
+  Contro: divieto di gastronomia o di odori, piani alti, nessun impianto e costi alti per installarli.
+  Esclusioni: vendite (non affitti), annunci "cerco locale", posti in coworking.
+
+ai_extra: |
+  "kitchen": bool|null,         // cucina o impianti gastro presenti nel locale
+  "gastro_license": bool|null,  // uso gastronomico già autorizzato (Konzession, genehmigte Gastronomie)
+  "exhaust": bool|null,         // cappa / scarico fumi (Abluft) presente
+  "grease_trap": bool|null,     // separatore di grassi (Fettabscheider) presente
+  "three_phase": bool|null,     // corrente trifase (Starkstrom/Drehstrom) presente
+  "shopfront": bool|null,       // vetrina su strada
+  "outdoor": bool|null,         // spazio esterno / terrazza
+  "ablose_eur": number|null,    // buonuscita in euro, se è una cessione
+  "hourly_eur": number|null     // prezzo all'ora, se è una cucina affittata a ore
+  Usa null quando l'annuncio non lo dice: non indovinare. Per questo progetto "sport_use" non conta: mettilo "non_detto".
+  Il punteggio misura quanto il locale è adatto a una pasticceria (produzione e vendita, anche café).

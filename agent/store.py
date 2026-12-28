@@ -29,12 +29,24 @@ class Store:
         raw = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         self.meta: dict = raw.get("meta", {})
         self.profiles: dict = raw.get("profiles", {})
-        self.listings: dict[str, Listing] = {
-            d["id"]: Listing.from_dict(d) for d in raw.get("listings", [])
-        }
+        # Lo stesso annuncio può valere per più progetti: una voce per progetto, chiave "progetto/id"
+        self.listings: dict[str, Listing] = {}
+        for d in raw.get("listings", []):
+            x = Listing.from_dict(d)
+            self.listings[self.key(x.profile, x.id)] = x
 
-    def ids(self) -> set[str]:
-        return set(self.listings)
+    @staticmethod
+    def key(profile: str, listing_id: str) -> str:
+        return f"{profile}/{listing_id}"
+
+    def ids(self, profile: str | None = None) -> set[str]:
+        return {x.id for x in self.listings.values() if profile is None or x.profile == profile}
+
+    def get(self, profile: str, listing_id: str) -> Listing | None:
+        return self.listings.get(self.key(profile, listing_id))
+
+    def of(self, profile: str) -> list[Listing]:
+        return [x for x in self.listings.values() if x.profile == profile]
 
     def find_duplicate(self, profile: str, plz: str | None, area: float | None, rent: float | None) -> Listing | None:
         """Stesso locale pubblicato su più portali: stesso CAP, m² e affitto quasi uguali."""
@@ -70,10 +82,9 @@ class Store:
             keep.analysis_version = 1  # l'AI lo rilegge con le informazioni in più
 
     def add(self, listing: Listing) -> None:
-        self.listings[listing.id] = listing
+        self.listings[self.key(listing.profile, listing.id)] = listing
 
-    def touch(self, listing_id: str) -> None:
-        listing = self.listings[listing_id]
+    def touch(self, listing: Listing) -> None:
         listing.last_seen = now_iso()
         listing.active = True
 
@@ -89,6 +100,7 @@ class Store:
     def set_profile(self, p: Profile) -> None:
         self.profiles[p.id] = {
             "name": p.name,
+            "short": p.short,
             "postal_codes": p.postal_codes,
             "area_m2": {"min": p.area_min, "ideal": p.area_ideal, "max": p.area_max},
             "max_rent_eur": p.max_rent_eur,

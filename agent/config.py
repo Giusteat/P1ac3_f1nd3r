@@ -28,6 +28,13 @@ class Profile:
     requirements: str
     immoscout_urls: list[str] = field(default_factory=list)
     active: bool = True
+    short: str | None = None
+    # tipi di offerta nascosti (in "Esclusi"); di default vendite, "cerco", coworking e affitti a ore
+    exclude_offer_types: list[str] = field(default_factory=lambda: ["vendita", "cerco", "postazione_coworking", "affitto_a_ore"])
+    # se c'è, un annuncio entra nel progetto solo se contiene almeno una di queste parole
+    match_keywords: list[str] = field(default_factory=list)
+    # campi in più che l'AI deve restituire per questo progetto
+    ai_extra: str = ""
     _plz_to_district: dict[str, str] = field(default_factory=dict, repr=False)
 
     def __post_init__(self) -> None:
@@ -41,6 +48,13 @@ class Profile:
     @property
     def all_postal_codes(self) -> list[str]:
         return list(self._plz_to_district)
+
+    def matches(self, title: str, text: str) -> bool:
+        """Parole chiave del progetto (es. gastro per la pasticceria). Senza parole chiave va bene tutto."""
+        if not self.match_keywords:
+            return True
+        t = f"{title} {text}".lower()
+        return any(k in t for k in self.match_keywords)
 
 
 def load_profile(path: Path) -> Profile:
@@ -59,6 +73,10 @@ def load_profile(path: Path) -> Profile:
         requirements=raw.get("requirements", ""),
         immoscout_urls=raw.get("immoscout_urls", []),
         active=raw.get("active", True),
+        short=raw.get("short"),
+        **({"exclude_offer_types": raw["exclude_offer_types"]} if "exclude_offer_types" in raw else {}),
+        match_keywords=[k.lower() for k in raw.get("match_keywords", [])],
+        ai_extra=raw.get("ai_extra", ""),
     )
 
 

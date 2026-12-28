@@ -48,6 +48,16 @@ class Listing:
     offer_type: str | None = None         # affitto_locale | cessione_attivita | vendita | cerco | postazione_coworking | affitto_a_ore | altro
     excluded_reason: str | None = None    # motivo chiaro per nasconderlo (mai il prezzo mancante)
     sport_use: str | None = None          # possibile | escluso | non_detto
+    # Pasticceria: impianti e condizioni (None = non detto)
+    kitchen: bool | None = None           # cucina o impianti gastro presenti
+    gastro_license: bool | None = None    # uso gastronomico già autorizzato
+    exhaust: bool | None = None           # cappa / scarico fumi (Abluft)
+    grease_trap: bool | None = None       # separatore di grassi (Fettabscheider)
+    three_phase: bool | None = None       # corrente trifase (Starkstrom)
+    shopfront: bool | None = None         # vetrina su strada
+    outdoor: bool | None = None           # spazio esterno / terrazza
+    ablose_eur: float | None = None       # buonuscita
+    hourly_eur: float | None = None       # prezzo a ore (cucine condivise)
     # Ciclo di vita
     first_seen: str | None = None
     last_seen: str | None = None
