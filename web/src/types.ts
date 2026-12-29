@@ -97,6 +97,7 @@ export interface Item {
 export interface Filters {
   view: View
   districts: string[]              // vuoto = tutte
+  postcodes: string[]              // CAP scelti, vuoto = tutti
   rent: Range
   area: Range
   sort: SortKey

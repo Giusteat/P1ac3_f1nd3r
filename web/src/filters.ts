@@ -8,7 +8,7 @@ export const CEIL_MAX = 6
 export const ABLOSE_MAX = 150000
 
 export const DEFAULT_FILTERS: Filters = {
-  view: 'all', districts: [], rent: [null, null], area: [null, null], sort: 'recent',
+  view: 'all', districts: [], postcodes: [], rent: [null, null], area: [null, null], sort: 'recent',
   ppm: [null, null], floor: 'all', availBy: '', noCommission: false, sources: [], photoOnly: false,
   ceiling: [null, null], sport: 'all',
   offer: 'all', ablose: [null, null], kitchen: false, gastro: false, exhaust: false, grease: false,
@@ -44,6 +44,7 @@ export const OFFER_OF = (l: Listing) =>
 function passCommon(i: Item, f: Filters) {
   const l = i.l
   if (f.districts.length && !f.districts.includes(l.district ?? '')) return false
+  if (f.postcodes.length && !f.postcodes.includes(l.postal_code ?? '')) return false
   if (!inRange(rentForBudget(l), f.rent)) return false
   if (!inRange(l.area_m2, f.area)) return false
   if (!inRange(l.price_per_m2, f.ppm)) return false
@@ -114,6 +115,6 @@ export function advancedCount(f: Filters, project: string) {
 }
 
 export const anyFilter = (f: Filters, project: string) =>
-  f.districts.length > 0 || rangeOn(f.rent) || rangeOn(f.area) || advancedCount(f, project) > 0
+  f.districts.length > 0 || f.postcodes.length > 0 || rangeOn(f.rent) || rangeOn(f.area) || advancedCount(f, project) > 0
 
 export { coldRent }

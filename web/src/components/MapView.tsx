@@ -1,4 +1,4 @@
-import { useEffect, useMemo } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { MapContainer, Marker, TileLayer, useMap } from 'react-leaflet'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
@@ -20,6 +20,45 @@ function pinIcon(projects: string[], active: boolean, selected: boolean, isNew: 
     iconSize: [size, size],
     iconAnchor: [size / 2, size / 2],
   })
+}
+
+// Casa: Knaackstraße 7. La posizione esatta si chiede una volta a OpenStreetMap e si ricorda nel browser.
+const HOME_ADDRESS = 'Knaackstraße 7, 10405 Berlin'
+const HOME_FALLBACK: [number, number] = [52.5325, 13.4198]
+const HOME_KEY = 'place-finder:home:v1'
+const HOUSE = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 3.2 2.8 11h2.7v9h5.2v-5.6h2.6V20h5.2v-9h2.7z" fill="currentColor"/></svg>'
+const homeIcon = L.divIcon({ className: 'pin-wrap', html: `<span class="home-pin">${HOUSE}</span>`, iconSize: [28, 28], iconAnchor: [14, 14] })
+
+function useHome(): [number, number] {
+  const [pos, setPos] = useState<[number, number]>(() => {
+    try {
+      const raw = localStorage.getItem(HOME_KEY)
+      return raw ? (JSON.parse(raw) as [number, number]) : HOME_FALLBACK
+    } catch {
+      return HOME_FALLBACK
+    }
+  })
+  useEffect(() => {
+    try {
+      if (localStorage.getItem(HOME_KEY)) return
+    } catch {
+      return
+    }
+    fetch(`https://nominatim.openstreetmap.org/search?format=json&limit=1&q=${encodeURIComponent(HOME_ADDRESS)}`)
+      .then((r) => (r.ok ? r.json() : []))
+      .then((j: { lat: string; lon: string }[]) => {
+        if (!j[0]) return
+        const p: [number, number] = [Number(j[0].lat), Number(j[0].lon)]
+        setPos(p)
+        try {
+          localStorage.setItem(HOME_KEY, JSON.stringify(p))
+        } catch {
+          /* niente */
+        }
+      })
+      .catch(() => {})
+  }, [])
+  return pos
 }
 
 function FlyTo({ listing }: { listing: Item['l'] | null }) {
@@ -62,6 +101,7 @@ interface Props {
 }
 
 export function MapView({ items, project, selected, onSelect, visibleKey, isNew, isFavorite }: Props) {
+  const home = useHome()
   const placed = useMemo(() => items.filter((i) => i.l.lat != null && i.l.lng != null), [items])
   return (
     <MapContainer center={BERLIN_CENTER} zoom={13} className="map" zoomControl={false} attributionControl>
@@ -80,6 +120,7 @@ export function MapView({ items, project, selected, onSelect, visibleKey, isNew,
           title={i.l.kind ?? i.l.title}
         />
       ))}
+      <Marker position={home} icon={homeIcon} zIndexOffset={2000} title="Casa, Knaackstraße 7" keyboard={false} />
       <FlyTo listing={selected?.l ?? null} />
       <Resize watch={visibleKey} />
     </MapContainer>

@@ -116,10 +116,13 @@ export default function App() {
     if (selected) markSeen(selected.id)
   }, [selected, markSeen])
 
-  const districts = useMemo(() => {
-    const ps = Object.values(data?.profiles ?? {})
-    return [...new Set(ps.flatMap((p) => Object.keys(p.postal_codes)))]
+  const zoneCaps = useMemo(() => {
+    const out: Record<string, string[]> = {}
+    for (const p of Object.values(data?.profiles ?? {}))
+      for (const [z, caps] of Object.entries(p.postal_codes)) out[z] = [...new Set([...(out[z] ?? []), ...caps])].sort()
+    return out
   }, [data])
+  const districts = useMemo(() => Object.keys(zoneCaps), [zoneCaps])
   const sources = useMemo(() => {
     const n = new Map<string, number>()
     for (const i of inProject) n.set(i.l.source, (n.get(i.l.source) ?? 0) + 1)
@@ -193,7 +196,7 @@ export default function App() {
           </div>
         </div>
         <FiltersPanel
-          filters={filters} project={project} districts={districts} sources={sources} set={set} reset={reset}
+          filters={filters} project={project} districts={districts} zoneCaps={zoneCaps} sources={sources} set={set} reset={reset}
           sort={
             <label className="sort">
               <span>Ordina</span>
@@ -245,6 +248,7 @@ export default function App() {
             {project === 'all' && <span className="lg lg--both">Tutti e due</span>}
             <span className="lg lg--seen">Già visto</span>
             <span className="lg lg--fav">Preferito</span>
+            <span className="lg lg--home">Casa</span>
           </div>
         </section>
 

@@ -11,6 +11,7 @@ interface Props {
   filters: Filters
   project: string
   districts: string[]
+  zoneCaps: Record<string, string[]>
   sources: string[]
   set: <K extends keyof Filters>(k: K, v: Filters[K]) => void
   reset: () => void
@@ -23,10 +24,10 @@ function Toggle({ on, label, onClick }: { on: boolean; label: string; onClick: (
   )
 }
 
-export function FiltersPanel({ filters: f, project, districts, sources, set, reset, sort }: Props) {
+export function FiltersPanel({ filters: f, project, districts, zoneCaps, sources, set, reset, sort }: Props) {
   const [open, setOpen] = useState(false)
   const nAdv = advancedCount(f, project)
-  const toggleIn = (key: 'districts' | 'sources', v: string) =>
+  const toggleIn = (key: 'districts' | 'sources' | 'postcodes', v: string) =>
     set(key, f[key].includes(v) ? f[key].filter((x) => x !== v) : [...f[key], v])
   const showPole = project !== 'pasticceria'
   const showPastry = project !== 'pole'
@@ -37,7 +38,24 @@ export function FiltersPanel({ filters: f, project, districts, sources, set, res
         <div className="fgroup">
           <span className="flabel">Zona</span>
           <div className="chips">
-            {districts.map((d) => <Toggle key={d} on={f.districts.includes(d)} label={d} onClick={() => toggleIn('districts', d)} />)}
+            {districts.map((d) => (
+              <Toggle
+                key={d}
+                on={f.districts.includes(d)}
+                label={d}
+                onClick={() => {
+                  const off = f.districts.includes(d)
+                  toggleIn('districts', d)
+                  // spegnendo una zona si tolgono anche i suoi CAP
+                  if (off) set('postcodes', f.postcodes.filter((c) => !(zoneCaps[d] ?? []).includes(c)))
+                }}
+              />
+            ))}
+          </div>
+          <div className="chips chips--cap" aria-label="CAP">
+            {(f.districts.length ? f.districts : districts).flatMap((d) => zoneCaps[d] ?? []).map((c) => (
+              <Toggle key={c} on={f.postcodes.includes(c)} label={c} onClick={() => toggleIn('postcodes', c)} />
+            ))}
           </div>
         </div>
         <RangeSlider label="Affitto" value={f.rent} min={0} max={RENT_MAX} step={100} format={eur} onChange={(r: Range) => set('rent', r)} />
